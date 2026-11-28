@@ -20,6 +20,7 @@ import time
 from planif.modele import (POIDS_FORCE, Instance, Preference, creneaux_cibles,
                            creneaux_interdits, poids_regroupement)
 from planif.sma.agents import AgentEnseignant, AgentSalle
+from planif.solveur_cpsat import POIDS_STABILITE   # même μ que CP-SAT (constante seulement)
 from planif.sma.messages import Bus, Message, Performatif as P
 
 ID_COORD = "coordinateur"
@@ -102,8 +103,13 @@ class Coordinateur:
         }
 
     # ------------------------------------------------------------------
-    def _negocier(self, s, tour: int) -> dict | str:
-        """Renvoie l'affectation obtenue, ou une chaîne expliquant l'échec."""
+    def _negocier(self, s, tour: int, creneau_initial: str | None = None,
+                  poids_stabilite: int = 0) -> dict | str:
+        """Renvoie l'affectation obtenue, ou une chaîne expliquant l'échec.
+
+        creneau_initial / poids_stabilite : en replanification seulement, une option
+        qui quitte le créneau initial coûte `poids_stabilite` de plus (même μ que CP-SAT).
+        """
         conv = f"{s.id}-t{tour}"
         # 1. Appel d'offres aux salles
         offres_salles = {}
@@ -137,7 +143,8 @@ class Coordinateur:
         options = []
         for t in communs:
             salle = next(sid for sid in sorted(offres_salles) if t in offres_salles[sid])
-            options.append((sum(c[t] for c in couts.values()), self.ordre_creneaux[t], t, salle))
+            stabilite = poids_stabilite if creneau_initial is not None and t != creneau_initial else 0
+            options.append((sum(c[t] for c in couts.values()) + stabilite, self.ordre_creneaux[t], t, salle))
         options.sort()
         if not options:
             rejeter_salles()
@@ -167,5 +174,127 @@ class Coordinateur:
         return f"échec de confirmation ({echec})"
 
 
+    # ------------------------------------------------------------------
+    def _renegocier_stabilise(self, planning_initial: dict, ids_impactees: set[str],
+                              poids_stabilite: int) -> tuple[list, dict, int]:
+        """Renégociation de TOUTES les soutenances, en partant d'agendas vides.
+
+        - les soutenances touchées passent en premier (elles doivent bouger) ;
+        - chaque autre soutenance paie `poids_stabilite` si elle quitte son créneau
+          initial : elle y retourne donc dès qu'il est encore possible ;
+        - tours et heuristique « squeaky wheel » comme dans `executer`.
+        """
+        initial = {af["soutenance"]: af["creneau"] for af in planning_initial["affectations"]}
+        charge = {e.id: len(self.inst.soutenances_de(e.id)) for e in self.inst.enseignants}
+        par_charge = sorted(self.inst.soutenances, key=lambda s: -sum(charge[m] for m in s.jury))
+        ordre = [s for s in par_charge if s.id in ids_impactees] + \
+                [s for s in par_charge if s.id not in ids_impactees]
+        meilleur, tours = None, 0
+        for tour in range(1, self.max_tours + 1):
+            tours = tour
+            for agent_id in list(self.bus.agents):
+                if agent_id != ID_COORD:
+                    self._envoyer(agent_id, P.INFORM, {"action": "reinitialiser"}, f"repli{tour}")
+            affectations, echecs = [], {}
+            for s in ordre:
+                t0 = None if s.id in ids_impactees else initial.get(s.id)
+                r = self._negocier(s, tour, creneau_initial=t0, poids_stabilite=poids_stabilite)
+                if isinstance(r, dict):
+                    affectations.append(r)
+                else:
+                    echecs[s.id] = r
+            if meilleur is None or len(affectations) > len(meilleur[0]):
+                meilleur = (affectations, echecs)
+            if not echecs:
+                break
+            ordre = [s for s in ordre if s.id in echecs] + [s for s in ordre if s.id not in echecs]
+        return meilleur[0], meilleur[1], tours
+
+    def replanifier(self, planning_initial: dict, perturbation: dict,
+                    poids_stabilite: int = POIDS_STABILITE) -> dict:
+        """Replanification après perturbation (F8).
+
+        `self.inst` doit être l'instance PERTURBÉE : l'agent de l'enseignant
+        concerné connaît donc déjà sa nouvelle indisponibilité.
+
+        1. Planning initial restauré dans les agendas des agents.
+           (Hors messages : dans un vrai SMA, chaque agent détient déjà son agenda.)
+        2. L'enseignant concerné INFORME le coordinateur de son indisponibilité.
+        3. Le coordinateur LIBÈRE les soutenances touchées (REJECT-PROPOSAL "liberer").
+        4. Réparation locale : seules ces soutenances sont renégociées (Contract Net).
+        5. Repli : si l'une d'elles ne trouve pas de place, renégociation COMPLÈTE
+           stabilisée (voir `_renegocier_stabilise`), signalée dans `mode_replanification`.
+        """
+        debut = time.perf_counter()
+        sout = {s.id: s for s in self.inst.soutenances}
+        interdits = set(perturbation["creneaux"])
+        e_id = perturbation["enseignant"]
+        impactees = [af for af in planning_initial["affectations"]
+                     if af["creneau"] in interdits and e_id in sout[af["soutenance"]].jury]
+        ids_impactees = {af["soutenance"] for af in impactees}
+
+        # 1. Restauration de l'état (planning initial complet ; les touchées sont libérées en 3.)
+        for af in planning_initial["affectations"]:
+            for agent_id in [af["salle"], *sout[af["soutenance"]].jury]:
+                self.bus.agents[agent_id].confirme[af["creneau"]] = af["soutenance"]
+
+        # 2. Annonce de la perturbation par l'agent concerné
+        self.bus.envoyer(Message(e_id, ID_COORD, P.INFORM,
+                                 {"action": "indisponible", "jour": perturbation["jour"],
+                                  "creneaux": sorted(interdits)}, "perturbation"))
+        # 3. Libération des réservations devenues impossibles
+        for af in impactees:
+            for agent_id in [af["salle"], *sout[af["soutenance"]].jury]:
+                self._envoyer(agent_id, P.REJECT_PROPOSAL, {"action": "liberer", "soutenance": af["soutenance"],
+                                                            "creneau": af["creneau"]}, "perturbation")
+        # 4. Réparation locale
+        conservees = [af for af in planning_initial["affectations"] if af["soutenance"] not in ids_impactees]
+        charge = {e.id: len(self.inst.soutenances_de(e.id)) for e in self.inst.enseignants}
+        ordre = sorted((sout[s] for s in ids_impactees), key=lambda s: -sum(charge[m] for m in s.jury))
+        nouvelles, echecs = [], {}
+        for s in ordre:
+            r = self._negocier(s, 1)
+            if isinstance(r, dict):
+                nouvelles.append(r)
+            else:
+                echecs[s.id] = r
+
+        if not echecs:
+            mode, tours = "reparation_locale", 1
+            affectations = conservees + nouvelles
+        else:
+            # 5. Repli : renégociation complète STABILISÉE sur l'instance perturbée
+            mode = "replanification_complete_stabilisee (repli apres echec de la reparation locale)"
+            affectations, echecs, tours_repli = self._renegocier_stabilise(
+                planning_initial, ids_impactees, poids_stabilite)
+            tours = 1 + tours_repli
+
+        return {
+            "instance": self.inst.meta.get("nom"),
+            "approche": "contract_net",
+            "statut": "incomplet" if echecs else "complet",
+            "affectations": sorted(affectations, key=lambda a: a["soutenance"]),
+            "non_planifiees": [{"soutenance": s, "cause": c} for s, c in sorted(echecs.items())],
+            "mesures": {
+                "temps_s": round(time.perf_counter() - debut, 4),
+                "messages": self.bus.total,
+                "messages_par_performatif": dict(sorted(self.bus.compteur.items())),
+                "tours": tours,
+                "max_tours": self.max_tours,
+                "statut_solveur": None,
+                "mode_replanification": mode,
+                "echecs_reparation_locale": (sorted(set(ids_impactees) - {n["soutenance"] for n in nouvelles})
+                                             if mode != "reparation_locale" else []),
+                "remarque": "squelette séquentiel simplifié (voir planif/sma/__init__.py)",
+            },
+        }
+
+
 def negocier(inst: Instance, prefs: list[Preference], max_tours: int = 5) -> dict:
     return Coordinateur(inst, prefs, max_tours=max_tours).executer()
+
+
+def replanifier(inst_perturbee: Instance, prefs: list[Preference], planning_initial: dict,
+                perturbation: dict, max_tours: int = 5, poids_stabilite: int = POIDS_STABILITE) -> dict:
+    return Coordinateur(inst_perturbee, prefs, max_tours=max_tours).replanifier(
+        planning_initial, perturbation, poids_stabilite)

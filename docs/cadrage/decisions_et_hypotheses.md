@@ -95,3 +95,13 @@ Matériel constaté le 28/11/2026 : 23,8 Go de RAM, Intel i5-10500H, **NVIDIA GT
 | R-12 | RECOMMANDATION | CP-SAT avec salles agrégées par défaut (H-10). |
 | R-13 | RECOMMANDATION | Contract Net : tour = renégociation complète, en traitant d'abord les soutenances en échec (« squeaky wheel »). Confirmation atomique en deux temps : réservation temporaire, puis confirmation ou annulation. |
 | R-2 (précisée) | RECOMMANDATION | Docker non fourni pour l'instant : le service Docker n'était pas démarré. L'installation est locale, avec un venv et `requirements.txt` aux versions figées. |
+
+## 7. Mises à jour v0.3 : perturbation et replanification (28/11/2026)
+
+| ID | Statut | Contenu |
+|---|---|---|
+| H-11 (précisée) | HYPOTHÈSE | Le couple (enseignant, jour) est tiré avec une graine (`--graine-perturbation`, par défaut celle de l'instance). On le choisit parmi les couples où l'enseignant siège ce jour-là dans **les deux** plannings initiaux, sinon dans celui de CP-SAT seulement (champ `portee`). |
+| H-15 | HYPOTHÈSE | Une soutenance est « déplacée » si son **créneau** change. Un changement de salle seule est compté à part, car les salles sont identiques (H-10). |
+| R-14 | RECOMMANDATION | Replanification CP-SAT : **le problème complet est résolu à nouveau** (ce n'est pas une réparation locale). Chaque soutenance qui quitte son créneau coûte μ = 20 (formalisation §6). Le planning initial sert d'indication de départ (`AddHint`). Une soutenance garde sa salle si elle est libre. Un statut `OPTIMAL` vaut pour l'objectif de replanification, **stabilité comprise**, et non pour l'objectif d'origine. |
+| R-15 | RECOMMANDATION | Replanification Contract Net : **réparation locale** d'abord. L'enseignant annonce son indisponibilité (INFORM), le coordinateur libère les soutenances touchées (REJECT-PROPOSAL « liberer »), et seules celles-ci sont renégociées. Si l'une échoue, **repli sur une renégociation complète stabilisée** : les soutenances touchées passent d'abord, et les autres paient le même μ = 20 si elles quittent leur créneau initial. Le mode utilisé est enregistré dans `mode_replanification`. |
+| R-16 | RECOMMANDATION | Une perturbation peut rendre l'instance irréalisable : c'est fréquent pour la petite taille, qui n'a que 2 jours. CP-SAT le prouve (INFEASIBLE). Le scénario le signale et ne présente aucun résultat comme valide. |

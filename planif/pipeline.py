@@ -26,7 +26,8 @@ RACINE = Path(__file__).resolve().parent.parent
 def executer(taille: str, graine: int, approches: list[str],
              limite_temps_s: float = LIMITE_TEMPS_REEL_S,
              max_tours: int = 5, nb_workers: int = 1, racine: Path = RACINE,
-             afficher: bool = True, limite_deterministe: float = LIMITE_DETERMINISTE) -> dict:
+             afficher: bool = True, limite_deterministe: float = LIMITE_DETERMINISTE,
+             phase: str | None = None) -> dict:
     nom = f"{taille}_seed{graine}"
     ch_inst = racine / "data" / "instances" / f"{nom}.json"
     ch_pref = racine / "data" / "preferences" / f"{nom}.json"
@@ -71,10 +72,11 @@ def executer(taille: str, graine: int, approches: list[str],
         ecrire_json(ch_planning, {**planning, "verification": rapport, "empreintes": empreintes},
                     ecraser=False)
         ch_trace = ecrire_trace(racine / "runs", run_id, approche, nom, parametres,
-                                planning, rapport, ch_planning.relative_to(racine), empreintes)
+                                planning, rapport, ch_planning.relative_to(racine), empreintes,
+                                phase=phase)
         resultats[approche] = (planning, rapport)
         sortie["approches"][approche] = {"planning": planning, "verification": rapport,
-                                         "trace": ch_trace}
+                                         "trace": ch_trace, "run_id": run_id}
     sortie["comparaison"] = comparer(resultats)
     if afficher:
         afficher_resume(sortie)

@@ -35,13 +35,22 @@ STATUTS = {
 
 LIMITE_DETERMINISTE = 30.0   # unités de « temps déterministe » CP-SAT (≈ 25 s sur la machine de dev)
 LIMITE_TEMPS_REEL_S = 120.0  # garde-fou en secondes réelles, normalement jamais atteint
+POIDS_STABILITE = 20         # μ : coût d'un déplacement en replanification (HYPOTHÈSE, formalisation §6)
 
 
 def resoudre(inst: Instance, prefs: list[Preference],
              limite_deterministe: float = LIMITE_DETERMINISTE,
              limite_temps_s: float = LIMITE_TEMPS_REEL_S,
-             graine: int = 0, nb_workers: int = 1, agreger_salles: bool = True) -> dict:
-    """Reproductibilité (N1) :
+             graine: int = 0, nb_workers: int = 1, agreger_salles: bool = True,
+             planning_reference: dict | None = None,
+             poids_stabilite: int = POIDS_STABILITE) -> dict:
+    """Replanification (F8) : si `planning_reference` est fourni, on résout le
+    problème COMPLET à nouveau (toutes les soutenances peuvent bouger), mais
+    chaque soutenance qui change de créneau coûte `poids_stabilite`. L'ancien
+    planning sert aussi d'indication de départ (AddHint), et chaque soutenance
+    garde sa salle d'origine quand elle est libre. Ce n'est PAS une réparation locale.
+
+    Reproductibilité (N1) :
     - `limite_deterministe` arrête la recherche après un « travail » fixé, mesuré
       par CP-SAT indépendamment de la vitesse de la machine. Avec 1 worker et une
       graine fixée, deux exécutions donnent donc le même résultat.
@@ -132,6 +141,18 @@ def resoudre(inst: Instance, prefs: list[Preference],
         par_jour = inst.parametres["creneaux_par_jour"]
         m.Add(sum(g.values()) >= -(-len(siennes) // par_jour))
 
+    # --- Stabilité (replanification seulement) ---
+    ref_creneau, ref_salle = {}, {}
+    if planning_reference is not None:
+        for af in planning_reference["affectations"]:
+            if af["soutenance"] in S and af["creneau"] in T:
+                ref_creneau[af["soutenance"]] = af["creneau"]
+                ref_salle[af["soutenance"]] = af["salle"]
+        for s, t0 in ref_creneau.items():
+            termes.append(poids_stabilite * (1 - a[s, t0]))   # 1 si s quitte son créneau d'origine
+            for t in T:
+                m.AddHint(a[s, t], 1 if t == t0 else 0)
+
     m.Minimize(sum(termes))
 
     # --- Résolution reproductible (R-9) ---
@@ -151,12 +172,22 @@ def resoudre(inst: Instance, prefs: list[Preference],
         jury_de = {s.id: s.jury for s in inst.soutenances}
         for t in T:
             presentes = [s for s in S if solveur.Value(a[s, t])]
-            for rang, s in enumerate(presentes):
-                if agreger_salles:
-                    salle = R[rang]   # numérotation après coup (salles identiques)
-                else:
-                    salle = next(r for r in R if solveur.Value(x[s, t, r]))
-                affectations.append({"soutenance": s, "creneau": t, "salle": salle, "jury": jury_de[s]})
+            if agreger_salles:
+                # Numérotation après coup (salles identiques). En replanification,
+                # une soutenance garde sa salle d'origine si elle est libre.
+                salle_de = {}
+                for s in presentes:
+                    r0 = ref_salle.get(s)
+                    if r0 in R and r0 not in salle_de.values():
+                        salle_de[s] = r0
+                libres = [r for r in R if r not in salle_de.values()]
+                for s in presentes:
+                    if s not in salle_de:
+                        salle_de[s] = libres.pop(0)
+            else:
+                salle_de = {s: next(r for r in R if solveur.Value(x[s, t, r])) for s in presentes}
+            for s in presentes:
+                affectations.append({"soutenance": s, "creneau": t, "salle": salle_de[s], "jury": jury_de[s]})
         affectations.sort(key=lambda af: af["soutenance"])
     places = {af["soutenance"] for af in affectations}
 
@@ -183,6 +214,10 @@ def resoudre(inst: Instance, prefs: list[Preference],
                 "max_deterministic_time": limite_deterministe,
                 "max_time_in_seconds": limite_temps_s,
             },
+            "stabilite": ({"poids_stabilite": poids_stabilite, "nb_references": len(ref_creneau),
+                           "mode": "replanification_complete_avec_penalite_de_stabilite"}
+                          if planning_reference is not None else None),
+            # En replanification, l'objectif interne INCLUT le terme de stabilité.
             "objectif_interne": solveur.ObjectiveValue() if affectations else None,
             "borne_objectif": solveur.BestObjectiveBound() if affectations else None,
             "agreger_salles": agreger_salles,

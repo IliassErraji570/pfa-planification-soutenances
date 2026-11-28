@@ -49,6 +49,8 @@ def lire_trace(chemin: Path) -> dict:
     trace = lire_json(chemin)
     trace.setdefault("version_trace", 1)
     trace.setdefault("empreintes", {"instance_sha256": None, "preferences_sha256": None})
+    trace.setdefault("phase", None)
+    trace.setdefault("trace_initiale", None)
     return trace
 
 
@@ -99,11 +101,18 @@ def comparer(resultats: dict) -> dict | None:
 
 def ecrire_trace(dossier_runs: Path, run_id: str, approche: str, instance: str,
                  parametres: dict, planning: dict, rapport: dict, chemin_planning: Path,
-                 empreintes: dict | None = None) -> Path:
-    """Écrit runs/<run_id>.json. Refuse d'écraser une trace existante (FileExistsError)."""
+                 empreintes: dict | None = None, phase: str | None = None,
+                 trace_initiale: str | None = None) -> Path:
+    """Écrit runs/<run_id>.json. Refuse d'écraser une trace existante (FileExistsError).
+
+    phase : None (exécution simple), "initial" ou "apres_perturbation" (scénario F8).
+    trace_initiale : run_id de la trace initiale correspondante (phase après perturbation).
+    """
     trace = {
         "version_trace": VERSION_TRACE,
         "run_id": run_id,
+        "phase": phase,
+        "trace_initiale": trace_initiale,
         "date": datetime.now().isoformat(timespec="microseconds"),
         **info_git(),
         "versions": versions(),

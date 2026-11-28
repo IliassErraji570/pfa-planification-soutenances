@@ -47,6 +47,11 @@ class AgentAvecAgenda:
             if self.temporaire.get(c["creneau"]) == c["soutenance"]:
                 del self.temporaire[c["creneau"]]
             return None
+        if msg.performatif == P.REJECT_PROPOSAL and c.get("action") == "liberer":
+            # Replanification : on retire une réservation CONFIRMÉE devenue impossible.
+            if self.confirme.get(c["creneau"]) == c["soutenance"]:
+                del self.confirme[c["creneau"]]
+            return None
         return None  # REJECT-PROPOSAL simple (offre non retenue) : rien à faire
 
     def peut_reserver(self, creneau: str) -> bool:

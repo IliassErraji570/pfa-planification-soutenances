@@ -21,7 +21,7 @@ Les préférences des enseignants sont exprimées en texte libre.
 | Pipeline de bout en bout + traces `runs/` | Opérationnel, testé |
 | Contract Net | **Squelette simplifié** : séquentiel, synchrone, réparation par réordonnancement |
 | Traduction des préférences par LLM | **Non intégrée**. Le générateur produit directement les préférences en JSON. |
-| Scénario de perturbation (F8) | Non implémenté |
+| Scénario de perturbation (F8, A4) | Opérationnel, testé. CP-SAT : **replanification complète** avec pénalité de stabilité. Contract Net : réparation locale, ou **renégociation complète stabilisée** en repli. |
 | Docker | Non fourni : le service Docker n'était pas démarré sur la machine de développement |
 
 ## Installation (Windows, PowerShell)
@@ -53,6 +53,10 @@ Sous Linux ou macOS : `python3 -m venv .venv && .venv/bin/pip install -r require
 # Contract Net seul, 5 tours maximum
 .\.venv\Scripts\python.exe -m planif.pipeline --taille moyenne --approche contract_net --max-tours 5
 
+# Scénario de perturbation : planning initial, un enseignant perd une journée, replanification des deux approches
+.\.venv\Scripts\python.exe -m planif.scenario_perturbation --taille moyenne --graine 42
+.\.venv\Scripts\python.exe -m planif.scenario_perturbation --taille petite --graine 42 --graine-perturbation 3
+
 # Tests
 .\.venv\Scripts\python.exe -m pytest -q
 ```
@@ -78,6 +82,12 @@ Fichiers produits :
 | `results/plannings/<run_id>.json` | Planning et rapport du vérificateur |
 | `runs/<run_id>.json` | Trace N5 : date, commit, versions, paramètres, empreintes SHA-256 de l'instance et des préférences, résultats |
 
+Champs de trace propres au scénario de perturbation :
+- `phase` : `"initial"` ou `"apres_perturbation"`, `null` pour une exécution simple ;
+- `trace_initiale` : run_id de la trace initiale correspondante ;
+- `empreintes.instance_source_sha256` : empreinte de l'instance avant perturbation ;
+- `resultats.replanification` : mode, soutenances touchées et déplacées, affectations sur l'indisponibilité.
+
 Format de `run_id` : `AAAA-MM-JJTHH-MM-SS-microsecondes_<6 hex aléatoires>_<approche>_<instance>`. Une trace ou un planning existant n'est jamais écrasé.
 
 Les traces créées avant le 28/11/2026 à 20 h 40 n'ont pas de champ `version_trace` : ce sont des traces de version 1, sans empreintes, limitées en temps réel. `planif.evaluation.lire_trace` les lit et met les champs absents à `None`.
@@ -94,11 +104,13 @@ planif/
   verificateur.py   Vérificateur indépendant : travaille sur le JSON brut, n'importe aucune logique de résolution
   evaluation.py     Traces N5, écart relatif prudent (référence nulle, OPTIMAL ou FEASIBLE)
   pipeline.py       Script de bout en bout
+  perturbation.py   Choix reproductible de la perturbation, instance perturbée, mesure des déplacements
+  scenario_perturbation.py  Scénario F8 : initial, perturbation, replanification, vérification, traces
   sma/
     messages.py     Performatifs FIPA, Message, Bus (compteur par performatif)
     agents.py       AgentSalle, AgentEnseignant (agenda, réservation temporaire, coût local)
     coordinateur.py Manager Contract Net (CFP, attribution, confirmation atomique, tours)
-tests/              43 tests pytest
+tests/              73 tests pytest
 docs/cadrage/       Note de cadrage, formalisation, architecture, données, protocole, hypothèses
 ```
 
