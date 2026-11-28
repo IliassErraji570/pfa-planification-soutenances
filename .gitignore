@@ -1,0 +1,27 @@
+# Secrets (N2) : jamais dans le dépôt
+.env
+.env.*
+!.env.example
+
+# Environnements virtuels
+.venv/
+venv/
+env/
+
+# Caches Python et outils
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+*.egg-info/
+
+# Fichiers temporaires et système
+*.tmp
+*.log
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

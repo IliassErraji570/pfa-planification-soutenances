@@ -1,0 +1,44 @@
+{
+  "run_id": "2026-11-28T20-14-47_cpsat_petite_seed42",
+  "date": "2026-11-28T20:14:47",
+  "commit": "aucun_commit",
+  "modifications_non_commitees": true,
+  "versions": {
+    "python": "3.12.3",
+    "ortools": "9.15.6755",
+    "planif": "0.1.0"
+  },
+  "approche": "cpsat",
+  "instance": "petite_seed42",
+  "parametres": {
+    "limite_temps_s": 60.0,
+    "num_workers": 1,
+    "random_seed": 42,
+    "agreger_salles": true,
+    "graine_instance": 42,
+    "source_preferences": "simulation_generateur (LLM non intégré)",
+    "llm_modele": null
+  },
+  "planning": "results\\plannings\\2026-11-28T20-14-47_cpsat_petite_seed42.json",
+  "resultats": {
+    "statut_planning": "complet",
+    "valide": true,
+    "nb_placees": 15,
+    "nb_soutenances": 15,
+    "violations_dures": 0,
+    "violations_par_code": {},
+    "taux_preferences_souples": 0.5,
+    "preferences_dures_respectees": "0/0",
+    "regroupement_ecart_total": 5,
+    "score_Z": 27,
+    "temps_s": 0.0294,
+    "messages": null,
+    "tours": null,
+    "statut_solveur": "OPTIMAL",
+    "objectif_interne": 68.0,
+    "borne_objectif": 68.0,
+    "agreger_salles": true,
+    "nb_variables": 196,
+    "nb_contraintes": 737
+  }
+}

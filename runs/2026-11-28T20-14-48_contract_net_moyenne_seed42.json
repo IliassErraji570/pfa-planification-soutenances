@@ -1,0 +1,45 @@
+{
+  "run_id": "2026-11-28T20-14-48_contract_net_moyenne_seed42",
+  "date": "2026-11-28T20:14:50",
+  "commit": "aucun_commit",
+  "modifications_non_commitees": true,
+  "versions": {
+    "python": "3.12.3",
+    "ortools": "9.15.6755",
+    "planif": "0.1.0"
+  },
+  "approche": "contract_net",
+  "instance": "moyenne_seed42",
+  "parametres": {
+    "max_tours": 5,
+    "graine_instance": 42,
+    "source_preferences": "simulation_generateur (LLM non intégré)",
+    "llm_modele": null
+  },
+  "planning": "results\\plannings\\2026-11-28T20-14-48_contract_net_moyenne_seed42.json",
+  "resultats": {
+    "statut_planning": "complet",
+    "valide": true,
+    "nb_placees": 30,
+    "nb_soutenances": 30,
+    "violations_dures": 0,
+    "violations_par_code": {},
+    "taux_preferences_souples": 0.2,
+    "preferences_dures_respectees": "2/2",
+    "regroupement_ecart_total": 7,
+    "score_Z": 81,
+    "temps_s": 0.0048,
+    "messages": 1553,
+    "messages_par_performatif": {
+      "ACCEPT-PROPOSAL": 232,
+      "CFP": 360,
+      "INFORM": 479,
+      "PROPOSE": 360,
+      "REJECT-PROPOSAL": 122
+    },
+    "tours": 2,
+    "max_tours": 5,
+    "statut_solveur": null,
+    "remarque": "squelette séquentiel simplifié (voir planif/sma/__init__.py)"
+  }
+}

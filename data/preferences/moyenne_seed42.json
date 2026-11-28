@@ -1,0 +1,161 @@
+{
+  "instance": "moyenne_seed42",
+  "source": "simulation_generateur (LLM non intégré)",
+  "preferences": [
+    {
+      "id": "P001",
+      "enseignant": "E01",
+      "texte_source": "Je suis absent le mardi après-midi.",
+      "traduisible": true,
+      "type": "eviter",
+      "dure": true,
+      "cible": {
+        "jours": [
+          "J2"
+        ],
+        "periodes": [
+          "apres-midi"
+        ],
+        "creneaux": []
+      },
+      "force": "forte",
+      "justification": "Indisponibilité explicite : contrainte dure."
+    },
+    {
+      "id": "P002",
+      "enseignant": "E03",
+      "texte_source": "L'après-midi m'arrange davantage.",
+      "traduisible": true,
+      "type": "souhaiter",
+      "dure": false,
+      "cible": {
+        "jours": [],
+        "periodes": [
+          "apres-midi"
+        ],
+        "creneaux": []
+      },
+      "force": "forte",
+      "justification": ""
+    },
+    {
+      "id": "P003",
+      "enseignant": "E04",
+      "texte_source": "Pas le lundi après-midi, s'il vous plaît.",
+      "traduisible": true,
+      "type": "eviter",
+      "dure": false,
+      "cible": {
+        "jours": [
+          "J1"
+        ],
+        "periodes": [
+          "apres-midi"
+        ],
+        "creneaux": []
+      },
+      "force": "forte",
+      "justification": "Refus d'une demi-journée."
+    },
+    {
+      "id": "P004",
+      "enseignant": "E06",
+      "texte_source": "Je préfère siéger le matin.",
+      "traduisible": true,
+      "type": "souhaiter",
+      "dure": false,
+      "cible": {
+        "jours": [],
+        "periodes": [
+          "matin"
+        ],
+        "creneaux": []
+      },
+      "force": "moyenne",
+      "justification": ""
+    },
+    {
+      "id": "P005",
+      "enseignant": "E07",
+      "texte_source": "Je souhaite regrouper mes soutenances sur le moins de jours possible.",
+      "traduisible": true,
+      "type": "regrouper",
+      "dure": false,
+      "cible": {
+        "jours": [],
+        "periodes": [],
+        "creneaux": []
+      },
+      "force": "moyenne",
+      "justification": ""
+    },
+    {
+      "id": "P006",
+      "enseignant": "E08",
+      "texte_source": "Je souhaite regrouper mes soutenances sur le moins de jours possible.",
+      "traduisible": true,
+      "type": "regrouper",
+      "dure": false,
+      "cible": {
+        "jours": [],
+        "periodes": [],
+        "creneaux": []
+      },
+      "force": "moyenne",
+      "justification": ""
+    },
+    {
+      "id": "P007",
+      "enseignant": "E09",
+      "texte_source": "Je suis absent le mardi après-midi.",
+      "traduisible": true,
+      "type": "eviter",
+      "dure": true,
+      "cible": {
+        "jours": [
+          "J2"
+        ],
+        "periodes": [
+          "apres-midi"
+        ],
+        "creneaux": []
+      },
+      "force": "forte",
+      "justification": "Indisponibilité explicite : contrainte dure."
+    },
+    {
+      "id": "P008",
+      "enseignant": "E10",
+      "texte_source": "L'après-midi m'arrange davantage.",
+      "traduisible": true,
+      "type": "souhaiter",
+      "dure": false,
+      "cible": {
+        "jours": [],
+        "periodes": [
+          "apres-midi"
+        ],
+        "creneaux": []
+      },
+      "force": "forte",
+      "justification": ""
+    },
+    {
+      "id": "P009",
+      "enseignant": "E12",
+      "texte_source": "L'après-midi m'arrange davantage.",
+      "traduisible": true,
+      "type": "souhaiter",
+      "dure": false,
+      "cible": {
+        "jours": [],
+        "periodes": [
+          "apres-midi"
+        ],
+        "creneaux": []
+      },
+      "force": "forte",
+      "justification": ""
+    }
+  ]
+}

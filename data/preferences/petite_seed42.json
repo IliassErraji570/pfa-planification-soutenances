@@ -1,0 +1,89 @@
+{
+  "instance": "petite_seed42",
+  "source": "simulation_generateur (LLM non intégré)",
+  "preferences": [
+    {
+      "id": "P001",
+      "enseignant": "E04",
+      "texte_source": "Je souhaite regrouper mes soutenances sur le moins de jours possible.",
+      "traduisible": true,
+      "type": "regrouper",
+      "dure": false,
+      "cible": {
+        "jours": [],
+        "periodes": [],
+        "creneaux": []
+      },
+      "force": "faible",
+      "justification": ""
+    },
+    {
+      "id": "P002",
+      "enseignant": "E05",
+      "texte_source": "Pas le mardi matin, et si possible regroupez mes soutenances.",
+      "traduisible": true,
+      "type": "eviter",
+      "dure": false,
+      "cible": {
+        "jours": [
+          "J2"
+        ],
+        "periodes": [
+          "matin"
+        ],
+        "creneaux": []
+      },
+      "force": "moyenne",
+      "justification": ""
+    },
+    {
+      "id": "P003",
+      "enseignant": "E05",
+      "texte_source": "Pas le mardi matin, et si possible regroupez mes soutenances.",
+      "traduisible": true,
+      "type": "regrouper",
+      "dure": false,
+      "cible": {
+        "jours": [],
+        "periodes": [],
+        "creneaux": []
+      },
+      "force": "faible",
+      "justification": ""
+    },
+    {
+      "id": "P004",
+      "enseignant": "E06",
+      "texte_source": "Pas le lundi matin, s'il vous plaît.",
+      "traduisible": true,
+      "type": "eviter",
+      "dure": false,
+      "cible": {
+        "jours": [
+          "J1"
+        ],
+        "periodes": [
+          "matin"
+        ],
+        "creneaux": []
+      },
+      "force": "moyenne",
+      "justification": "Refus d'une demi-journée."
+    },
+    {
+      "id": "P005",
+      "enseignant": "E08",
+      "texte_source": "Je souhaite regrouper mes soutenances sur le moins de jours possible.",
+      "traduisible": true,
+      "type": "regrouper",
+      "dure": false,
+      "cible": {
+        "jours": [],
+        "periodes": [],
+        "creneaux": []
+      },
+      "force": "forte",
+      "justification": ""
+    }
+  ]
+}

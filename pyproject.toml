@@ -1,0 +1,9 @@
+[project]
+name = "planif-soutenances"
+version = "0.1.0"
+description = "PFA EMSI : planification de soutenances, Contract Net contre CP-SAT"
+requires-python = ">=3.12"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
