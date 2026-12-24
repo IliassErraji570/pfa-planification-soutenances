@@ -67,12 +67,32 @@ def info_git() -> dict:
     return {"commit": commit or "aucun_commit", "modifications_non_commitees": bool(statut)}
 
 
+RACINE_CODE = Path(__file__).resolve().parent.parent
+# Périmètre de l'empreinte du code : le code source et les dépendances figées, rien d'autre
+# (ni .venv, ni caches, ni données opérationnelles, ni résultats générés, ni documentation).
+PERIMETRE_CODE = ("planif/**/*.py", "app/**/*.py", "requirements.txt", "pyproject.toml")
+
+
+def empreinte_code(racine: Path = RACINE_CODE) -> dict:
+    """Empreinte SHA-256 DÉTERMINISTE du code, calculée sans Git : identifie la version exacte du code même
+    lorsque des modifications ne sont pas commitées. Chemins relatifs triés, octets exacts de chaque fichier."""
+    fichiers = sorted({p for motif in PERIMETRE_CODE for p in Path(racine).glob(motif)
+                       if p.is_file() and "__pycache__" not in p.parts},
+                      key=lambda p: p.relative_to(racine).as_posix())
+    h = hashlib.sha256()
+    for p in fichiers:
+        h.update(p.relative_to(racine).as_posix().encode("utf-8") + b"\0")
+        h.update(hashlib.sha256(p.read_bytes()).hexdigest().encode("ascii") + b"\n")
+    return {"sha256": h.hexdigest(), "nb_fichiers": len(fichiers), "perimetre": list(PERIMETRE_CODE)}
+
+
 def versions() -> dict:
     try:
         from ortools import __version__ as v_ortools
     except ImportError:
         v_ortools = None
-    return {"python": platform.python_version(), "ortools": v_ortools, "planif": __version__}
+    return {"python": platform.python_version(), "ortools": v_ortools, "planif": __version__,
+            "code_sha256": empreinte_code()["sha256"]}
 
 
 def ecart_relatif(z: float, z_ref: float, statut_ref: str) -> dict:
@@ -102,7 +122,7 @@ def comparer(resultats: dict) -> dict | None:
 def ecrire_trace(dossier_runs: Path, run_id: str, approche: str, instance: str,
                  parametres: dict, planning: dict, rapport: dict, chemin_planning: Path,
                  empreintes: dict | None = None, phase: str | None = None,
-                 trace_initiale: str | None = None) -> Path:
+                 trace_initiale: str | None = None, complements: dict | None = None) -> Path:
     """Écrit runs/<run_id>.json. Refuse d'écraser une trace existante (FileExistsError).
 
     phase : None (exécution simple), "initial" ou "apres_perturbation" (scénario F8).
@@ -136,6 +156,10 @@ def ecrire_trace(dossier_runs: Path, run_id: str, approche: str, instance: str,
             **planning["mesures"],
         },
     }
+    for cle, valeur in (complements or {}).items():   # ex. {"nlp": {...}} : champs ADDITIONNELS seulement
+        if cle in trace:
+            raise ValueError(f"Le complément « {cle} » écraserait un champ standard de la trace")
+        trace[cle] = valeur
     chemin = Path(dossier_runs) / f"{run_id}.json"
     ecrire_json(chemin, trace, ecraser=False)
     return chemin

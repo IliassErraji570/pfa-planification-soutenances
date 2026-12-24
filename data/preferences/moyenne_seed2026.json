@@ -1,0 +1,174 @@
+{
+  "instance": "moyenne_seed2026",
+  "source": "simulation_generateur (LLM non intégré)",
+  "preferences": [
+    {
+      "id": "P001",
+      "enseignant": "E01",
+      "texte_source": "J'aimerais éviter le mercredi si possible.",
+      "traduisible": true,
+      "type": "eviter",
+      "dure": false,
+      "cible": {
+        "jours": [
+          "J3"
+        ],
+        "periodes": [],
+        "creneaux": []
+      },
+      "force": "faible",
+      "justification": "Souhait atténué."
+    },
+    {
+      "id": "P002",
+      "enseignant": "E03",
+      "texte_source": "Pas le lundi matin, et si possible regroupez mes soutenances.",
+      "traduisible": true,
+      "type": "eviter",
+      "dure": false,
+      "cible": {
+        "jours": [
+          "J1"
+        ],
+        "periodes": [
+          "matin"
+        ],
+        "creneaux": []
+      },
+      "force": "moyenne",
+      "justification": ""
+    },
+    {
+      "id": "P003",
+      "enseignant": "E03",
+      "texte_source": "Pas le lundi matin, et si possible regroupez mes soutenances.",
+      "traduisible": true,
+      "type": "regrouper",
+      "dure": false,
+      "cible": {
+        "jours": [],
+        "periodes": [],
+        "creneaux": []
+      },
+      "force": "faible",
+      "justification": ""
+    },
+    {
+      "id": "P004",
+      "enseignant": "E05",
+      "texte_source": "L'après-midi m'arrange davantage.",
+      "traduisible": true,
+      "type": "souhaiter",
+      "dure": false,
+      "cible": {
+        "jours": [],
+        "periodes": [
+          "apres-midi"
+        ],
+        "creneaux": []
+      },
+      "force": "moyenne",
+      "justification": ""
+    },
+    {
+      "id": "P005",
+      "enseignant": "E06",
+      "texte_source": "Je souhaite regrouper mes soutenances sur le moins de jours possible.",
+      "traduisible": true,
+      "type": "regrouper",
+      "dure": false,
+      "cible": {
+        "jours": [],
+        "periodes": [],
+        "creneaux": []
+      },
+      "force": "faible",
+      "justification": ""
+    },
+    {
+      "id": "P006",
+      "enseignant": "E07",
+      "texte_source": "Je préfère siéger le matin.",
+      "traduisible": true,
+      "type": "souhaiter",
+      "dure": false,
+      "cible": {
+        "jours": [],
+        "periodes": [
+          "matin"
+        ],
+        "creneaux": []
+      },
+      "force": "forte",
+      "justification": ""
+    },
+    {
+      "id": "P007",
+      "enseignant": "E08",
+      "texte_source": "J'aimerais éviter le lundi si possible.",
+      "traduisible": true,
+      "type": "eviter",
+      "dure": false,
+      "cible": {
+        "jours": [
+          "J1"
+        ],
+        "periodes": [],
+        "creneaux": []
+      },
+      "force": "faible",
+      "justification": "Souhait atténué."
+    },
+    {
+      "id": "P008",
+      "enseignant": "E10",
+      "texte_source": "J'aimerais éviter le mardi si possible.",
+      "traduisible": true,
+      "type": "eviter",
+      "dure": false,
+      "cible": {
+        "jours": [
+          "J2"
+        ],
+        "periodes": [],
+        "creneaux": []
+      },
+      "force": "faible",
+      "justification": "Souhait atténué."
+    },
+    {
+      "id": "P009",
+      "enseignant": "E12",
+      "texte_source": "Pas le mercredi matin, et si possible regroupez mes soutenances.",
+      "traduisible": true,
+      "type": "eviter",
+      "dure": false,
+      "cible": {
+        "jours": [
+          "J3"
+        ],
+        "periodes": [
+          "matin"
+        ],
+        "creneaux": []
+      },
+      "force": "moyenne",
+      "justification": ""
+    },
+    {
+      "id": "P010",
+      "enseignant": "E12",
+      "texte_source": "Pas le mercredi matin, et si possible regroupez mes soutenances.",
+      "traduisible": true,
+      "type": "regrouper",
+      "dure": false,
+      "cible": {
+        "jours": [],
+        "periodes": [],
+        "creneaux": []
+      },
+      "force": "faible",
+      "justification": ""
+    }
+  ]
+}

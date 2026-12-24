@@ -1,0 +1,74 @@
+{
+  "version_trace": 2,
+  "run_id": "2026-11-29T19-32-57-163732_350944_contract_net_texte_moyenne_seed123_gold",
+  "phase": null,
+  "trace_initiale": null,
+  "date": "2026-11-29T19:32:57.165727",
+  "commit": "d039f20",
+  "modifications_non_commitees": true,
+  "versions": {
+    "python": "3.12.3",
+    "ortools": "9.15.6755",
+    "planif": "0.1.0"
+  },
+  "approche": "contract_net",
+  "instance": "moyenne_seed123_gold",
+  "empreintes": {
+    "instance_fichier": "data\\instances\\moyenne_seed123_gold.json",
+    "instance_sha256": "ba9ea88bfb8ca2ad4a9fa952812d901552e1f0d81849a0be3e5826182bbd0966",
+    "preferences_fichier": "data\\preferences\\moyenne_seed123_gold__texte_ollama_qwen2.5-3b.json",
+    "preferences_sha256": "cd9ff0780cf860d185fcff900819811db1a0a997ecc091aaf88095434d2497f9",
+    "preferences_reference_fichier": "data\\preferences\\moyenne_seed123_gold.json",
+    "preferences_reference_sha256": "fd71d7202525aa2282862f694c1f04393ea5d5872dcaa2a94ad3f800553ad9f5"
+  },
+  "parametres": {
+    "max_tours": 5,
+    "graine_instance": 123,
+    "source_preferences": "traduction:ollama:qwen2.5:3b (LLM)",
+    "llm_modele": "qwen2.5:3b"
+  },
+  "planning": "results\\plannings\\2026-11-29T19-32-57-163732_350944_contract_net_texte_moyenne_seed123_gold.json",
+  "resultats": {
+    "statut_planning": "complet",
+    "valide": false,
+    "nb_placees": 30,
+    "nb_soutenances": 30,
+    "violations_dures": 1,
+    "violations_par_code": {
+      "CD7": 1
+    },
+    "taux_preferences_souples": 0.0,
+    "preferences_dures_respectees": "1/2",
+    "regroupement_ecart_total": 8,
+    "score_Z": 119,
+    "temps_s": 0.0028,
+    "messages": 780,
+    "messages_par_performatif": {
+      "ACCEPT-PROPOSAL": 120,
+      "CFP": 180,
+      "INFORM": 240,
+      "PROPOSE": 180,
+      "REJECT-PROPOSAL": 60
+    },
+    "tours": 1,
+    "max_tours": 5,
+    "statut_solveur": null,
+    "remarque": "squelette séquentiel simplifié (voir planif/sma/__init__.py)"
+  },
+  "nlp": {
+    "source_preferences": "texte",
+    "jeu_phrases": "gold",
+    "fournisseur": "ollama:qwen2.5:3b (LLM)",
+    "est_llm": true,
+    "nb_phrases": 12,
+    "nb_phrases_acceptees": 9,
+    "nb_phrases_rejetees": 3,
+    "nb_preferences_utilisees": 9,
+    "nb_preferences_reference": 10
+  },
+  "verification_preferences_utilisees": {
+    "valide": true,
+    "taux_preferences_souples": 0.1429,
+    "score_Z": 164
+  }
+}

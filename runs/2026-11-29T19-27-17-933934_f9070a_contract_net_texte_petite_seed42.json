@@ -1,0 +1,73 @@
+{
+  "version_trace": 2,
+  "run_id": "2026-11-29T19-27-17-933934_f9070a_contract_net_texte_petite_seed42",
+  "phase": null,
+  "trace_initiale": null,
+  "date": "2026-11-29T19:27:17.934898",
+  "commit": "d039f20",
+  "modifications_non_commitees": true,
+  "versions": {
+    "python": "3.12.3",
+    "ortools": "9.15.6755",
+    "planif": "0.1.0"
+  },
+  "approche": "contract_net",
+  "instance": "petite_seed42",
+  "empreintes": {
+    "instance_fichier": "data\\instances\\petite_seed42.json",
+    "instance_sha256": "14aad274c71ffdc54a5e2d11011eb1ad336bab922565f265f23811548d99401b",
+    "preferences_fichier": "data\\preferences\\petite_seed42__texte_ollama_qwen2.5-3b.json",
+    "preferences_sha256": "86e597ef3e711dfe9a3d1f7625b18f58aa0d8b1a7d25ac48c29123b062c75343",
+    "preferences_reference_fichier": "data\\preferences\\petite_seed42.json",
+    "preferences_reference_sha256": "8e558ab97e4798392e95609311e491d8a59f663193bd31c8a4d047bd3e884a8a"
+  },
+  "parametres": {
+    "max_tours": 5,
+    "graine_instance": 42,
+    "source_preferences": "traduction:ollama:qwen2.5:3b (LLM)",
+    "llm_modele": "qwen2.5:3b"
+  },
+  "planning": "results\\plannings\\2026-11-29T19-27-17-933934_f9070a_contract_net_texte_petite_seed42.json",
+  "resultats": {
+    "statut_planning": "complet",
+    "valide": true,
+    "nb_placees": 15,
+    "nb_soutenances": 15,
+    "violations_dures": 0,
+    "violations_par_code": {},
+    "taux_preferences_souples": 0.0,
+    "preferences_dures_respectees": "0/0",
+    "regroupement_ecart_total": 5,
+    "score_Z": 47,
+    "temps_s": 0.0018,
+    "messages": 688,
+    "messages_par_performatif": {
+      "ACCEPT-PROPOSAL": 116,
+      "CFP": 150,
+      "INFORM": 242,
+      "PROPOSE": 149,
+      "REFUSE": 1,
+      "REJECT-PROPOSAL": 30
+    },
+    "tours": 2,
+    "max_tours": 5,
+    "statut_solveur": null,
+    "remarque": "squelette séquentiel simplifié (voir planif/sma/__init__.py)"
+  },
+  "nlp": {
+    "source_preferences": "texte",
+    "jeu_phrases": "generateur",
+    "fournisseur": "ollama:qwen2.5:3b (LLM)",
+    "est_llm": true,
+    "nb_phrases": 4,
+    "nb_phrases_acceptees": 4,
+    "nb_phrases_rejetees": 0,
+    "nb_preferences_utilisees": 5,
+    "nb_preferences_reference": 5
+  },
+  "verification_preferences_utilisees": {
+    "valide": true,
+    "taux_preferences_souples": 0.0,
+    "score_Z": 55
+  }
+}

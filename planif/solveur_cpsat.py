@@ -43,7 +43,7 @@ def resoudre(inst: Instance, prefs: list[Preference],
              limite_temps_s: float = LIMITE_TEMPS_REEL_S,
              graine: int = 0, nb_workers: int = 1, agreger_salles: bool = True,
              planning_reference: dict | None = None,
-             poids_stabilite: int = POIDS_STABILITE) -> dict:
+             poids_stabilite: int = POIDS_STABILITE, poids_equilibrage: int = 0) -> dict:
     """Replanification (F8) : si `planning_reference` est fourni, on résout le
     problème COMPLET à nouveau (toutes les soutenances peuvent bouger), mais
     chaque soutenance qui change de créneau coûte `poids_stabilite`. L'ancien
@@ -141,6 +141,18 @@ def resoudre(inst: Instance, prefs: list[Preference],
         par_jour = inst.parametres["creneaux_par_jour"]
         m.Add(sum(g.values()) >= -(-len(siennes) // par_jour))
 
+    # --- Équilibrage entre les jours (application v2 seulement ; 0 = désactivé, expériences inchangées) ---
+    # Cible : N/|D| soutenances par jour, à un près. Écart d'un jour = soutenances au-dessus de ⌈N/|D|⌉ ou
+    # en dessous de ⌊N/|D|⌋. Objectif SECONDAIRE : β · Σ_d écart_d (les contraintes dures restent prioritaires).
+    if poids_equilibrage > 0 and D:
+        bas, haut = len(S) // len(D), -(-len(S) // len(D))
+        for d in D:
+            n_d = sum(a[s, t] for s in S for t in T if jour_de[t] == d)
+            e_d = m.NewIntVar(0, len(S), f"ecart_{d}")
+            m.Add(e_d >= n_d - haut)
+            m.Add(e_d >= bas - n_d)
+            termes.append(poids_equilibrage * e_d)
+
     # --- Stabilité (replanification seulement) ---
     ref_creneau, ref_salle = {}, {}
     if planning_reference is not None:
@@ -221,6 +233,7 @@ def resoudre(inst: Instance, prefs: list[Preference],
             "objectif_interne": solveur.ObjectiveValue() if affectations else None,
             "borne_objectif": solveur.BestObjectiveBound() if affectations else None,
             "agreger_salles": agreger_salles,
+            **({"poids_equilibrage": poids_equilibrage} if poids_equilibrage else {}),
             "nb_variables": len(m.Proto().variables),
             "nb_contraintes": len(m.Proto().constraints),
         },

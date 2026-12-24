@@ -1,7 +1,9 @@
-# Versions figées (N1), testées le 28/11/2026 avec Python 3.12.3 sous Windows 11.
-# Dépendances directes : ortools, pytest. Les autres sont leurs dépendances.
+# Versions figées (N1), testées le 28-29/11/2026 avec Python 3.12.3 sous Windows 11.
+# Dépendances directes : ortools, pytest, streamlit (interface). Les autres sont leurs dépendances.
+# Le LLM local (Ollama + qwen2.5:3b) s'installe à part : voir README.md.
 ortools==9.15.6755
 pytest==9.2.0
+streamlit==1.67.0
 absl-py==2.5.1
 immutabledict==4.3.1
 numpy==2.5.5
@@ -15,3 +17,30 @@ packaging==26.4
 pluggy==1.7.0
 Pygments==2.21.0
 colorama==0.4.6 ; sys_platform == "win32"
+# --- dépendances de streamlit ---
+altair==6.3.0
+anyio==4.16.0
+attrs==26.1.0
+certifi==2026.11.20
+charset-normalizer==3.5.3
+click==8.5.1
+h11==0.16.0
+idna==3.20
+itsdangerous==2.2.0
+Jinja2==3.1.6
+jsonschema==4.26.0
+jsonschema-specifications==2025.9.1
+MarkupSafe==3.0.4
+narwhals==2.29.0
+pillow==13.0.0
+pyarrow==26.0.1
+pydeck==0.9.3
+python-multipart==0.0.34
+referencing==0.37.0
+requests==2.34.2
+rpds-py==2026.9.1
+starlette==1.10.0
+urllib3==2.8.0
+uvicorn==0.55.0
+watchdog==7.1.1
+websockets==17.4

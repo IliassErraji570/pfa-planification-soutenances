@@ -1,0 +1,136 @@
+{
+  "version": "1.0",
+  "description": "Jeu de référence A3 : phrases de préférences annotées à la main. Règles : docs/guide_annotation.md.",
+  "annotateur": "auteur du projet (annotateur unique)",
+  "phrases": [
+    {"id": "G01", "categorie": "jour_a_eviter", "phrase": "Je préfère ne pas siéger le lundi.", "traduisible": true, "preferences": [
+      {"type": "eviter", "dure": false, "jours": ["lundi"], "periodes": [], "creneaux": [], "force": "moyenne"}]},
+    {"id": "G02", "categorie": "jour_a_eviter", "phrase": "Le mercredi ne m'arrange pas trop.", "traduisible": true, "preferences": [
+      {"type": "eviter", "dure": false, "jours": ["mercredi"], "periodes": [], "creneaux": [], "force": "moyenne"}]},
+    {"id": "G03", "categorie": "jour_a_eviter", "phrase": "Si possible, évitez de me programmer le vendredi.", "traduisible": true, "preferences": [
+      {"type": "eviter", "dure": false, "jours": ["vendredi"], "periodes": [], "creneaux": [], "force": "faible"}]},
+    {"id": "G04", "categorie": "jour_a_eviter", "phrase": "Plutôt pas le jeudi, s'il vous plaît.", "traduisible": true, "preferences": [
+      {"type": "eviter", "dure": false, "jours": ["jeudi"], "periodes": [], "creneaux": [], "force": "moyenne"}]},
+    {"id": "G05", "categorie": "jour_a_eviter", "phrase": "J'aimerais autant éviter les mardis.", "traduisible": true, "preferences": [
+      {"type": "eviter", "dure": false, "jours": ["mardi"], "periodes": [], "creneaux": [], "force": "moyenne"}]},
+    {"id": "G06", "categorie": "jour_a_eviter", "phrase": "Pas de soutenance pour moi le lundi ni le mardi, idéalement.", "traduisible": true, "preferences": [
+      {"type": "eviter", "dure": false, "jours": ["lundi", "mardi"], "periodes": [], "creneaux": [], "force": "faible"}]},
+
+    {"id": "G07", "categorie": "demi_journee_a_eviter", "phrase": "Pas le vendredi après-midi, merci.", "traduisible": true, "preferences": [
+      {"type": "eviter", "dure": false, "jours": ["vendredi"], "periodes": ["apres-midi"], "creneaux": [], "force": "moyenne"}]},
+    {"id": "G08", "categorie": "demi_journee_a_eviter", "phrase": "Je voudrais éviter le lundi matin.", "traduisible": true, "preferences": [
+      {"type": "eviter", "dure": false, "jours": ["lundi"], "periodes": ["matin"], "creneaux": [], "force": "moyenne"}]},
+    {"id": "G09", "categorie": "demi_journee_a_eviter", "phrase": "Le mardi après-midi est compliqué pour moi.", "traduisible": true, "preferences": [
+      {"type": "eviter", "dure": false, "jours": ["mardi"], "periodes": ["apres-midi"], "creneaux": [], "force": "moyenne"}],
+     "note": "Refus implicite, sans négation."},
+    {"id": "G10", "categorie": "demi_journee_a_eviter", "phrase": "Évitez absolument le jeudi matin.", "traduisible": true, "preferences": [
+      {"type": "eviter", "dure": false, "jours": ["jeudi"], "periodes": ["matin"], "creneaux": [], "force": "forte"}],
+     "note": "« absolument » = force, pas dureté."},
+    {"id": "G11", "categorie": "demi_journee_a_eviter", "phrase": "Je n'aime pas siéger le mercredi après-midi.", "traduisible": true, "preferences": [
+      {"type": "eviter", "dure": false, "jours": ["mercredi"], "periodes": ["apres-midi"], "creneaux": [], "force": "moyenne"}]},
+    {"id": "G12", "categorie": "demi_journee_a_eviter", "phrase": "Les matinées du vendredi me conviennent mal.", "traduisible": true, "preferences": [
+      {"type": "eviter", "dure": false, "jours": ["vendredi"], "periodes": ["matin"], "creneaux": [], "force": "moyenne"}],
+     "note": "Refus implicite, sans négation."},
+
+    {"id": "G13", "categorie": "heure_precise", "phrase": "Pas avant 10h, je viens de loin.", "traduisible": true, "preferences": [
+      {"type": "eviter", "dure": false, "jours": [], "periodes": [], "creneaux": [1, 2], "force": "moyenne"}]},
+    {"id": "G14", "categorie": "heure_precise", "phrase": "Je dois partir à 15h le mardi.", "traduisible": true, "preferences": [
+      {"type": "eviter", "dure": true, "jours": ["mardi"], "periodes": [], "creneaux": [5, 6], "force": "forte"}],
+     "note": "Obligation de partir = impossibilité ; créneaux qui finissent après 15:00."},
+    {"id": "G15", "categorie": "heure_precise", "phrase": "Je préfère commencer à 8h30.", "traduisible": true, "preferences": [
+      {"type": "souhaiter", "dure": false, "jours": [], "periodes": [], "creneaux": [1], "force": "moyenne"}]},
+    {"id": "G16", "categorie": "heure_precise", "phrase": "Idéalement, mes soutenances après 14h.", "traduisible": true, "preferences": [
+      {"type": "souhaiter", "dure": false, "jours": [], "periodes": [], "creneaux": [4, 5, 6], "force": "faible"}],
+     "note": "Équivalent sémantique de « l'après-midi »."},
+    {"id": "G17", "categorie": "heure_precise", "phrase": "Pas en fin de journée le lundi.", "traduisible": true, "preferences": [
+      {"type": "eviter", "dure": false, "jours": ["lundi"], "periodes": [], "creneaux": [6], "force": "moyenne"}]},
+    {"id": "G18", "categorie": "heure_precise", "phrase": "Le jeudi, je ne suis disponible qu'à partir de 15h.", "traduisible": true, "preferences": [
+      {"type": "eviter", "dure": true, "jours": ["jeudi"], "periodes": [], "creneaux": [1, 2, 3, 4], "force": "forte"}],
+     "note": "Restriction limitée à un jour : eviter dur du complément (guide §2)."},
+    {"id": "G19", "categorie": "heure_precise", "phrase": "En début de matinée, c'est l'idéal pour moi.", "traduisible": true, "preferences": [
+      {"type": "souhaiter", "dure": false, "jours": [], "periodes": [], "creneaux": [1], "force": "moyenne"}]},
+
+    {"id": "G20", "categorie": "periode_souhaitee", "phrase": "Je préfère siéger le matin.", "traduisible": true, "preferences": [
+      {"type": "souhaiter", "dure": false, "jours": [], "periodes": ["matin"], "creneaux": [], "force": "moyenne"}]},
+    {"id": "G21", "categorie": "periode_souhaitee", "phrase": "Les après-midis m'arrangent mieux.", "traduisible": true, "preferences": [
+      {"type": "souhaiter", "dure": false, "jours": [], "periodes": ["apres-midi"], "creneaux": [], "force": "moyenne"}]},
+    {"id": "G22", "categorie": "periode_souhaitee", "phrase": "De préférence le mercredi.", "traduisible": true, "preferences": [
+      {"type": "souhaiter", "dure": false, "jours": ["mercredi"], "periodes": [], "creneaux": [], "force": "faible"}]},
+    {"id": "G23", "categorie": "periode_souhaitee", "phrase": "J'aimerais être programmé en fin de semaine.", "traduisible": true, "preferences": [
+      {"type": "souhaiter", "dure": false, "jours": ["jeudi", "vendredi"], "periodes": [], "creneaux": [], "force": "moyenne"}]},
+    {"id": "G24", "categorie": "periode_souhaitee", "phrase": "Le mardi matin serait parfait.", "traduisible": true, "preferences": [
+      {"type": "souhaiter", "dure": false, "jours": ["mardi"], "periodes": ["matin"], "creneaux": [], "force": "moyenne"}]},
+    {"id": "G25", "categorie": "periode_souhaitee", "phrase": "Mettez-moi plutôt en début de semaine.", "traduisible": true, "preferences": [
+      {"type": "souhaiter", "dure": false, "jours": ["lundi", "mardi"], "periodes": [], "creneaux": [], "force": "moyenne"}]},
+
+    {"id": "G26", "categorie": "regroupement", "phrase": "Je souhaite regrouper toutes mes soutenances.", "traduisible": true, "preferences": [
+      {"type": "regrouper", "dure": false, "jours": [], "periodes": [], "creneaux": [], "force": "moyenne"}]},
+    {"id": "G27", "categorie": "regroupement", "phrase": "Merci de concentrer mes jurys sur une seule journée.", "traduisible": true, "preferences": [
+      {"type": "regrouper", "dure": false, "jours": [], "periodes": [], "creneaux": [], "force": "moyenne"}],
+     "note": "Mentionne les jurys mais reste traduisible."},
+    {"id": "G28", "categorie": "regroupement", "phrase": "Je préfère enchaîner les soutenances sur le moins de jours possible.", "traduisible": true, "preferences": [
+      {"type": "regrouper", "dure": false, "jours": [], "periodes": [], "creneaux": [], "force": "moyenne"}]},
+    {"id": "G29", "categorie": "regroupement", "phrase": "Pouvez-vous mettre mes passages à la suite ?", "traduisible": true, "preferences": [
+      {"type": "regrouper", "dure": false, "jours": [], "periodes": [], "creneaux": [], "force": "moyenne"}]},
+    {"id": "G30", "categorie": "regroupement", "phrase": "Idéalement tout le même jour pour moi.", "traduisible": true, "preferences": [
+      {"type": "regrouper", "dure": false, "jours": [], "periodes": [], "creneaux": [], "force": "faible"}]},
+    {"id": "G31", "categorie": "regroupement", "phrase": "Je ne veux pas venir plusieurs jours, regroupez si possible.", "traduisible": true, "preferences": [
+      {"type": "regrouper", "dure": false, "jours": [], "periodes": [], "creneaux": [], "force": "faible"}]},
+
+    {"id": "G32", "categorie": "indisponibilite_explicite", "phrase": "Je suis absent le jeudi.", "traduisible": true, "preferences": [
+      {"type": "eviter", "dure": true, "jours": ["jeudi"], "periodes": [], "creneaux": [], "force": "forte"}]},
+    {"id": "G33", "categorie": "indisponibilite_explicite", "phrase": "Je ne peux pas être là le lundi matin.", "traduisible": true, "preferences": [
+      {"type": "eviter", "dure": true, "jours": ["lundi"], "periodes": ["matin"], "creneaux": [], "force": "forte"}]},
+    {"id": "G34", "categorie": "indisponibilite_explicite", "phrase": "Indisponible le vendredi toute la journée.", "traduisible": true, "preferences": [
+      {"type": "eviter", "dure": true, "jours": ["vendredi"], "periodes": [], "creneaux": [], "force": "forte"}]},
+    {"id": "G35", "categorie": "indisponibilite_explicite", "phrase": "Je serai en déplacement mardi après-midi.", "traduisible": true, "preferences": [
+      {"type": "eviter", "dure": true, "jours": ["mardi"], "periodes": ["apres-midi"], "creneaux": [], "force": "forte"}]},
+    {"id": "G36", "categorie": "indisponibilite_explicite", "phrase": "J'ai un cours obligatoire le mercredi à 14h.", "traduisible": true, "preferences": [
+      {"type": "eviter", "dure": true, "jours": ["mercredi"], "periodes": [], "creneaux": [4], "force": "forte"}]},
+    {"id": "G37", "categorie": "indisponibilite_explicite", "phrase": "Je ne peux venir que le matin.", "traduisible": true, "preferences": [
+      {"type": "souhaiter", "dure": true, "jours": [], "periodes": ["matin"], "creneaux": [], "force": "forte"}]},
+    {"id": "G38", "categorie": "indisponibilite_explicite", "phrase": "Je ne serai présent que le lundi et le mardi.", "traduisible": true, "preferences": [
+      {"type": "souhaiter", "dure": true, "jours": ["lundi", "mardi"], "periodes": [], "creneaux": [], "force": "forte"}]},
+
+    {"id": "G39", "categorie": "composee", "phrase": "Pas le lundi matin, et si possible regroupez mes soutenances.", "traduisible": true, "preferences": [
+      {"type": "eviter", "dure": false, "jours": ["lundi"], "periodes": ["matin"], "creneaux": [], "force": "moyenne"},
+      {"type": "regrouper", "dure": false, "jours": [], "periodes": [], "creneaux": [], "force": "faible"}]},
+    {"id": "G40", "categorie": "composee", "phrase": "Je suis absent le mercredi, mais le jeudi après-midi me convient bien.", "traduisible": true, "preferences": [
+      {"type": "eviter", "dure": true, "jours": ["mercredi"], "periodes": [], "creneaux": [], "force": "forte"},
+      {"type": "souhaiter", "dure": false, "jours": ["jeudi"], "periodes": ["apres-midi"], "creneaux": [], "force": "moyenne"}]},
+    {"id": "G41", "categorie": "composee", "phrase": "Évitez le vendredi ; je préfère le mardi.", "traduisible": true, "preferences": [
+      {"type": "eviter", "dure": false, "jours": ["vendredi"], "periodes": [], "creneaux": [], "force": "moyenne"},
+      {"type": "souhaiter", "dure": false, "jours": ["mardi"], "periodes": [], "creneaux": [], "force": "moyenne"}]},
+    {"id": "G42", "categorie": "composee", "phrase": "Le matin de préférence, et pas le lundi.", "traduisible": true, "preferences": [
+      {"type": "souhaiter", "dure": false, "jours": [], "periodes": ["matin"], "creneaux": [], "force": "faible"},
+      {"type": "eviter", "dure": false, "jours": ["lundi"], "periodes": [], "creneaux": [], "force": "moyenne"}]},
+    {"id": "G43", "categorie": "composee", "phrase": "Je ne peux pas le jeudi matin et j'aimerais regrouper mes passages.", "traduisible": true, "preferences": [
+      {"type": "eviter", "dure": true, "jours": ["jeudi"], "periodes": ["matin"], "creneaux": [], "force": "forte"},
+      {"type": "regrouper", "dure": false, "jours": [], "periodes": [], "creneaux": [], "force": "moyenne"}]},
+    {"id": "G44", "categorie": "composee", "phrase": "Pas avant 9h30, et pas après 16h.", "traduisible": true, "preferences": [
+      {"type": "eviter", "dure": false, "jours": [], "periodes": [], "creneaux": [1], "force": "moyenne"},
+      {"type": "eviter", "dure": false, "jours": [], "periodes": [], "creneaux": [6], "force": "moyenne"}],
+     "note": "Une préférence par proposition (guide §2)."},
+    {"id": "G45", "categorie": "composee", "phrase": "En congé le lundi ; le reste de la semaine, plutôt l'après-midi.", "traduisible": true, "preferences": [
+      {"type": "eviter", "dure": true, "jours": ["lundi"], "periodes": [], "creneaux": [], "force": "forte"},
+      {"type": "souhaiter", "dure": false, "jours": ["mardi", "mercredi", "jeudi", "vendredi"], "periodes": ["apres-midi"], "creneaux": [], "force": "moyenne"}],
+     "note": "« le reste de la semaine » = mardi à vendredi."},
+
+    {"id": "G46", "categorie": "ambigue_hors_perimetre", "phrase": "Je suis assez flexible.", "traduisible": false, "preferences": [],
+     "raison": "Aucune cible."},
+    {"id": "G47", "categorie": "ambigue_hors_perimetre", "phrase": "Pas trop tôt si possible.", "traduisible": false, "preferences": [],
+     "raison": "Seuil horaire indéfini."},
+    {"id": "G48", "categorie": "ambigue_hors_perimetre", "phrase": "Je ne sais pas encore si je serai là mardi.", "traduisible": false, "preferences": [],
+     "raison": "Incertitude : ni contrainte ni préférence établie."},
+    {"id": "G49", "categorie": "ambigue_hors_perimetre", "phrase": "Pas la semaine prochaine.", "traduisible": false, "preferences": [],
+     "raison": "Date relative hors calendrier."},
+    {"id": "G50", "categorie": "ambigue_hors_perimetre", "phrase": "Je voudrais la salle 3.", "traduisible": false, "preferences": [],
+     "raison": "Hors périmètre (salle)."},
+    {"id": "G51", "categorie": "ambigue_hors_perimetre", "phrase": "Je préfère ne pas être avec le même collègue à chaque fois.", "traduisible": false, "preferences": [],
+     "raison": "Hors périmètre (collègues)."},
+    {"id": "G52", "categorie": "ambigue_hors_perimetre", "phrase": "Disponible samedi matin.", "traduisible": false, "preferences": [],
+     "raison": "Hors calendrier (samedi)."},
+    {"id": "G53", "categorie": "ambigue_hors_perimetre", "phrase": "Comme l'an dernier.", "traduisible": false, "preferences": [],
+     "raison": "Référence à une information inconnue."}
+  ]
+}

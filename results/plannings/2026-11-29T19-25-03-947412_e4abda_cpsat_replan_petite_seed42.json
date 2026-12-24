@@ -1,0 +1,249 @@
+{
+  "instance": "petite_seed42_pert_E07_J2",
+  "approche": "cpsat",
+  "statut": "incomplet",
+  "affectations": [],
+  "non_planifiees": [
+    {
+      "soutenance": "S001",
+      "cause": "aucune solution CP-SAT (statut INFEASIBLE)"
+    },
+    {
+      "soutenance": "S002",
+      "cause": "aucune solution CP-SAT (statut INFEASIBLE)"
+    },
+    {
+      "soutenance": "S003",
+      "cause": "aucune solution CP-SAT (statut INFEASIBLE)"
+    },
+    {
+      "soutenance": "S004",
+      "cause": "aucune solution CP-SAT (statut INFEASIBLE)"
+    },
+    {
+      "soutenance": "S005",
+      "cause": "aucune solution CP-SAT (statut INFEASIBLE)"
+    },
+    {
+      "soutenance": "S006",
+      "cause": "aucune solution CP-SAT (statut INFEASIBLE)"
+    },
+    {
+      "soutenance": "S007",
+      "cause": "aucune solution CP-SAT (statut INFEASIBLE)"
+    },
+    {
+      "soutenance": "S008",
+      "cause": "aucune solution CP-SAT (statut INFEASIBLE)"
+    },
+    {
+      "soutenance": "S009",
+      "cause": "aucune solution CP-SAT (statut INFEASIBLE)"
+    },
+    {
+      "soutenance": "S010",
+      "cause": "aucune solution CP-SAT (statut INFEASIBLE)"
+    },
+    {
+      "soutenance": "S011",
+      "cause": "aucune solution CP-SAT (statut INFEASIBLE)"
+    },
+    {
+      "soutenance": "S012",
+      "cause": "aucune solution CP-SAT (statut INFEASIBLE)"
+    },
+    {
+      "soutenance": "S013",
+      "cause": "aucune solution CP-SAT (statut INFEASIBLE)"
+    },
+    {
+      "soutenance": "S014",
+      "cause": "aucune solution CP-SAT (statut INFEASIBLE)"
+    },
+    {
+      "soutenance": "S015",
+      "cause": "aucune solution CP-SAT (statut INFEASIBLE)"
+    }
+  ],
+  "mesures": {
+    "temps_s": 0.0193,
+    "messages": null,
+    "tours": null,
+    "statut_solveur": "INFEASIBLE",
+    "optimalite_prouvee": false,
+    "arret": "preuve",
+    "reproductible": true,
+    "temps_deterministe": 0.0027,
+    "temps_reel_solveur_s": 0.0117,
+    "parametres_solveur": {
+      "random_seed": 42,
+      "num_workers": 1,
+      "max_deterministic_time": 30.0,
+      "max_time_in_seconds": 120.0
+    },
+    "stabilite": {
+      "poids_stabilite": 20,
+      "nb_references": 15,
+      "mode": "replanification_complete_avec_penalite_de_stabilite"
+    },
+    "objectif_interne": null,
+    "borne_objectif": null,
+    "agreger_salles": true,
+    "nb_variables": 196,
+    "nb_contraintes": 773,
+    "replanification": {
+      "mode": "replanification_complete_avec_penalite_de_stabilite",
+      "perturbation": {
+        "enseignant": "E07",
+        "jour": "J2",
+        "creneaux": [
+          "J2-C1",
+          "J2-C2",
+          "J2-C3",
+          "J2-C4",
+          "J2-C5",
+          "J2-C6"
+        ],
+        "graine": 42,
+        "portee": "toutes_les_approches",
+        "nb_candidats": 12
+      },
+      "affectations_sur_indisponibilite": 0,
+      "nb_impactees": 2,
+      "impactees": [
+        "S003",
+        "S014"
+      ],
+      "nb_deplacees": 0,
+      "deplacees": [],
+      "nb_deplacees_hors_impactees": 0,
+      "nb_changements_salle_seule": 0,
+      "nb_perdues": 15
+    }
+  },
+  "verification": {
+    "valide": false,
+    "complet": false,
+    "nb_soutenances": 15,
+    "nb_placees": 0,
+    "non_placees": [
+      "S001",
+      "S002",
+      "S003",
+      "S004",
+      "S005",
+      "S006",
+      "S007",
+      "S008",
+      "S009",
+      "S010",
+      "S011",
+      "S012",
+      "S013",
+      "S014",
+      "S015"
+    ],
+    "nb_violations_dures": 0,
+    "violations_par_code": {},
+    "violations_dures": [],
+    "preferences_souples": {
+      "total": 2,
+      "satisfaites": 2,
+      "taux": 1.0,
+      "detail": [
+        {
+          "id": "P002",
+          "enseignant": "E05",
+          "type": "eviter",
+          "violations": 0,
+          "satisfaite": true
+        },
+        {
+          "id": "P004",
+          "enseignant": "E06",
+          "type": "eviter",
+          "violations": 0,
+          "satisfaite": true
+        }
+      ]
+    },
+    "preferences_dures": {
+      "total": 0,
+      "respectees": 0
+    },
+    "regroupement": {
+      "enseignants_a_la_borne": 0,
+      "nb_enseignants": 8,
+      "ecart_total": -9,
+      "detail": [
+        {
+          "enseignant": "E01",
+          "charge": 7,
+          "jours_reels": 0,
+          "borne_inferieure": 2,
+          "ecart_a_la_borne": -2
+        },
+        {
+          "enseignant": "E02",
+          "charge": 5,
+          "jours_reels": 0,
+          "borne_inferieure": 1,
+          "ecart_a_la_borne": -1
+        },
+        {
+          "enseignant": "E03",
+          "charge": 5,
+          "jours_reels": 0,
+          "borne_inferieure": 1,
+          "ecart_a_la_borne": -1
+        },
+        {
+          "enseignant": "E04",
+          "charge": 6,
+          "jours_reels": 0,
+          "borne_inferieure": 1,
+          "ecart_a_la_borne": -1
+        },
+        {
+          "enseignant": "E05",
+          "charge": 5,
+          "jours_reels": 0,
+          "borne_inferieure": 1,
+          "ecart_a_la_borne": -1
+        },
+        {
+          "enseignant": "E06",
+          "charge": 6,
+          "jours_reels": 0,
+          "borne_inferieure": 1,
+          "ecart_a_la_borne": -1
+        },
+        {
+          "enseignant": "E07",
+          "charge": 6,
+          "jours_reels": 0,
+          "borne_inferieure": 1,
+          "ecart_a_la_borne": -1
+        },
+        {
+          "enseignant": "E08",
+          "charge": 5,
+          "jours_reels": 0,
+          "borne_inferieure": 1,
+          "ecart_a_la_borne": -1
+        }
+      ]
+    },
+    "score_Z": -41,
+    "phrases_non_traduisibles": 0
+  },
+  "empreintes": {
+    "instance_fichier": "data\\instances\\petite_seed42_pert_E07_J2.json",
+    "instance_sha256": "b67ec548d77b64fa1d705b4dfdc8740606f371700e478439d6a38caad80222f8",
+    "preferences_fichier": "data\\preferences\\petite_seed42.json",
+    "preferences_sha256": "8e558ab97e4798392e95609311e491d8a59f663193bd31c8a4d047bd3e884a8a",
+    "preferences_reference_fichier": "data\\preferences\\petite_seed42.json",
+    "preferences_reference_sha256": "8e558ab97e4798392e95609311e491d8a59f663193bd31c8a4d047bd3e884a8a",
+    "instance_source_sha256": "14aad274c71ffdc54a5e2d11011eb1ad336bab922565f265f23811548d99401b"
+  }
+}

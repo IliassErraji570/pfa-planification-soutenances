@@ -1,0 +1,929 @@
+{
+  "instance": "grande_seed123_pert_E02_J2",
+  "approche": "contract_net",
+  "statut": "complet",
+  "affectations": [
+    {
+      "soutenance": "S001",
+      "creneau": "J1-C1",
+      "salle": "R1",
+      "jury": [
+        "E08",
+        "E07",
+        "E19"
+      ]
+    },
+    {
+      "soutenance": "S002",
+      "creneau": "J2-C2",
+      "salle": "R1",
+      "jury": [
+        "E18",
+        "E16",
+        "E10"
+      ]
+    },
+    {
+      "soutenance": "S003",
+      "creneau": "J4-C4",
+      "salle": "R1",
+      "jury": [
+        "E04",
+        "E12",
+        "E02"
+      ]
+    },
+    {
+      "soutenance": "S004",
+      "creneau": "J1-C5",
+      "salle": "R3",
+      "jury": [
+        "E05",
+        "E20",
+        "E13"
+      ]
+    },
+    {
+      "soutenance": "S005",
+      "creneau": "J1-C2",
+      "salle": "R4",
+      "jury": [
+        "E15",
+        "E17",
+        "E11"
+      ]
+    },
+    {
+      "soutenance": "S006",
+      "creneau": "J1-C1",
+      "salle": "R2",
+      "jury": [
+        "E13",
+        "E01",
+        "E03"
+      ]
+    },
+    {
+      "soutenance": "S007",
+      "creneau": "J1-C3",
+      "salle": "R3",
+      "jury": [
+        "E12",
+        "E14",
+        "E06"
+      ]
+    },
+    {
+      "soutenance": "S008",
+      "creneau": "J1-C5",
+      "salle": "R5",
+      "jury": [
+        "E10",
+        "E09",
+        "E15"
+      ]
+    },
+    {
+      "soutenance": "S009",
+      "creneau": "J3-C6",
+      "salle": "R3",
+      "jury": [
+        "E06",
+        "E18",
+        "E09"
+      ]
+    },
+    {
+      "soutenance": "S010",
+      "creneau": "J1-C4",
+      "salle": "R3",
+      "jury": [
+        "E11",
+        "E14",
+        "E20"
+      ]
+    },
+    {
+      "soutenance": "S011",
+      "creneau": "J1-C1",
+      "salle": "R3",
+      "jury": [
+        "E16",
+        "E04",
+        "E17"
+      ]
+    },
+    {
+      "soutenance": "S012",
+      "creneau": "J1-C6",
+      "salle": "R4",
+      "jury": [
+        "E07",
+        "E08",
+        "E01"
+      ]
+    },
+    {
+      "soutenance": "S013",
+      "creneau": "J1-C4",
+      "salle": "R1",
+      "jury": [
+        "E01",
+        "E19",
+        "E02"
+      ]
+    },
+    {
+      "soutenance": "S014",
+      "creneau": "J1-C4",
+      "salle": "R2",
+      "jury": [
+        "E17",
+        "E05",
+        "E03"
+      ]
+    },
+    {
+      "soutenance": "S015",
+      "creneau": "J2-C5",
+      "salle": "R2",
+      "jury": [
+        "E20",
+        "E12",
+        "E15"
+      ]
+    },
+    {
+      "soutenance": "S016",
+      "creneau": "J1-C2",
+      "salle": "R1",
+      "jury": [
+        "E19",
+        "E16",
+        "E04"
+      ]
+    },
+    {
+      "soutenance": "S017",
+      "creneau": "J3-C5",
+      "salle": "R2",
+      "jury": [
+        "E14",
+        "E03",
+        "E06"
+      ]
+    },
+    {
+      "soutenance": "S018",
+      "creneau": "J3-C2",
+      "salle": "R1",
+      "jury": [
+        "E03",
+        "E10",
+        "E18"
+      ]
+    },
+    {
+      "soutenance": "S019",
+      "creneau": "J1-C6",
+      "salle": "R1",
+      "jury": [
+        "E09",
+        "E13",
+        "E02"
+      ]
+    },
+    {
+      "soutenance": "S020",
+      "creneau": "J4-C6",
+      "salle": "R1",
+      "jury": [
+        "E02",
+        "E11",
+        "E05"
+      ]
+    },
+    {
+      "soutenance": "S021",
+      "creneau": "J1-C3",
+      "salle": "R1",
+      "jury": [
+        "E08",
+        "E07",
+        "E19"
+      ]
+    },
+    {
+      "soutenance": "S022",
+      "creneau": "J3-C3",
+      "salle": "R1",
+      "jury": [
+        "E18",
+        "E14",
+        "E07"
+      ]
+    },
+    {
+      "soutenance": "S023",
+      "creneau": "J3-C5",
+      "salle": "R3",
+      "jury": [
+        "E04",
+        "E09",
+        "E20"
+      ]
+    },
+    {
+      "soutenance": "S024",
+      "creneau": "J3-C6",
+      "salle": "R2",
+      "jury": [
+        "E05",
+        "E17",
+        "E16"
+      ]
+    },
+    {
+      "soutenance": "S025",
+      "creneau": "J1-C1",
+      "salle": "R5",
+      "jury": [
+        "E15",
+        "E10",
+        "E11"
+      ]
+    },
+    {
+      "soutenance": "S026",
+      "creneau": "J3-C4",
+      "salle": "R5",
+      "jury": [
+        "E13",
+        "E06",
+        "E08"
+      ]
+    },
+    {
+      "soutenance": "S027",
+      "creneau": "J3-C4",
+      "salle": "R3",
+      "jury": [
+        "E12",
+        "E01",
+        "E09"
+      ]
+    },
+    {
+      "soutenance": "S028",
+      "creneau": "J2-C3",
+      "salle": "R1",
+      "jury": [
+        "E10",
+        "E06",
+        "E18"
+      ]
+    },
+    {
+      "soutenance": "S029",
+      "creneau": "J2-C1",
+      "salle": "R2",
+      "jury": [
+        "E06",
+        "E11",
+        "E12"
+      ]
+    },
+    {
+      "soutenance": "S030",
+      "creneau": "J1-C6",
+      "salle": "R2",
+      "jury": [
+        "E11",
+        "E03",
+        "E20"
+      ]
+    },
+    {
+      "soutenance": "S031",
+      "creneau": "J3-C4",
+      "salle": "R1",
+      "jury": [
+        "E16",
+        "E02",
+        "E07"
+      ]
+    },
+    {
+      "soutenance": "S032",
+      "creneau": "J3-C5",
+      "salle": "R4",
+      "jury": [
+        "E07",
+        "E05",
+        "E13"
+      ]
+    },
+    {
+      "soutenance": "S033",
+      "creneau": "J1-C5",
+      "salle": "R2",
+      "jury": [
+        "E01",
+        "E19",
+        "E08"
+      ]
+    },
+    {
+      "soutenance": "S034",
+      "creneau": "J1-C6",
+      "salle": "R5",
+      "jury": [
+        "E17",
+        "E14",
+        "E15"
+      ]
+    },
+    {
+      "soutenance": "S035",
+      "creneau": "J1-C3",
+      "salle": "R2",
+      "jury": [
+        "E20",
+        "E04",
+        "E03"
+      ]
+    },
+    {
+      "soutenance": "S036",
+      "creneau": "J1-C6",
+      "salle": "R3",
+      "jury": [
+        "E19",
+        "E05",
+        "E16"
+      ]
+    },
+    {
+      "soutenance": "S037",
+      "creneau": "J1-C2",
+      "salle": "R3",
+      "jury": [
+        "E14",
+        "E13",
+        "E09"
+      ]
+    },
+    {
+      "soutenance": "S038",
+      "creneau": "J3-C3",
+      "salle": "R2",
+      "jury": [
+        "E03",
+        "E04",
+        "E10"
+      ]
+    },
+    {
+      "soutenance": "S039",
+      "creneau": "J1-C4",
+      "salle": "R4",
+      "jury": [
+        "E09",
+        "E15",
+        "E08"
+      ]
+    },
+    {
+      "soutenance": "S040",
+      "creneau": "J3-C5",
+      "salle": "R1",
+      "jury": [
+        "E02",
+        "E18",
+        "E17"
+      ]
+    },
+    {
+      "soutenance": "S041",
+      "creneau": "J3-C5",
+      "salle": "R5",
+      "jury": [
+        "E08",
+        "E01",
+        "E12"
+      ]
+    },
+    {
+      "soutenance": "S042",
+      "creneau": "J2-C4",
+      "salle": "R2",
+      "jury": [
+        "E18",
+        "E05",
+        "E01"
+      ]
+    },
+    {
+      "soutenance": "S043",
+      "creneau": "J1-C5",
+      "salle": "R4",
+      "jury": [
+        "E04",
+        "E14",
+        "E16"
+      ]
+    },
+    {
+      "soutenance": "S044",
+      "creneau": "J2-C6",
+      "salle": "R3",
+      "jury": [
+        "E05",
+        "E15",
+        "E20"
+      ]
+    },
+    {
+      "soutenance": "S045",
+      "creneau": "J1-C3",
+      "salle": "R4",
+      "jury": [
+        "E15",
+        "E11",
+        "E13"
+      ]
+    },
+    {
+      "soutenance": "S046",
+      "creneau": "J2-C1",
+      "salle": "R1",
+      "jury": [
+        "E13",
+        "E10",
+        "E19"
+      ]
+    },
+    {
+      "soutenance": "S047",
+      "creneau": "J3-C6",
+      "salle": "R1",
+      "jury": [
+        "E12",
+        "E07",
+        "E02"
+      ]
+    },
+    {
+      "soutenance": "S048",
+      "creneau": "J4-C1",
+      "salle": "R1",
+      "jury": [
+        "E10",
+        "E06",
+        "E17"
+      ]
+    },
+    {
+      "soutenance": "S049",
+      "creneau": "J1-C2",
+      "salle": "R5",
+      "jury": [
+        "E06",
+        "E01",
+        "E08"
+      ]
+    },
+    {
+      "soutenance": "S050",
+      "creneau": "J3-C2",
+      "salle": "R2",
+      "jury": [
+        "E11",
+        "E16",
+        "E07"
+      ]
+    },
+    {
+      "soutenance": "S051",
+      "creneau": "J3-C1",
+      "salle": "R1",
+      "jury": [
+        "E16",
+        "E09",
+        "E19"
+      ]
+    },
+    {
+      "soutenance": "S052",
+      "creneau": "J1-C2",
+      "salle": "R2",
+      "jury": [
+        "E07",
+        "E03",
+        "E20"
+      ]
+    },
+    {
+      "soutenance": "S053",
+      "creneau": "J4-C5",
+      "salle": "R1",
+      "jury": [
+        "E01",
+        "E02",
+        "E12"
+      ]
+    },
+    {
+      "soutenance": "S054",
+      "creneau": "J3-C4",
+      "salle": "R4",
+      "jury": [
+        "E17",
+        "E04",
+        "E18"
+      ]
+    },
+    {
+      "soutenance": "S055",
+      "creneau": "J3-C4",
+      "salle": "R2",
+      "jury": [
+        "E20",
+        "E14",
+        "E19"
+      ]
+    },
+    {
+      "soutenance": "S056",
+      "creneau": "J2-C6",
+      "salle": "R2",
+      "jury": [
+        "E19",
+        "E04",
+        "E11"
+      ]
+    },
+    {
+      "soutenance": "S057",
+      "creneau": "J3-C1",
+      "salle": "R2",
+      "jury": [
+        "E14",
+        "E03",
+        "E13"
+      ]
+    },
+    {
+      "soutenance": "S058",
+      "creneau": "J1-C5",
+      "salle": "R1",
+      "jury": [
+        "E03",
+        "E02",
+        "E17"
+      ]
+    },
+    {
+      "soutenance": "S059",
+      "creneau": "J1-C1",
+      "salle": "R4",
+      "jury": [
+        "E09",
+        "E05",
+        "E12"
+      ]
+    },
+    {
+      "soutenance": "S060",
+      "creneau": "J3-C1",
+      "salle": "R3",
+      "jury": [
+        "E02",
+        "E08",
+        "E18"
+      ]
+    }
+  ],
+  "non_planifiees": [],
+  "mesures": {
+    "temps_s": 0.0006,
+    "messages": 109,
+    "messages_par_performatif": {
+      "ACCEPT-PROPOSAL": 12,
+      "CFP": 24,
+      "INFORM": 25,
+      "PROPOSE": 24,
+      "REJECT-PROPOSAL": 24
+    },
+    "tours": 1,
+    "max_tours": 5,
+    "statut_solveur": null,
+    "mode_replanification": "reparation_locale",
+    "echecs_reparation_locale": [],
+    "remarque": "squelette séquentiel simplifié (voir planif/sma/__init__.py)",
+    "replanification": {
+      "mode": "reparation_locale",
+      "perturbation": {
+        "enseignant": "E02",
+        "jour": "J2",
+        "creneaux": [
+          "J2-C1",
+          "J2-C2",
+          "J2-C3",
+          "J2-C4",
+          "J2-C5",
+          "J2-C6"
+        ],
+        "graine": 123,
+        "portee": "toutes_les_approches",
+        "nb_candidats": 41
+      },
+      "affectations_sur_indisponibilite": 0,
+      "nb_impactees": 3,
+      "impactees": [
+        "S003",
+        "S020",
+        "S053"
+      ],
+      "nb_deplacees": 3,
+      "deplacees": [
+        "S003",
+        "S020",
+        "S053"
+      ],
+      "nb_deplacees_hors_impactees": 0,
+      "nb_changements_salle_seule": 0,
+      "nb_perdues": 0
+    }
+  },
+  "verification": {
+    "valide": true,
+    "complet": true,
+    "nb_soutenances": 60,
+    "nb_placees": 60,
+    "non_placees": [],
+    "nb_violations_dures": 0,
+    "violations_par_code": {},
+    "violations_dures": [],
+    "preferences_souples": {
+      "total": 13,
+      "satisfaites": 7,
+      "taux": 0.5385,
+      "detail": [
+        {
+          "id": "P001",
+          "enseignant": "E01",
+          "type": "eviter",
+          "violations": 1,
+          "satisfaite": false
+        },
+        {
+          "id": "P002",
+          "enseignant": "E02",
+          "type": "souhaiter",
+          "violations": 1,
+          "satisfaite": false
+        },
+        {
+          "id": "P003",
+          "enseignant": "E04",
+          "type": "eviter",
+          "violations": 0,
+          "satisfaite": true
+        },
+        {
+          "id": "P004",
+          "enseignant": "E05",
+          "type": "souhaiter",
+          "violations": 1,
+          "satisfaite": false
+        },
+        {
+          "id": "P005",
+          "enseignant": "E06",
+          "type": "souhaiter",
+          "violations": 3,
+          "satisfaite": false
+        },
+        {
+          "id": "P006",
+          "enseignant": "E08",
+          "type": "eviter",
+          "violations": 0,
+          "satisfaite": true
+        },
+        {
+          "id": "P007",
+          "enseignant": "E09",
+          "type": "eviter",
+          "violations": 0,
+          "satisfaite": true
+        },
+        {
+          "id": "P009",
+          "enseignant": "E12",
+          "type": "eviter",
+          "violations": 1,
+          "satisfaite": false
+        },
+        {
+          "id": "P011",
+          "enseignant": "E13",
+          "type": "eviter",
+          "violations": 0,
+          "satisfaite": true
+        },
+        {
+          "id": "P012",
+          "enseignant": "E14",
+          "type": "eviter",
+          "violations": 0,
+          "satisfaite": true
+        },
+        {
+          "id": "P013",
+          "enseignant": "E15",
+          "type": "eviter",
+          "violations": 0,
+          "satisfaite": true
+        },
+        {
+          "id": "P014",
+          "enseignant": "E16",
+          "type": "eviter",
+          "violations": 0,
+          "satisfaite": true
+        },
+        {
+          "id": "P017",
+          "enseignant": "E20",
+          "type": "souhaiter",
+          "violations": 2,
+          "satisfaite": false
+        }
+      ]
+    },
+    "preferences_dures": {
+      "total": 0,
+      "respectees": 0
+    },
+    "regroupement": {
+      "enseignants_a_la_borne": 7,
+      "nb_enseignants": 20,
+      "ecart_total": 20,
+      "detail": [
+        {
+          "enseignant": "E01",
+          "charge": 9,
+          "jours_reels": 4,
+          "borne_inferieure": 2,
+          "ecart_a_la_borne": 2
+        },
+        {
+          "enseignant": "E02",
+          "charge": 10,
+          "jours_reels": 3,
+          "borne_inferieure": 2,
+          "ecart_a_la_borne": 1
+        },
+        {
+          "enseignant": "E03",
+          "charge": 10,
+          "jours_reels": 2,
+          "borne_inferieure": 2,
+          "ecart_a_la_borne": 0
+        },
+        {
+          "enseignant": "E04",
+          "charge": 9,
+          "jours_reels": 4,
+          "borne_inferieure": 2,
+          "ecart_a_la_borne": 2
+        },
+        {
+          "enseignant": "E05",
+          "charge": 9,
+          "jours_reels": 4,
+          "borne_inferieure": 2,
+          "ecart_a_la_borne": 2
+        },
+        {
+          "enseignant": "E06",
+          "charge": 8,
+          "jours_reels": 4,
+          "borne_inferieure": 2,
+          "ecart_a_la_borne": 2
+        },
+        {
+          "enseignant": "E07",
+          "charge": 9,
+          "jours_reels": 2,
+          "borne_inferieure": 2,
+          "ecart_a_la_borne": 0
+        },
+        {
+          "enseignant": "E08",
+          "charge": 9,
+          "jours_reels": 2,
+          "borne_inferieure": 2,
+          "ecart_a_la_borne": 0
+        },
+        {
+          "enseignant": "E09",
+          "charge": 9,
+          "jours_reels": 2,
+          "borne_inferieure": 2,
+          "ecart_a_la_borne": 0
+        },
+        {
+          "enseignant": "E10",
+          "charge": 8,
+          "jours_reels": 4,
+          "borne_inferieure": 2,
+          "ecart_a_la_borne": 2
+        },
+        {
+          "enseignant": "E11",
+          "charge": 9,
+          "jours_reels": 4,
+          "borne_inferieure": 2,
+          "ecart_a_la_borne": 2
+        },
+        {
+          "enseignant": "E12",
+          "charge": 9,
+          "jours_reels": 4,
+          "borne_inferieure": 2,
+          "ecart_a_la_borne": 2
+        },
+        {
+          "enseignant": "E13",
+          "charge": 9,
+          "jours_reels": 3,
+          "borne_inferieure": 2,
+          "ecart_a_la_borne": 1
+        },
+        {
+          "enseignant": "E14",
+          "charge": 9,
+          "jours_reels": 2,
+          "borne_inferieure": 2,
+          "ecart_a_la_borne": 0
+        },
+        {
+          "enseignant": "E15",
+          "charge": 8,
+          "jours_reels": 2,
+          "borne_inferieure": 2,
+          "ecart_a_la_borne": 0
+        },
+        {
+          "enseignant": "E16",
+          "charge": 9,
+          "jours_reels": 3,
+          "borne_inferieure": 2,
+          "ecart_a_la_borne": 1
+        },
+        {
+          "enseignant": "E17",
+          "charge": 9,
+          "jours_reels": 3,
+          "borne_inferieure": 2,
+          "ecart_a_la_borne": 1
+        },
+        {
+          "enseignant": "E18",
+          "charge": 9,
+          "jours_reels": 2,
+          "borne_inferieure": 2,
+          "ecart_a_la_borne": 0
+        },
+        {
+          "enseignant": "E19",
+          "charge": 10,
+          "jours_reels": 3,
+          "borne_inferieure": 2,
+          "ecart_a_la_borne": 1
+        },
+        {
+          "enseignant": "E20",
+          "charge": 9,
+          "jours_reels": 3,
+          "borne_inferieure": 2,
+          "ecart_a_la_borne": 1
+        }
+      ]
+    },
+    "score_Z": 93,
+    "phrases_non_traduisibles": 0
+  },
+  "empreintes": {
+    "instance_fichier": "data\\instances\\grande_seed123_pert_E02_J2.json",
+    "instance_sha256": "b6a97f6f5b3508c27c6ab1efa9cc13fba36a6e861b59fed7814ece31be568eb8",
+    "preferences_fichier": "data\\preferences\\grande_seed123.json",
+    "preferences_sha256": "8fdcb6c16687ec9f4bc8b519ec65111572f592e76962885546118874ea5c54c6",
+    "preferences_reference_fichier": "data\\preferences\\grande_seed123.json",
+    "preferences_reference_sha256": "8fdcb6c16687ec9f4bc8b519ec65111572f592e76962885546118874ea5c54c6",
+    "instance_source_sha256": "8a7cffb71bf2f534dafb759cca43231c72b9c0cc0c6051b8eceb1c0b02eed647"
+  }
+}

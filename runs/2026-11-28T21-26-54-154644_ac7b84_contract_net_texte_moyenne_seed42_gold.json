@@ -1,0 +1,72 @@
+{
+  "version_trace": 2,
+  "run_id": "2026-11-28T21-26-54-154644_ac7b84_contract_net_texte_moyenne_seed42_gold",
+  "phase": null,
+  "trace_initiale": null,
+  "date": "2026-11-28T21:26:54.155684",
+  "commit": "d039f20",
+  "modifications_non_commitees": true,
+  "versions": {
+    "python": "3.12.3",
+    "ortools": "9.15.6755",
+    "planif": "0.1.0"
+  },
+  "approche": "contract_net",
+  "instance": "moyenne_seed42_gold",
+  "empreintes": {
+    "instance_fichier": "data\\instances\\moyenne_seed42_gold.json",
+    "instance_sha256": "35661450dbc72bb2f3935c5325d90cfc243c5cde8a5952ab9761ebaa1de73526",
+    "preferences_fichier": "data\\preferences\\moyenne_seed42_gold__texte_regles.json",
+    "preferences_sha256": "b59c8ca376e5d17ab77a4e23e00dc753f587c4b954a8fcf8561929cae50b09a7",
+    "preferences_reference_fichier": "data\\preferences\\moyenne_seed42_gold.json",
+    "preferences_reference_sha256": "ffe277e285d9ef86eb25c88d49ec83145d0b68ab87a37080b43d407ad9728207"
+  },
+  "parametres": {
+    "max_tours": 5,
+    "graine_instance": 42,
+    "source_preferences": "traduction:regles (baseline NON-LLM)",
+    "llm_modele": null
+  },
+  "planning": "results\\plannings\\2026-11-28T21-26-54-154644_ac7b84_contract_net_texte_moyenne_seed42_gold.json",
+  "resultats": {
+    "statut_planning": "incomplet",
+    "valide": false,
+    "nb_placees": 28,
+    "nb_soutenances": 30,
+    "violations_dures": 0,
+    "violations_par_code": {},
+    "taux_preferences_souples": 0.1429,
+    "preferences_dures_respectees": "3/3",
+    "regroupement_ecart_total": 6,
+    "score_Z": 84,
+    "temps_s": 0.0115,
+    "messages": 3828,
+    "messages_par_performatif": {
+      "ACCEPT-PROPOSAL": 552,
+      "CFP": 900,
+      "INFORM": 1164,
+      "PROPOSE": 900,
+      "REJECT-PROPOSAL": 312
+    },
+    "tours": 5,
+    "max_tours": 5,
+    "statut_solveur": null,
+    "remarque": "squelette séquentiel simplifié (voir planif/sma/__init__.py)"
+  },
+  "nlp": {
+    "source_preferences": "texte",
+    "jeu_phrases": "gold",
+    "fournisseur": "regles (baseline NON-LLM)",
+    "est_llm": false,
+    "nb_phrases": 12,
+    "nb_phrases_acceptees": 10,
+    "nb_phrases_rejetees": 2,
+    "nb_preferences_utilisees": 11,
+    "nb_preferences_reference": 11
+  },
+  "verification_preferences_utilisees": {
+    "valide": false,
+    "taux_preferences_souples": 0.1429,
+    "score_Z": 84
+  }
+}

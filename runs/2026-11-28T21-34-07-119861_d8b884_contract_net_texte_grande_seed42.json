@@ -1,0 +1,72 @@
+{
+  "version_trace": 2,
+  "run_id": "2026-11-28T21-34-07-119861_d8b884_contract_net_texte_grande_seed42",
+  "phase": null,
+  "trace_initiale": null,
+  "date": "2026-11-28T21:34:07.120862",
+  "commit": "d039f20",
+  "modifications_non_commitees": true,
+  "versions": {
+    "python": "3.12.3",
+    "ortools": "9.15.6755",
+    "planif": "0.1.0"
+  },
+  "approche": "contract_net",
+  "instance": "grande_seed42",
+  "empreintes": {
+    "instance_fichier": "data\\instances\\grande_seed42.json",
+    "instance_sha256": "b2321cf26251508f504f1d3e79090142d81e90619ca4168128db0a7425bf9a45",
+    "preferences_fichier": "data\\preferences\\grande_seed42__texte_regles.json",
+    "preferences_sha256": "b13e12eb8c0033e7e6274cb637bacfe20060745fc83f165a604e40de9d34cdd6",
+    "preferences_reference_fichier": "data\\preferences\\grande_seed42.json",
+    "preferences_reference_sha256": "37a513bd56028c0c0686ffb717a299c419e450783812e8e8fd1bbdb5b898bb41"
+  },
+  "parametres": {
+    "max_tours": 5,
+    "graine_instance": 42,
+    "source_preferences": "traduction:regles (baseline NON-LLM)",
+    "llm_modele": null
+  },
+  "planning": "results\\plannings\\2026-11-28T21-34-07-119861_d8b884_contract_net_texte_grande_seed42.json",
+  "resultats": {
+    "statut_planning": "complet",
+    "valide": true,
+    "nb_placees": 60,
+    "nb_soutenances": 60,
+    "violations_dures": 0,
+    "violations_par_code": {},
+    "taux_preferences_souples": 0.7778,
+    "preferences_dures_respectees": "2/2",
+    "regroupement_ecart_total": 15,
+    "score_Z": 57,
+    "temps_s": 0.0083,
+    "messages": 1920,
+    "messages_par_performatif": {
+      "ACCEPT-PROPOSAL": 240,
+      "CFP": 480,
+      "INFORM": 480,
+      "PROPOSE": 480,
+      "REJECT-PROPOSAL": 240
+    },
+    "tours": 1,
+    "max_tours": 5,
+    "statut_solveur": null,
+    "remarque": "squelette séquentiel simplifié (voir planif/sma/__init__.py)"
+  },
+  "nlp": {
+    "source_preferences": "texte",
+    "jeu_phrases": "generateur",
+    "fournisseur": "regles (baseline NON-LLM)",
+    "est_llm": false,
+    "nb_phrases": 14,
+    "nb_phrases_acceptees": 14,
+    "nb_phrases_rejetees": 0,
+    "nb_preferences_utilisees": 18,
+    "nb_preferences_reference": 18
+  },
+  "verification_preferences_utilisees": {
+    "valide": true,
+    "taux_preferences_souples": 0.7778,
+    "score_Z": 60
+  }
+}

@@ -28,7 +28,7 @@ ID_COORD = "coordinateur"
 
 class Coordinateur:
     def __init__(self, inst: Instance, prefs: list[Preference], max_tours: int = 5,
-                 nb_options: int = 3, garder_journal: bool = False):
+                 nb_options: int = 3, garder_journal: bool = False, poids_equilibrage: int = 0):
         self.inst = inst
         self.max_tours = max_tours
         self.nb_options = nb_options          # options essayées si une confirmation échoue
@@ -38,6 +38,14 @@ class Coordinateur:
         T = inst.ids_creneaux()
         self.ordre_creneaux = {t: i for i, t in enumerate(T)}
         jour_de = {c.id: c.jour for c in inst.creneaux}
+        # Équilibrage entre les jours (application v2 ; 0 = désactivé, comportement historique inchangé).
+        # Information PUBLIQUE du coordinateur : nombre de soutenances déjà confirmées par jour.
+        self.poids_equilibrage = poids_equilibrage
+        self.jour_de = jour_de
+        nb_jours = max(len(inst.jours), 1)
+        self.cible_basse = len(inst.soutenances) // nb_jours
+        self.cible_haute = -(-len(inst.soutenances) // nb_jours)
+        self.charge_jour: dict[str, int] = {}
         self.salles = [AgentSalle(r.id, T) for r in inst.salles]
         self.enseignants = {}
         for e in inst.enseignants:
@@ -56,6 +64,18 @@ class Coordinateur:
     def _envoyer(self, dest: str, perf: P, contenu: dict, conv: str) -> Message | None:
         return self.bus.envoyer(Message(ID_COORD, dest, perf, contenu, conv))
 
+    def _penalite_jour(self, n: int) -> int:
+        """Écart d'un jour à la cible [⌊N/|D|⌋, ⌈N/|D|⌉] (même définition que le terme CP-SAT)."""
+        return max(0, n - self.cible_haute) + max(0, self.cible_basse - n)
+
+    def _cout_equilibrage(self, t: str) -> int:
+        """Variation RÉELLE de la pénalité d'équilibrage si la soutenance est placée au créneau t, calculée sur
+        la charge du jour au moment de l'affectation (et non un bonus / malus constant)."""
+        if not self.poids_equilibrage:
+            return 0
+        n = self.charge_jour.get(self.jour_de[t], 0)
+        return self.poids_equilibrage * (self._penalite_jour(n + 1) - self._penalite_jour(n))
+
     # ------------------------------------------------------------------
     def executer(self) -> dict:
         debut = time.perf_counter()
@@ -66,6 +86,7 @@ class Coordinateur:
         meilleur, tours = None, 0
         for tour in range(1, self.max_tours + 1):
             tours = tour
+            self.charge_jour = {}
             if tour > 1:
                 for agent_id in list(self.bus.agents):
                     if agent_id != ID_COORD:
@@ -98,6 +119,7 @@ class Coordinateur:
                 "tours": tours,
                 "max_tours": self.max_tours,
                 "statut_solveur": None,
+                **({"poids_equilibrage": self.poids_equilibrage} if self.poids_equilibrage else {}),  # β = 0 : mesures inchangées
                 "remarque": "squelette séquentiel simplifié (voir planif/sma/__init__.py)",
             },
         }
@@ -144,7 +166,8 @@ class Coordinateur:
         for t in communs:
             salle = next(sid for sid in sorted(offres_salles) if t in offres_salles[sid])
             stabilite = poids_stabilite if creneau_initial is not None and t != creneau_initial else 0
-            options.append((sum(c[t] for c in couts.values()) + stabilite, self.ordre_creneaux[t], t, salle))
+            options.append((sum(c[t] for c in couts.values()) + stabilite + self._cout_equilibrage(t),
+                            self.ordre_creneaux[t], t, salle))
         options.sort()
         if not options:
             rejeter_salles()
@@ -166,6 +189,7 @@ class Coordinateur:
                     self._envoyer(agent_id, P.INFORM, {"action": "confirmer", "soutenance": s.id,
                                                        "creneau": t}, conv)
                 rejeter_salles(sauf=salle)
+                self.charge_jour[self.jour_de[t]] = self.charge_jour.get(self.jour_de[t], 0) + 1
                 return {"soutenance": s.id, "creneau": t, "salle": salle, "jury": list(s.jury)}
             for agent_id in reserves:   # annulation de toutes les réservations temporaires
                 self._envoyer(agent_id, P.REJECT_PROPOSAL, {"action": "annuler", "soutenance": s.id,
@@ -192,6 +216,7 @@ class Coordinateur:
         meilleur, tours = None, 0
         for tour in range(1, self.max_tours + 1):
             tours = tour
+            self.charge_jour = {}
             for agent_id in list(self.bus.agents):
                 if agent_id != ID_COORD:
                     self._envoyer(agent_id, P.INFORM, {"action": "reinitialiser"}, f"repli{tour}")
@@ -249,6 +274,9 @@ class Coordinateur:
                                                             "creneau": af["creneau"]}, "perturbation")
         # 4. Réparation locale
         conservees = [af for af in planning_initial["affectations"] if af["soutenance"] not in ids_impactees]
+        self.charge_jour = {}
+        for af in conservees:
+            self.charge_jour[self.jour_de[af["creneau"]]] = self.charge_jour.get(self.jour_de[af["creneau"]], 0) + 1
         charge = {e.id: len(self.inst.soutenances_de(e.id)) for e in self.inst.enseignants}
         ordre = sorted((sout[s] for s in ids_impactees), key=lambda s: -sum(charge[m] for m in s.jury))
         nouvelles, echecs = [], {}
@@ -282,6 +310,7 @@ class Coordinateur:
                 "tours": tours,
                 "max_tours": self.max_tours,
                 "statut_solveur": None,
+                **({"poids_equilibrage": self.poids_equilibrage} if self.poids_equilibrage else {}),  # β = 0 : mesures inchangées
                 "mode_replanification": mode,
                 "echecs_reparation_locale": (sorted(set(ids_impactees) - {n["soutenance"] for n in nouvelles})
                                              if mode != "reparation_locale" else []),
@@ -290,11 +319,12 @@ class Coordinateur:
         }
 
 
-def negocier(inst: Instance, prefs: list[Preference], max_tours: int = 5) -> dict:
-    return Coordinateur(inst, prefs, max_tours=max_tours).executer()
+def negocier(inst: Instance, prefs: list[Preference], max_tours: int = 5, poids_equilibrage: int = 0) -> dict:
+    return Coordinateur(inst, prefs, max_tours=max_tours, poids_equilibrage=poids_equilibrage).executer()
 
 
 def replanifier(inst_perturbee: Instance, prefs: list[Preference], planning_initial: dict,
-                perturbation: dict, max_tours: int = 5, poids_stabilite: int = POIDS_STABILITE) -> dict:
-    return Coordinateur(inst_perturbee, prefs, max_tours=max_tours).replanifier(
+                perturbation: dict, max_tours: int = 5, poids_stabilite: int = POIDS_STABILITE,
+                poids_equilibrage: int = 0) -> dict:
+    return Coordinateur(inst_perturbee, prefs, max_tours=max_tours, poids_equilibrage=poids_equilibrage).replanifier(
         planning_initial, perturbation, poids_stabilite)

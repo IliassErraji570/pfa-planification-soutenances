@@ -1,0 +1,406 @@
+{
+  "meta": {
+    "nom": "petite_seed2026_gold",
+    "taille": "petite",
+    "graine": 2026,
+    "version_generateur": "0.1.0",
+    "coherence": {
+      "conditions_necessaires_ok": true,
+      "problemes": [],
+      "avertissements": [],
+      "realisabilite": "non prouvée : à confirmer par CP-SAT"
+    },
+    "jeu_phrases": {
+      "source": "gold",
+      "fichier": "preferences_gold.json",
+      "version": "1.0",
+      "graine": 2026,
+      "nb_eligibles": 36,
+      "essais_ecartes_marge_H7": 1
+    }
+  },
+  "parametres": {
+    "taille_jury": 3,
+    "duree_creneau_min": 60,
+    "creneaux_par_jour": 6
+  },
+  "jours": [
+    {
+      "id": "J1",
+      "libelle": "lundi"
+    },
+    {
+      "id": "J2",
+      "libelle": "mardi"
+    }
+  ],
+  "creneaux": [
+    {
+      "id": "J1-C1",
+      "jour": "J1",
+      "jour_libelle": "lundi",
+      "index": 1,
+      "debut": "08:30",
+      "fin": "09:30",
+      "periode": "matin"
+    },
+    {
+      "id": "J1-C2",
+      "jour": "J1",
+      "jour_libelle": "lundi",
+      "index": 2,
+      "debut": "09:30",
+      "fin": "10:30",
+      "periode": "matin"
+    },
+    {
+      "id": "J1-C3",
+      "jour": "J1",
+      "jour_libelle": "lundi",
+      "index": 3,
+      "debut": "10:30",
+      "fin": "11:30",
+      "periode": "matin"
+    },
+    {
+      "id": "J1-C4",
+      "jour": "J1",
+      "jour_libelle": "lundi",
+      "index": 4,
+      "debut": "14:00",
+      "fin": "15:00",
+      "periode": "apres-midi"
+    },
+    {
+      "id": "J1-C5",
+      "jour": "J1",
+      "jour_libelle": "lundi",
+      "index": 5,
+      "debut": "15:00",
+      "fin": "16:00",
+      "periode": "apres-midi"
+    },
+    {
+      "id": "J1-C6",
+      "jour": "J1",
+      "jour_libelle": "lundi",
+      "index": 6,
+      "debut": "16:00",
+      "fin": "17:00",
+      "periode": "apres-midi"
+    },
+    {
+      "id": "J2-C1",
+      "jour": "J2",
+      "jour_libelle": "mardi",
+      "index": 1,
+      "debut": "08:30",
+      "fin": "09:30",
+      "periode": "matin"
+    },
+    {
+      "id": "J2-C2",
+      "jour": "J2",
+      "jour_libelle": "mardi",
+      "index": 2,
+      "debut": "09:30",
+      "fin": "10:30",
+      "periode": "matin"
+    },
+    {
+      "id": "J2-C3",
+      "jour": "J2",
+      "jour_libelle": "mardi",
+      "index": 3,
+      "debut": "10:30",
+      "fin": "11:30",
+      "periode": "matin"
+    },
+    {
+      "id": "J2-C4",
+      "jour": "J2",
+      "jour_libelle": "mardi",
+      "index": 4,
+      "debut": "14:00",
+      "fin": "15:00",
+      "periode": "apres-midi"
+    },
+    {
+      "id": "J2-C5",
+      "jour": "J2",
+      "jour_libelle": "mardi",
+      "index": 5,
+      "debut": "15:00",
+      "fin": "16:00",
+      "periode": "apres-midi"
+    },
+    {
+      "id": "J2-C6",
+      "jour": "J2",
+      "jour_libelle": "mardi",
+      "index": 6,
+      "debut": "16:00",
+      "fin": "17:00",
+      "periode": "apres-midi"
+    }
+  ],
+  "salles": [
+    {
+      "id": "R1",
+      "nom": "Salle 1"
+    },
+    {
+      "id": "R2",
+      "nom": "Salle 2"
+    }
+  ],
+  "enseignants": [
+    {
+      "id": "E01",
+      "nom": "Enseignant 01",
+      "indisponibilites": [
+        "J1-C4",
+        "J1-C5",
+        "J1-C6"
+      ],
+      "preferences_texte": [
+        "Pas la semaine prochaine."
+      ]
+    },
+    {
+      "id": "E02",
+      "nom": "Enseignant 02",
+      "indisponibilites": [],
+      "preferences_texte": [
+        "En début de matinée, c'est l'idéal pour moi."
+      ]
+    },
+    {
+      "id": "E03",
+      "nom": "Enseignant 03",
+      "indisponibilites": [],
+      "preferences_texte": [
+        "Les après-midis m'arrangent mieux."
+      ]
+    },
+    {
+      "id": "E04",
+      "nom": "Enseignant 04",
+      "indisponibilites": [],
+      "preferences_texte": [
+        "Le matin de préférence, et pas le lundi."
+      ]
+    },
+    {
+      "id": "E05",
+      "nom": "Enseignant 05",
+      "indisponibilites": [
+        "J1-C1",
+        "J1-C2",
+        "J1-C3"
+      ],
+      "preferences_texte": [
+        "Idéalement, mes soutenances après 14h."
+      ]
+    },
+    {
+      "id": "E06",
+      "nom": "Enseignant 06",
+      "indisponibilites": [
+        "J1-C1",
+        "J1-C2",
+        "J1-C3"
+      ],
+      "preferences_texte": [
+        "Merci de concentrer mes jurys sur une seule journée."
+      ]
+    },
+    {
+      "id": "E07",
+      "nom": "Enseignant 07",
+      "indisponibilites": [],
+      "preferences_texte": [
+        "Pas en fin de journée le lundi."
+      ]
+    },
+    {
+      "id": "E08",
+      "nom": "Enseignant 08",
+      "indisponibilites": [
+        "J2-C1",
+        "J2-C2",
+        "J2-C3"
+      ],
+      "preferences_texte": [
+        "Pas avant 10h, je viens de loin."
+      ]
+    }
+  ],
+  "soutenances": [
+    {
+      "id": "S001",
+      "titre": "Projet fictif n°001",
+      "etudiant": "Étudiant 001",
+      "encadrant": "E07",
+      "jury": [
+        "E07",
+        "E08",
+        "E02"
+      ]
+    },
+    {
+      "id": "S002",
+      "titre": "Projet fictif n°002",
+      "etudiant": "Étudiant 002",
+      "encadrant": "E08",
+      "jury": [
+        "E08",
+        "E04",
+        "E01"
+      ]
+    },
+    {
+      "id": "S003",
+      "titre": "Projet fictif n°003",
+      "etudiant": "Étudiant 003",
+      "encadrant": "E04",
+      "jury": [
+        "E04",
+        "E06",
+        "E05"
+      ]
+    },
+    {
+      "id": "S004",
+      "titre": "Projet fictif n°004",
+      "etudiant": "Étudiant 004",
+      "encadrant": "E01",
+      "jury": [
+        "E01",
+        "E03",
+        "E02"
+      ]
+    },
+    {
+      "id": "S005",
+      "titre": "Projet fictif n°005",
+      "etudiant": "Étudiant 005",
+      "encadrant": "E06",
+      "jury": [
+        "E06",
+        "E07",
+        "E05"
+      ]
+    },
+    {
+      "id": "S006",
+      "titre": "Projet fictif n°006",
+      "etudiant": "Étudiant 006",
+      "encadrant": "E05",
+      "jury": [
+        "E05",
+        "E03",
+        "E02"
+      ]
+    },
+    {
+      "id": "S007",
+      "titre": "Projet fictif n°007",
+      "etudiant": "Étudiant 007",
+      "encadrant": "E03",
+      "jury": [
+        "E03",
+        "E07",
+        "E08"
+      ]
+    },
+    {
+      "id": "S008",
+      "titre": "Projet fictif n°008",
+      "etudiant": "Étudiant 008",
+      "encadrant": "E02",
+      "jury": [
+        "E02",
+        "E06",
+        "E01"
+      ]
+    },
+    {
+      "id": "S009",
+      "titre": "Projet fictif n°009",
+      "etudiant": "Étudiant 009",
+      "encadrant": "E07",
+      "jury": [
+        "E07",
+        "E04",
+        "E05"
+      ]
+    },
+    {
+      "id": "S010",
+      "titre": "Projet fictif n°010",
+      "etudiant": "Étudiant 010",
+      "encadrant": "E08",
+      "jury": [
+        "E08",
+        "E03",
+        "E04"
+      ]
+    },
+    {
+      "id": "S011",
+      "titre": "Projet fictif n°011",
+      "etudiant": "Étudiant 011",
+      "encadrant": "E04",
+      "jury": [
+        "E04",
+        "E06",
+        "E01"
+      ]
+    },
+    {
+      "id": "S012",
+      "titre": "Projet fictif n°012",
+      "etudiant": "Étudiant 012",
+      "encadrant": "E01",
+      "jury": [
+        "E01",
+        "E07",
+        "E03"
+      ]
+    },
+    {
+      "id": "S013",
+      "titre": "Projet fictif n°013",
+      "etudiant": "Étudiant 013",
+      "encadrant": "E06",
+      "jury": [
+        "E06",
+        "E08",
+        "E02"
+      ]
+    },
+    {
+      "id": "S014",
+      "titre": "Projet fictif n°014",
+      "etudiant": "Étudiant 014",
+      "encadrant": "E05",
+      "jury": [
+        "E05",
+        "E02",
+        "E07"
+      ]
+    },
+    {
+      "id": "S015",
+      "titre": "Projet fictif n°015",
+      "etudiant": "Étudiant 015",
+      "encadrant": "E03",
+      "jury": [
+        "E03",
+        "E05",
+        "E08"
+      ]
+    }
+  ]
+}

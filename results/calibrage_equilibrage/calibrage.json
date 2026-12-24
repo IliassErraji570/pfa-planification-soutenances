@@ -1,0 +1,1610 @@
+[
+ {
+  "taille": "petite",
+  "graine": 42,
+  "beta": 0,
+  "methode": "cpsat",
+  "repartition": [
+   13,
+   2
+  ],
+  "cible": [
+   7,
+   8
+  ],
+  "ecart_total": 10,
+  "valide": true,
+  "taux_souples": 0.5,
+  "score_Z": 19,
+  "statut": "OPTIMAL",
+  "messages": null,
+  "temps_s": 0.046
+ },
+ {
+  "taille": "petite",
+  "graine": 42,
+  "beta": 0,
+  "methode": "contract_net",
+  "repartition": [
+   12,
+   3
+  ],
+  "cible": [
+   7,
+   8
+  ],
+  "ecart_total": 8,
+  "valide": true,
+  "taux_souples": 0.5,
+  "score_Z": 25,
+  "statut": null,
+  "messages": 345,
+  "temps_s": 0.002
+ },
+ {
+  "taille": "petite",
+  "graine": 42,
+  "beta": 1,
+  "methode": "cpsat",
+  "repartition": [
+   9,
+   6
+  ],
+  "cible": [
+   7,
+   8
+  ],
+  "ecart_total": 2,
+  "valide": true,
+  "taux_souples": 1.0,
+  "score_Z": 22,
+  "statut": "OPTIMAL",
+  "messages": null,
+  "temps_s": 0.159
+ },
+ {
+  "taille": "petite",
+  "graine": 42,
+  "beta": 1,
+  "methode": "contract_net",
+  "repartition": [
+   12,
+   3
+  ],
+  "cible": [
+   7,
+   8
+  ],
+  "ecart_total": 8,
+  "valide": true,
+  "taux_souples": 0.5,
+  "score_Z": 25,
+  "statut": null,
+  "messages": 345,
+  "temps_s": 0.002
+ },
+ {
+  "taille": "petite",
+  "graine": 42,
+  "beta": 2,
+  "methode": "cpsat",
+  "repartition": [
+   7,
+   8
+  ],
+  "cible": [
+   7,
+   8
+  ],
+  "ecart_total": 0,
+  "valide": true,
+  "taux_souples": 0.5,
+  "score_Z": 25,
+  "statut": "OPTIMAL",
+  "messages": null,
+  "temps_s": 0.137
+ },
+ {
+  "taille": "petite",
+  "graine": 42,
+  "beta": 2,
+  "methode": "contract_net",
+  "repartition": [
+   11,
+   4
+  ],
+  "cible": [
+   7,
+   8
+  ],
+  "ecart_total": 6,
+  "valide": true,
+  "taux_souples": 0.5,
+  "score_Z": 25,
+  "statut": null,
+  "messages": 345,
+  "temps_s": 0.002
+ },
+ {
+  "taille": "petite",
+  "graine": 42,
+  "beta": 5,
+  "methode": "cpsat",
+  "repartition": [
+   8,
+   7
+  ],
+  "cible": [
+   7,
+   8
+  ],
+  "ecart_total": 0,
+  "valide": true,
+  "taux_souples": 1.0,
+  "score_Z": 25,
+  "statut": "OPTIMAL",
+  "messages": null,
+  "temps_s": 0.166
+ },
+ {
+  "taille": "petite",
+  "graine": 42,
+  "beta": 5,
+  "methode": "contract_net",
+  "repartition": [
+   10,
+   5
+  ],
+  "cible": [
+   7,
+   8
+  ],
+  "ecart_total": 4,
+  "valide": true,
+  "taux_souples": 0.5,
+  "score_Z": 30,
+  "statut": null,
+  "messages": 345,
+  "temps_s": 0.002
+ },
+ {
+  "taille": "petite",
+  "graine": 123,
+  "beta": 0,
+  "methode": "cpsat",
+  "repartition": [
+   11,
+   4
+  ],
+  "cible": [
+   7,
+   8
+  ],
+  "ecart_total": 6,
+  "valide": true,
+  "taux_souples": 0.0,
+  "score_Z": 90,
+  "statut": "OPTIMAL",
+  "messages": null,
+  "temps_s": 0.03
+ },
+ {
+  "taille": "petite",
+  "graine": 123,
+  "beta": 0,
+  "methode": "contract_net",
+  "repartition": [
+   11,
+   4
+  ],
+  "cible": [
+   7,
+   8
+  ],
+  "ecart_total": 6,
+  "valide": true,
+  "taux_souples": 0.0,
+  "score_Z": 90,
+  "statut": null,
+  "messages": 345,
+  "temps_s": 0.001
+ },
+ {
+  "taille": "petite",
+  "graine": 123,
+  "beta": 1,
+  "methode": "cpsat",
+  "repartition": [
+   7,
+   8
+  ],
+  "cible": [
+   7,
+   8
+  ],
+  "ecart_total": 0,
+  "valide": true,
+  "taux_souples": 0.0,
+  "score_Z": 93,
+  "statut": "OPTIMAL",
+  "messages": null,
+  "temps_s": 0.036
+ },
+ {
+  "taille": "petite",
+  "graine": 123,
+  "beta": 1,
+  "methode": "contract_net",
+  "repartition": [
+   9,
+   6
+  ],
+  "cible": [
+   7,
+   8
+  ],
+  "ecart_total": 2,
+  "valide": true,
+  "taux_souples": 0.0,
+  "score_Z": 93,
+  "statut": null,
+  "messages": 345,
+  "temps_s": 0.002
+ },
+ {
+  "taille": "petite",
+  "graine": 123,
+  "beta": 2,
+  "methode": "cpsat",
+  "repartition": [
+   7,
+   8
+  ],
+  "cible": [
+   7,
+   8
+  ],
+  "ecart_total": 0,
+  "valide": true,
+  "taux_souples": 0.0,
+  "score_Z": 93,
+  "statut": "OPTIMAL",
+  "messages": null,
+  "temps_s": 0.036
+ },
+ {
+  "taille": "petite",
+  "graine": 123,
+  "beta": 2,
+  "methode": "contract_net",
+  "repartition": [
+   9,
+   6
+  ],
+  "cible": [
+   7,
+   8
+  ],
+  "ecart_total": 2,
+  "valide": true,
+  "taux_souples": 0.0,
+  "score_Z": 93,
+  "statut": null,
+  "messages": 345,
+  "temps_s": 0.002
+ },
+ {
+  "taille": "petite",
+  "graine": 123,
+  "beta": 5,
+  "methode": "cpsat",
+  "repartition": [
+   7,
+   8
+  ],
+  "cible": [
+   7,
+   8
+  ],
+  "ecart_total": 0,
+  "valide": true,
+  "taux_souples": 0.0,
+  "score_Z": 93,
+  "statut": "OPTIMAL",
+  "messages": null,
+  "temps_s": 0.036
+ },
+ {
+  "taille": "petite",
+  "graine": 123,
+  "beta": 5,
+  "methode": "contract_net",
+  "repartition": [
+   8,
+   7
+  ],
+  "cible": [
+   7,
+   8
+  ],
+  "ecart_total": 0,
+  "valide": true,
+  "taux_souples": 0.0,
+  "score_Z": 93,
+  "statut": null,
+  "messages": 345,
+  "temps_s": 0.002
+ },
+ {
+  "taille": "petite",
+  "graine": 2026,
+  "beta": 0,
+  "methode": "cpsat",
+  "repartition": [
+   0,
+   15
+  ],
+  "cible": [
+   7,
+   8
+  ],
+  "ecart_total": 14,
+  "valide": true,
+  "taux_souples": 0.3333,
+  "score_Z": 14,
+  "statut": "OPTIMAL",
+  "messages": null,
+  "temps_s": 0.034
+ },
+ {
+  "taille": "petite",
+  "graine": 2026,
+  "beta": 0,
+  "methode": "contract_net",
+  "repartition": [
+   10,
+   5
+  ],
+  "cible": [
+   7,
+   8
+  ],
+  "ecart_total": 4,
+  "valide": true,
+  "taux_souples": 0.3333,
+  "score_Z": 42,
+  "statut": null,
+  "messages": 345,
+  "temps_s": 0.002
+ },
+ {
+  "taille": "petite",
+  "graine": 2026,
+  "beta": 1,
+  "methode": "cpsat",
+  "repartition": [
+   0,
+   15
+  ],
+  "cible": [
+   7,
+   8
+  ],
+  "ecart_total": 14,
+  "valide": true,
+  "taux_souples": 0.3333,
+  "score_Z": 14,
+  "statut": "OPTIMAL",
+  "messages": null,
+  "temps_s": 0.064
+ },
+ {
+  "taille": "petite",
+  "graine": 2026,
+  "beta": 1,
+  "methode": "contract_net",
+  "repartition": [
+   10,
+   5
+  ],
+  "cible": [
+   7,
+   8
+  ],
+  "ecart_total": 4,
+  "valide": true,
+  "taux_souples": 0.3333,
+  "score_Z": 42,
+  "statut": null,
+  "messages": 345,
+  "temps_s": 0.002
+ },
+ {
+  "taille": "petite",
+  "graine": 2026,
+  "beta": 2,
+  "methode": "cpsat",
+  "repartition": [
+   8,
+   7
+  ],
+  "cible": [
+   7,
+   8
+  ],
+  "ecart_total": 0,
+  "valide": true,
+  "taux_souples": 0.3333,
+  "score_Z": 39,
+  "statut": "OPTIMAL",
+  "messages": null,
+  "temps_s": 0.113
+ },
+ {
+  "taille": "petite",
+  "graine": 2026,
+  "beta": 2,
+  "methode": "contract_net",
+  "repartition": [
+   10,
+   5
+  ],
+  "cible": [
+   7,
+   8
+  ],
+  "ecart_total": 4,
+  "valide": true,
+  "taux_souples": 0.3333,
+  "score_Z": 42,
+  "statut": null,
+  "messages": 345,
+  "temps_s": 0.002
+ },
+ {
+  "taille": "petite",
+  "graine": 2026,
+  "beta": 5,
+  "methode": "cpsat",
+  "repartition": [
+   8,
+   7
+  ],
+  "cible": [
+   7,
+   8
+  ],
+  "ecart_total": 0,
+  "valide": true,
+  "taux_souples": 0.3333,
+  "score_Z": 39,
+  "statut": "OPTIMAL",
+  "messages": null,
+  "temps_s": 0.108
+ },
+ {
+  "taille": "petite",
+  "graine": 2026,
+  "beta": 5,
+  "methode": "contract_net",
+  "repartition": [
+   9,
+   6
+  ],
+  "cible": [
+   7,
+   8
+  ],
+  "ecart_total": 2,
+  "valide": true,
+  "taux_souples": 0.0,
+  "score_Z": 47,
+  "statut": null,
+  "messages": 345,
+  "temps_s": 0.002
+ },
+ {
+  "taille": "moyenne",
+  "graine": 42,
+  "beta": 0,
+  "methode": "cpsat",
+  "repartition": [
+   6,
+   4,
+   20
+  ],
+  "cible": [
+   10,
+   10
+  ],
+  "ecart_total": 20,
+  "valide": true,
+  "taux_souples": 0.8,
+  "score_Z": 67,
+  "statut": "OPTIMAL",
+  "messages": null,
+  "temps_s": 1.09
+ },
+ {
+  "taille": "moyenne",
+  "graine": 42,
+  "beta": 0,
+  "methode": "contract_net",
+  "repartition": [
+   18,
+   0,
+   12
+  ],
+  "cible": [
+   10,
+   10
+  ],
+  "ecart_total": 20,
+  "valide": true,
+  "taux_souples": 0.2,
+  "score_Z": 90,
+  "statut": null,
+  "messages": 780,
+  "temps_s": 0.005
+ },
+ {
+  "taille": "moyenne",
+  "graine": 42,
+  "beta": 1,
+  "methode": "cpsat",
+  "repartition": [
+   10,
+   9,
+   11
+  ],
+  "cible": [
+   10,
+   10
+  ],
+  "ecart_total": 2,
+  "valide": true,
+  "taux_souples": 0.8,
+  "score_Z": 74,
+  "statut": "OPTIMAL",
+  "messages": null,
+  "temps_s": 1.61
+ },
+ {
+  "taille": "moyenne",
+  "graine": 42,
+  "beta": 1,
+  "methode": "contract_net",
+  "repartition": [
+   18,
+   0,
+   12
+  ],
+  "cible": [
+   10,
+   10
+  ],
+  "ecart_total": 20,
+  "valide": true,
+  "taux_souples": 0.2,
+  "score_Z": 90,
+  "statut": null,
+  "messages": 780,
+  "temps_s": 0.004
+ },
+ {
+  "taille": "moyenne",
+  "graine": 42,
+  "beta": 2,
+  "methode": "cpsat",
+  "repartition": [
+   10,
+   9,
+   11
+  ],
+  "cible": [
+   10,
+   10
+  ],
+  "ecart_total": 2,
+  "valide": true,
+  "taux_souples": 0.8,
+  "score_Z": 74,
+  "statut": "OPTIMAL",
+  "messages": null,
+  "temps_s": 1.065
+ },
+ {
+  "taille": "moyenne",
+  "graine": 42,
+  "beta": 2,
+  "methode": "contract_net",
+  "repartition": [
+   18,
+   0,
+   12
+  ],
+  "cible": [
+   10,
+   10
+  ],
+  "ecart_total": 20,
+  "valide": true,
+  "taux_souples": 0.2,
+  "score_Z": 90,
+  "statut": null,
+  "messages": 780,
+  "temps_s": 0.004
+ },
+ {
+  "taille": "moyenne",
+  "graine": 42,
+  "beta": 5,
+  "methode": "cpsat",
+  "repartition": [
+   10,
+   10,
+   10
+  ],
+  "cible": [
+   10,
+   10
+  ],
+  "ecart_total": 0,
+  "valide": true,
+  "taux_souples": 0.6,
+  "score_Z": 79,
+  "statut": "OPTIMAL",
+  "messages": null,
+  "temps_s": 1.495
+ },
+ {
+  "taille": "moyenne",
+  "graine": 42,
+  "beta": 5,
+  "methode": "contract_net",
+  "repartition": [
+   15,
+   4,
+   11
+  ],
+  "cible": [
+   10,
+   10
+  ],
+  "ecart_total": 12,
+  "valide": true,
+  "taux_souples": 0.4,
+  "score_Z": 94,
+  "statut": null,
+  "messages": 780,
+  "temps_s": 0.005
+ },
+ {
+  "taille": "moyenne",
+  "graine": 123,
+  "beta": 0,
+  "methode": "cpsat",
+  "repartition": [
+   0,
+   6,
+   24
+  ],
+  "cible": [
+   10,
+   10
+  ],
+  "ecart_total": 28,
+  "valide": true,
+  "taux_souples": 0.6667,
+  "score_Z": 36,
+  "statut": "OPTIMAL",
+  "messages": null,
+  "temps_s": 7.291
+ },
+ {
+  "taille": "moyenne",
+  "graine": 123,
+  "beta": 0,
+  "methode": "contract_net",
+  "repartition": [
+   16,
+   9,
+   5
+  ],
+  "cible": [
+   10,
+   10
+  ],
+  "ecart_total": 12,
+  "valide": true,
+  "taux_souples": 0.8333,
+  "score_Z": 67,
+  "statut": null,
+  "messages": 780,
+  "temps_s": 0.004
+ },
+ {
+  "taille": "moyenne",
+  "graine": 123,
+  "beta": 1,
+  "methode": "cpsat",
+  "repartition": [
+   0,
+   10,
+   20
+  ],
+  "cible": [
+   10,
+   10
+  ],
+  "ecart_total": 20,
+  "valide": true,
+  "taux_souples": 0.6667,
+  "score_Z": 36,
+  "statut": "OPTIMAL",
+  "messages": null,
+  "temps_s": 17.304
+ },
+ {
+  "taille": "moyenne",
+  "graine": 123,
+  "beta": 1,
+  "methode": "contract_net",
+  "repartition": [
+   14,
+   11,
+   5
+  ],
+  "cible": [
+   10,
+   10
+  ],
+  "ecart_total": 10,
+  "valide": true,
+  "taux_souples": 0.8333,
+  "score_Z": 65,
+  "statut": null,
+  "messages": 780,
+  "temps_s": 0.005
+ },
+ {
+  "taille": "moyenne",
+  "graine": 123,
+  "beta": 2,
+  "methode": "cpsat",
+  "repartition": [
+   10,
+   10,
+   10
+  ],
+  "cible": [
+   10,
+   10
+  ],
+  "ecart_total": 0,
+  "valide": true,
+  "taux_souples": 0.8333,
+  "score_Z": 59,
+  "statut": "OPTIMAL",
+  "messages": null,
+  "temps_s": 23.147
+ },
+ {
+  "taille": "moyenne",
+  "graine": 123,
+  "beta": 2,
+  "methode": "contract_net",
+  "repartition": [
+   12,
+   11,
+   7
+  ],
+  "cible": [
+   10,
+   10
+  ],
+  "ecart_total": 6,
+  "valide": true,
+  "taux_souples": 0.8333,
+  "score_Z": 68,
+  "statut": null,
+  "messages": 780,
+  "temps_s": 0.005
+ },
+ {
+  "taille": "moyenne",
+  "graine": 123,
+  "beta": 5,
+  "methode": "cpsat",
+  "repartition": [
+   10,
+   10,
+   10
+  ],
+  "cible": [
+   10,
+   10
+  ],
+  "ecart_total": 0,
+  "valide": true,
+  "taux_souples": 0.8333,
+  "score_Z": 59,
+  "statut": "OPTIMAL",
+  "messages": null,
+  "temps_s": 19.981
+ },
+ {
+  "taille": "moyenne",
+  "graine": 123,
+  "beta": 5,
+  "methode": "contract_net",
+  "repartition": [
+   10,
+   10,
+   10
+  ],
+  "cible": [
+   10,
+   10
+  ],
+  "ecart_total": 0,
+  "valide": true,
+  "taux_souples": 0.8333,
+  "score_Z": 79,
+  "statut": null,
+  "messages": 780,
+  "temps_s": 0.005
+ },
+ {
+  "taille": "moyenne",
+  "graine": 2026,
+  "beta": 0,
+  "methode": "cpsat",
+  "repartition": [
+   6,
+   16,
+   8
+  ],
+  "cible": [
+   10,
+   10
+  ],
+  "ecart_total": 12,
+  "valide": true,
+  "taux_souples": 0.7143,
+  "score_Z": 59,
+  "statut": "OPTIMAL",
+  "messages": null,
+  "temps_s": 2.229
+ },
+ {
+  "taille": "moyenne",
+  "graine": 2026,
+  "beta": 0,
+  "methode": "contract_net",
+  "repartition": [
+   15,
+   11,
+   4
+  ],
+  "cible": [
+   10,
+   10
+  ],
+  "ecart_total": 12,
+  "valide": true,
+  "taux_souples": 0.7143,
+  "score_Z": 68,
+  "statut": null,
+  "messages": 780,
+  "temps_s": 0.005
+ },
+ {
+  "taille": "moyenne",
+  "graine": 2026,
+  "beta": 1,
+  "methode": "cpsat",
+  "repartition": [
+   10,
+   11,
+   9
+  ],
+  "cible": [
+   10,
+   10
+  ],
+  "ecart_total": 2,
+  "valide": true,
+  "taux_souples": 0.7143,
+  "score_Z": 61,
+  "statut": "OPTIMAL",
+  "messages": null,
+  "temps_s": 4.667
+ },
+ {
+  "taille": "moyenne",
+  "graine": 2026,
+  "beta": 1,
+  "methode": "contract_net",
+  "repartition": [
+   15,
+   11,
+   4
+  ],
+  "cible": [
+   10,
+   10
+  ],
+  "ecart_total": 12,
+  "valide": true,
+  "taux_souples": 0.7143,
+  "score_Z": 68,
+  "statut": null,
+  "messages": 780,
+  "temps_s": 0.004
+ },
+ {
+  "taille": "moyenne",
+  "graine": 2026,
+  "beta": 2,
+  "methode": "cpsat",
+  "repartition": [
+   10,
+   10,
+   10
+  ],
+  "cible": [
+   10,
+   10
+  ],
+  "ecart_total": 0,
+  "valide": true,
+  "taux_souples": 0.5714,
+  "score_Z": 63,
+  "statut": "OPTIMAL",
+  "messages": null,
+  "temps_s": 9.222
+ },
+ {
+  "taille": "moyenne",
+  "graine": 2026,
+  "beta": 2,
+  "methode": "contract_net",
+  "repartition": [
+   14,
+   11,
+   5
+  ],
+  "cible": [
+   10,
+   10
+  ],
+  "ecart_total": 10,
+  "valide": true,
+  "taux_souples": 0.7143,
+  "score_Z": 68,
+  "statut": null,
+  "messages": 780,
+  "temps_s": 0.004
+ },
+ {
+  "taille": "moyenne",
+  "graine": 2026,
+  "beta": 5,
+  "methode": "cpsat",
+  "repartition": [
+   10,
+   10,
+   10
+  ],
+  "cible": [
+   10,
+   10
+  ],
+  "ecart_total": 0,
+  "valide": true,
+  "taux_souples": 0.5714,
+  "score_Z": 63,
+  "statut": "OPTIMAL",
+  "messages": null,
+  "temps_s": 5.976
+ },
+ {
+  "taille": "moyenne",
+  "graine": 2026,
+  "beta": 5,
+  "methode": "contract_net",
+  "repartition": [
+   12,
+   10,
+   8
+  ],
+  "cible": [
+   10,
+   10
+  ],
+  "ecart_total": 4,
+  "valide": true,
+  "taux_souples": 0.5714,
+  "score_Z": 79,
+  "statut": null,
+  "messages": 780,
+  "temps_s": 0.005
+ },
+ {
+  "taille": "grande",
+  "graine": 42,
+  "beta": 0,
+  "methode": "cpsat",
+  "repartition": [
+   19,
+   1,
+   0,
+   26,
+   14
+  ],
+  "cible": [
+   12,
+   12
+  ],
+  "ecart_total": 46,
+  "valide": true,
+  "taux_souples": 0.7778,
+  "score_Z": 129,
+  "statut": "FEASIBLE",
+  "messages": null,
+  "temps_s": 29.976
+ },
+ {
+  "taille": "grande",
+  "graine": 42,
+  "beta": 0,
+  "methode": "contract_net",
+  "repartition": [
+   15,
+   45,
+   0,
+   0,
+   0
+  ],
+  "cible": [
+   12,
+   12
+  ],
+  "ecart_total": 72,
+  "valide": true,
+  "taux_souples": 0.7778,
+  "score_Z": 70,
+  "statut": null,
+  "messages": 1920,
+  "temps_s": 0.016
+ },
+ {
+  "taille": "grande",
+  "graine": 42,
+  "beta": 1,
+  "methode": "cpsat",
+  "repartition": [
+   12,
+   7,
+   10,
+   4,
+   27
+  ],
+  "cible": [
+   12,
+   12
+  ],
+  "ecart_total": 30,
+  "valide": true,
+  "taux_souples": 0.7778,
+  "score_Z": 161,
+  "statut": "FEASIBLE",
+  "messages": null,
+  "temps_s": 32.783
+ },
+ {
+  "taille": "grande",
+  "graine": 42,
+  "beta": 1,
+  "methode": "contract_net",
+  "repartition": [
+   15,
+   45,
+   0,
+   0,
+   0
+  ],
+  "cible": [
+   12,
+   12
+  ],
+  "ecart_total": 72,
+  "valide": true,
+  "taux_souples": 0.7778,
+  "score_Z": 70,
+  "statut": null,
+  "messages": 1920,
+  "temps_s": 0.017
+ },
+ {
+  "taille": "grande",
+  "graine": 42,
+  "beta": 2,
+  "methode": "cpsat",
+  "repartition": [
+   16,
+   9,
+   12,
+   12,
+   11
+  ],
+  "cible": [
+   12,
+   12
+  ],
+  "ecart_total": 8,
+  "valide": true,
+  "taux_souples": 0.7778,
+  "score_Z": 189,
+  "statut": "FEASIBLE",
+  "messages": null,
+  "temps_s": 33.358
+ },
+ {
+  "taille": "grande",
+  "graine": 42,
+  "beta": 2,
+  "methode": "contract_net",
+  "repartition": [
+   15,
+   45,
+   0,
+   0,
+   0
+  ],
+  "cible": [
+   12,
+   12
+  ],
+  "ecart_total": 72,
+  "valide": true,
+  "taux_souples": 0.7778,
+  "score_Z": 70,
+  "statut": null,
+  "messages": 1920,
+  "temps_s": 0.018
+ },
+ {
+  "taille": "grande",
+  "graine": 42,
+  "beta": 5,
+  "methode": "cpsat",
+  "repartition": [
+   12,
+   11,
+   15,
+   10,
+   12
+  ],
+  "cible": [
+   12,
+   12
+  ],
+  "ecart_total": 6,
+  "valide": true,
+  "taux_souples": 0.7778,
+  "score_Z": 203,
+  "statut": "FEASIBLE",
+  "messages": null,
+  "temps_s": 31.982
+ },
+ {
+  "taille": "grande",
+  "graine": 42,
+  "beta": 5,
+  "methode": "contract_net",
+  "repartition": [
+   17,
+   27,
+   12,
+   4,
+   0
+  ],
+  "cible": [
+   12,
+   12
+  ],
+  "ecart_total": 40,
+  "valide": true,
+  "taux_souples": 0.8889,
+  "score_Z": 141,
+  "statut": null,
+  "messages": 1920,
+  "temps_s": 0.017
+ },
+ {
+  "taille": "grande",
+  "graine": 123,
+  "beta": 0,
+  "methode": "cpsat",
+  "repartition": [
+   0,
+   18,
+   40,
+   0,
+   2
+  ],
+  "cible": [
+   12,
+   12
+  ],
+  "ecart_total": 68,
+  "valide": true,
+  "taux_souples": 0.7692,
+  "score_Z": 94,
+  "statut": "FEASIBLE",
+  "messages": null,
+  "temps_s": 27.171
+ },
+ {
+  "taille": "grande",
+  "graine": 123,
+  "beta": 0,
+  "methode": "contract_net",
+  "repartition": [
+   50,
+   10,
+   0,
+   0,
+   0
+  ],
+  "cible": [
+   12,
+   12
+  ],
+  "ecart_total": 76,
+  "valide": true,
+  "taux_souples": 0.6923,
+  "score_Z": 100,
+  "statut": null,
+  "messages": 1920,
+  "temps_s": 0.016
+ },
+ {
+  "taille": "grande",
+  "graine": 123,
+  "beta": 1,
+  "methode": "cpsat",
+  "repartition": [
+   20,
+   11,
+   5,
+   12,
+   12
+  ],
+  "cible": [
+   12,
+   12
+  ],
+  "ecart_total": 16,
+  "valide": true,
+  "taux_souples": 0.7692,
+  "score_Z": 161,
+  "statut": "FEASIBLE",
+  "messages": null,
+  "temps_s": 32.669
+ },
+ {
+  "taille": "grande",
+  "graine": 123,
+  "beta": 1,
+  "methode": "contract_net",
+  "repartition": [
+   49,
+   3,
+   8,
+   0,
+   0
+  ],
+  "cible": [
+   12,
+   12
+  ],
+  "ecart_total": 74,
+  "valide": true,
+  "taux_souples": 0.6923,
+  "score_Z": 102,
+  "statut": null,
+  "messages": 1920,
+  "temps_s": 0.018
+ },
+ {
+  "taille": "grande",
+  "graine": 123,
+  "beta": 2,
+  "methode": "cpsat",
+  "repartition": [
+   11,
+   14,
+   12,
+   11,
+   12
+  ],
+  "cible": [
+   12,
+   12
+  ],
+  "ecart_total": 4,
+  "valide": true,
+  "taux_souples": 0.3846,
+  "score_Z": 210,
+  "statut": "FEASIBLE",
+  "messages": null,
+  "temps_s": 36.332
+ },
+ {
+  "taille": "grande",
+  "graine": 123,
+  "beta": 2,
+  "methode": "contract_net",
+  "repartition": [
+   37,
+   9,
+   14,
+   0,
+   0
+  ],
+  "cible": [
+   12,
+   12
+  ],
+  "ecart_total": 54,
+  "valide": true,
+  "taux_souples": 0.8462,
+  "score_Z": 100,
+  "statut": null,
+  "messages": 1920,
+  "temps_s": 0.019
+ },
+ {
+  "taille": "grande",
+  "graine": 123,
+  "beta": 5,
+  "methode": "cpsat",
+  "repartition": [
+   13,
+   11,
+   12,
+   12,
+   12
+  ],
+  "cible": [
+   12,
+   12
+  ],
+  "ecart_total": 2,
+  "valide": true,
+  "taux_souples": 0.7692,
+  "score_Z": 167,
+  "statut": "FEASIBLE",
+  "messages": null,
+  "temps_s": 34.024
+ },
+ {
+  "taille": "grande",
+  "graine": 123,
+  "beta": 5,
+  "methode": "contract_net",
+  "repartition": [
+   14,
+   13,
+   15,
+   13,
+   5
+  ],
+  "cible": [
+   12,
+   12
+  ],
+  "ecart_total": 14,
+  "valide": true,
+  "taux_souples": 0.5385,
+  "score_Z": 188,
+  "statut": null,
+  "messages": 1920,
+  "temps_s": 0.018
+ },
+ {
+  "taille": "grande",
+  "graine": 2026,
+  "beta": 0,
+  "methode": "cpsat",
+  "repartition": [
+   0,
+   45,
+   5,
+   2,
+   8
+  ],
+  "cible": [
+   12,
+   12
+  ],
+  "ecart_total": 66,
+  "valide": true,
+  "taux_souples": 0.75,
+  "score_Z": 96,
+  "statut": "FEASIBLE",
+  "messages": null,
+  "temps_s": 36.684
+ },
+ {
+  "taille": "grande",
+  "graine": 2026,
+  "beta": 0,
+  "methode": "contract_net",
+  "repartition": [
+   41,
+   19,
+   0,
+   0,
+   0
+  ],
+  "cible": [
+   12,
+   12
+  ],
+  "ecart_total": 72,
+  "valide": true,
+  "taux_souples": 1.0,
+  "score_Z": 60,
+  "statut": null,
+  "messages": 1920,
+  "temps_s": 0.015
+ },
+ {
+  "taille": "grande",
+  "graine": 2026,
+  "beta": 1,
+  "methode": "cpsat",
+  "repartition": [
+   8,
+   26,
+   2,
+   12,
+   12
+  ],
+  "cible": [
+   12,
+   12
+  ],
+  "ecart_total": 28,
+  "valide": true,
+  "taux_souples": 0.875,
+  "score_Z": 130,
+  "statut": "FEASIBLE",
+  "messages": null,
+  "temps_s": 32.8
+ },
+ {
+  "taille": "grande",
+  "graine": 2026,
+  "beta": 1,
+  "methode": "contract_net",
+  "repartition": [
+   30,
+   30,
+   0,
+   0,
+   0
+  ],
+  "cible": [
+   12,
+   12
+  ],
+  "ecart_total": 72,
+  "valide": true,
+  "taux_souples": 1.0,
+  "score_Z": 60,
+  "statut": null,
+  "messages": 1920,
+  "temps_s": 0.017
+ },
+ {
+  "taille": "grande",
+  "graine": 2026,
+  "beta": 2,
+  "methode": "cpsat",
+  "repartition": [
+   28,
+   16,
+   10,
+   0,
+   6
+  ],
+  "cible": [
+   12,
+   12
+  ],
+  "ecart_total": 40,
+  "valide": true,
+  "taux_souples": 0.75,
+  "score_Z": 134,
+  "statut": "FEASIBLE",
+  "messages": null,
+  "temps_s": 33.122
+ },
+ {
+  "taille": "grande",
+  "graine": 2026,
+  "beta": 2,
+  "methode": "contract_net",
+  "repartition": [
+   28,
+   30,
+   2,
+   0,
+   0
+  ],
+  "cible": [
+   12,
+   12
+  ],
+  "ecart_total": 68,
+  "valide": true,
+  "taux_souples": 1.0,
+  "score_Z": 66,
+  "statut": null,
+  "messages": 1920,
+  "temps_s": 0.017
+ },
+ {
+  "taille": "grande",
+  "graine": 2026,
+  "beta": 5,
+  "methode": "cpsat",
+  "repartition": [
+   12,
+   12,
+   12,
+   15,
+   9
+  ],
+  "cible": [
+   12,
+   12
+  ],
+  "ecart_total": 6,
+  "valide": true,
+  "taux_souples": 0.875,
+  "score_Z": 169,
+  "statut": "FEASIBLE",
+  "messages": null,
+  "temps_s": 32.458
+ },
+ {
+  "taille": "grande",
+  "graine": 2026,
+  "beta": 5,
+  "methode": "contract_net",
+  "repartition": [
+   12,
+   14,
+   13,
+   12,
+   9
+  ],
+  "cible": [
+   12,
+   12
+  ],
+  "ecart_total": 6,
+  "valide": true,
+  "taux_souples": 0.75,
+  "score_Z": 185,
+  "statut": null,
+  "messages": 1920,
+  "temps_s": 0.017
+ }
+]

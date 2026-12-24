@@ -38,18 +38,42 @@ PART_AVEC_PREFERENCE = 0.7  # proportion d'enseignants ayant une phrase de préf
 
 SOURCE_PREFERENCES = "simulation_generateur (LLM non intégré)"
 
+from planif.temps import V1_60MIN, ModeleTemporel  # noqa: E402  (v1 = HORAIRES et MARGE ci-dessus, testé)
 
-def generer(taille: str, graine: int) -> tuple[Instance, list[Preference]]:
+
+def generer(taille: str, graine: int, modele: ModeleTemporel = V1_60MIN,
+            libelles_jours: list[str] | None = None) -> tuple[Instance, list[Preference]]:
+    """modele = V1_60MIN (défaut, expériences scientifiques, sortie IDENTIQUE à l'historique)
+    ou V2_30MIN (application de gestion : 12 créneaux de 30 min par jour).
+
+    libelles_jours (application v2 seulement) : noms RÉELS des jours de la session datée (ex. jeudi, vendredi,
+    lundi…). Le tirage aléatoire n'en dépend pas : jurys, indisponibilités et préférences sont identiques ;
+    seuls les noms des jours, et donc le texte des phrases de préférence, suivent le calendrier réel."""
     if taille not in TAILLES:
         raise ValueError(f"Taille inconnue : {taille}. Choix : {list(TAILLES)}")
     cfg = TAILLES[taille]
+    if libelles_jours is not None:
+        if modele is V1_60MIN:
+            raise ValueError("Le modèle scientifique v1-60min garde ses jours historiques (lundi à vendredi).")
+        if len(libelles_jours) != cfg["jours"] or len(set(libelles_jours)) != len(libelles_jours) \
+                or not set(libelles_jours) <= set(LIBELLES_JOURS):
+            raise ValueError(f"Noms de jours invalides pour la taille {taille} : {libelles_jours}")
     rng = random.Random(graine)  # générateur local : aucune dépendance à l'état global
+    horaires = HORAIRES if modele is V1_60MIN else modele.horaires()
+    duree = modele.duree_min
 
-    jours = [{"id": f"J{i + 1}", "libelle": LIBELLES_JOURS[i]} for i in range(cfg["jours"])]
+    def assez_de_temps(libres: int, charge_e: int) -> bool:
+        """Marge de faisabilité exprimée en TEMPS, calibrée sur le modèle historique (charge + MARGE heures).
+        v1 (60 min) : exactement « libres >= charge + MARGE ». v2 (30 min) : mêmes décisions qu'en v1
+        (le temps libre restant est le même), au lieu d'un comptage en créneaux trop permissif."""
+        return libres * duree >= (charge_e + MARGE) * 60
+
+    noms_jours = libelles_jours or LIBELLES_JOURS
+    jours = [{"id": f"J{i + 1}", "libelle": noms_jours[i]} for i in range(cfg["jours"])]
     creneaux = [
         Creneau(id=f"{j['id']}-C{k + 1}", jour=j["id"], jour_libelle=j["libelle"], index=k + 1,
                 debut=deb, fin=fin, periode=per)
-        for j in jours for k, (deb, fin, per) in enumerate(HORAIRES)
+        for j in jours for k, (deb, fin, per) in enumerate(horaires)
     ]
     salles = [Salle(id=f"R{i + 1}", nom=f"Salle {i + 1}") for i in range(cfg["salles"])]
     enseignants = [Enseignant(id=f"E{i + 1:02d}", nom=f"Enseignant {i + 1:02d}")
@@ -73,12 +97,15 @@ def generer(taille: str, graine: int) -> tuple[Instance, list[Preference]]:
             id=f"S{i + 1:03d}", titre=f"Projet fictif n°{i + 1:03d}",
             etudiant=f"Étudiant {i + 1:03d}", encadrant=encadrant, jury=jury))
 
+    parametres = {"taille_jury": TAILLE_JURY, "duree_creneau_min": modele.duree_min,
+                  "creneaux_par_jour": len(horaires)}
+    nom = f"{taille}_seed{graine}"
+    if modele is not V1_60MIN:            # v1 : champs historiques inchangés (reproductibilité)
+        parametres["modele_temporel"] = modele.nom
+        nom += f"_{modele.nom}"
     inst = Instance(
-        meta={"nom": f"{taille}_seed{graine}", "taille": taille, "graine": graine,
-              "version_generateur": __version__},
-        parametres={"taille_jury": TAILLE_JURY, "duree_creneau_min": 60,
-                    "creneaux_par_jour": len(HORAIRES)},
-        jours=jours, creneaux=creneaux, salles=salles,
+        meta={"nom": nom, "taille": taille, "graine": graine, "version_generateur": __version__},
+        parametres=parametres, jours=jours, creneaux=creneaux, salles=salles,
         enseignants=enseignants, soutenances=soutenances)
 
     # --- Indisponibilités fictives par demi-journée (H-7) ---
@@ -88,15 +115,15 @@ def generer(taille: str, graine: int) -> tuple[Instance, list[Preference]]:
             jour, per = rng.choice(demi_journees)
             bloc = [c.id for c in creneaux if c.jour == jour and c.periode == per]
             libres = len(creneaux) - len(set(e.indisponibilites) | set(bloc))
-            if libres >= charge[e.id] + MARGE:        # on garde l'instance réalisable
+            if assez_de_temps(libres, charge[e.id]):  # on garde l'instance réalisable
                 e.indisponibilites = sorted(set(e.indisponibilites) | set(bloc))
 
-    prefs = _generer_preferences(inst, rng, charge)
+    prefs = _generer_preferences(inst, rng, charge, assez_de_temps)
     inst.meta["coherence"] = verifier_coherence(inst, prefs)
     return inst, prefs
 
 
-def _generer_preferences(inst: Instance, rng: random.Random, charge: dict) -> list[Preference]:
+def _generer_preferences(inst: Instance, rng: random.Random, charge: dict, assez_de_temps) -> list[Preference]:
     """Produit des phrases en texte libre ET leur traduction attendue.
 
     Une phrase composée produit plusieurs préférences (même texte_source).
@@ -125,7 +152,7 @@ def _generer_preferences(inst: Instance, rng: random.Random, charge: dict) -> li
             essai = Preference("tmp", ens.id, "", True, "eviter", True,
                                Cible(jours=[jour["id"]], periodes=[per]), "forte")
             libres = len(inst.creneaux) - len(creneaux_interdits(ens.id, inst, prefs + [essai]))
-            if libres < charge[ens.id] + MARGE:
+            if not assez_de_temps(libres, charge[ens.id]):
                 modele = "eviter_demi"  # repli sur une préférence souple
 
         if modele == "eviter_demi":

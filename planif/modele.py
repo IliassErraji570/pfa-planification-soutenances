@@ -196,6 +196,33 @@ def _doublons(ids: list[str]) -> set[str]:
     return doubles
 
 
+def _controle_horaires(inst: Instance) -> list[str]:
+    """Créneaux d'un même jour sans chevauchement, et de la durée déclarée (duree_creneau_min).
+
+    Garantit que deux soutenances ne se chevauchent que si elles occupent le MÊME créneau,
+    cas interdit par CD2 / CD3. Ignoré si les heures sont absentes (instances de test minimales).
+    """
+    def mn(h: str) -> int:
+        return int(h[:2]) * 60 + int(h[3:5])
+
+    erreurs, duree = [], inst.parametres.get("duree_creneau_min")
+    par_jour: dict[str, list] = {}
+    for c in inst.creneaux:
+        if not (c.debut and c.fin):
+            continue
+        if mn(c.fin) <= mn(c.debut):
+            erreurs.append(f"Créneau {c.id} : fin avant le début")
+        elif duree and mn(c.fin) - mn(c.debut) != duree:
+            erreurs.append(f"Créneau {c.id} : durée différente de {duree} min")
+        par_jour.setdefault(c.jour, []).append(c)
+    for jour, cs in par_jour.items():
+        cs = sorted(cs, key=lambda c: mn(c.debut))
+        for a, b in zip(cs, cs[1:]):
+            if mn(b.debut) < mn(a.fin):
+                erreurs.append(f"Créneaux {a.id} et {b.id} se chevauchent ({jour})")
+    return erreurs
+
+
 def valider_instance(inst: Instance) -> None:
     erreurs = []
     ids_c = [c.id for c in inst.creneaux]
@@ -212,6 +239,7 @@ def valider_instance(inst: Instance) -> None:
             erreurs.append(f"Créneau {c.id} : jour inconnu {c.jour}")
         if c.periode not in PERIODES:
             erreurs.append(f"Créneau {c.id} : période inconnue {c.periode}")
+    erreurs += _controle_horaires(inst)
     set_c, set_e = set(ids_c), set(ids_e)
     for e in inst.enseignants:
         inconnus = set(e.indisponibilites) - set_c

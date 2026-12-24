@@ -1,0 +1,426 @@
+{
+  "instance": "grande_seed123",
+  "source": "traduction:ollama:qwen2.5:3b (LLM)",
+  "preferences": [
+    {
+      "id": "P001",
+      "enseignant": "E01",
+      "texte_source": "J'aimerais éviter le mardi si possible.",
+      "traduisible": true,
+      "type": "eviter",
+      "dure": false,
+      "cible": {
+        "jours": [
+          "J2"
+        ],
+        "periodes": [],
+        "creneaux": []
+      },
+      "force": "moyenne",
+      "justification": "extrait : « J'aimerais éviter le mardi si possible »"
+    },
+    {
+      "id": "P002",
+      "enseignant": "E02",
+      "texte_source": "L'après-midi m'arrange davantage.",
+      "traduisible": true,
+      "type": "souhaiter",
+      "dure": false,
+      "cible": {
+        "jours": [],
+        "periodes": [
+          "apres-midi"
+        ],
+        "creneaux": []
+      },
+      "force": "moyenne",
+      "justification": "extrait : « L'après-midi m'arrange davantage. »"
+    },
+    {
+      "id": "P003",
+      "enseignant": "E04",
+      "texte_source": "Pas le jeudi matin, s'il vous plaît.",
+      "traduisible": true,
+      "type": "eviter",
+      "dure": false,
+      "cible": {
+        "jours": [
+          "J4"
+        ],
+        "periodes": [
+          "matin"
+        ],
+        "creneaux": []
+      },
+      "force": "moyenne",
+      "justification": "extrait : « Pas le jeudi matin, s'il vous plaît. »"
+    },
+    {
+      "id": "P004",
+      "enseignant": "E05",
+      "texte_source": "L'après-midi m'arrange davantage.",
+      "traduisible": true,
+      "type": "souhaiter",
+      "dure": false,
+      "cible": {
+        "jours": [],
+        "periodes": [
+          "apres-midi"
+        ],
+        "creneaux": []
+      },
+      "force": "moyenne",
+      "justification": "extrait : « L'après-midi m'arrange davantage. »"
+    },
+    {
+      "id": "P005",
+      "enseignant": "E06",
+      "texte_source": "Je préfère siéger le matin.",
+      "traduisible": true,
+      "type": "souhaiter",
+      "dure": false,
+      "cible": {
+        "jours": [],
+        "periodes": [
+          "matin"
+        ],
+        "creneaux": []
+      },
+      "force": "moyenne",
+      "justification": "extrait : « siéger le matin »"
+    },
+    {
+      "id": "P006",
+      "enseignant": "E08",
+      "texte_source": "Pas le jeudi matin, s'il vous plaît.",
+      "traduisible": true,
+      "type": "eviter",
+      "dure": false,
+      "cible": {
+        "jours": [
+          "J4"
+        ],
+        "periodes": [
+          "matin"
+        ],
+        "creneaux": []
+      },
+      "force": "moyenne",
+      "justification": "extrait : « Pas le jeudi matin, s'il vous plaît. »"
+    },
+    {
+      "id": "P007",
+      "enseignant": "E09",
+      "texte_source": "Pas le mardi matin, et si possible regroupez mes soutenances.",
+      "traduisible": true,
+      "type": "eviter",
+      "dure": false,
+      "cible": {
+        "jours": [
+          "J2"
+        ],
+        "periodes": [
+          "matin"
+        ],
+        "creneaux": []
+      },
+      "force": "forte",
+      "justification": "extrait : « Pas le mardi matin »"
+    },
+    {
+      "id": "P008",
+      "enseignant": "E09",
+      "texte_source": "Pas le mardi matin, et si possible regroupez mes soutenances.",
+      "traduisible": true,
+      "type": "regrouper",
+      "dure": false,
+      "cible": {
+        "jours": [],
+        "periodes": [],
+        "creneaux": []
+      },
+      "force": "moyenne",
+      "justification": "extrait : « si possible regroupez mes soutenances »"
+    },
+    {
+      "id": "P009",
+      "enseignant": "E12",
+      "texte_source": "Pas le mardi matin, et si possible regroupez mes soutenances.",
+      "traduisible": true,
+      "type": "eviter",
+      "dure": false,
+      "cible": {
+        "jours": [
+          "J2"
+        ],
+        "periodes": [
+          "matin"
+        ],
+        "creneaux": []
+      },
+      "force": "forte",
+      "justification": "extrait : « Pas le mardi matin »"
+    },
+    {
+      "id": "P010",
+      "enseignant": "E12",
+      "texte_source": "Pas le mardi matin, et si possible regroupez mes soutenances.",
+      "traduisible": true,
+      "type": "regrouper",
+      "dure": false,
+      "cible": {
+        "jours": [],
+        "periodes": [],
+        "creneaux": []
+      },
+      "force": "moyenne",
+      "justification": "extrait : « si possible regroupez mes soutenances »"
+    },
+    {
+      "id": "P011",
+      "enseignant": "E13",
+      "texte_source": "Pas le vendredi matin, s'il vous plaît.",
+      "traduisible": true,
+      "type": "eviter",
+      "dure": false,
+      "cible": {
+        "jours": [
+          "J5"
+        ],
+        "periodes": [
+          "matin"
+        ],
+        "creneaux": []
+      },
+      "force": "moyenne",
+      "justification": "extrait : « Pas le vendredi matin, s'il vous plaît. »"
+    },
+    {
+      "id": "P012",
+      "enseignant": "E14",
+      "texte_source": "Pas le vendredi matin, s'il vous plaît.",
+      "traduisible": true,
+      "type": "eviter",
+      "dure": false,
+      "cible": {
+        "jours": [
+          "J5"
+        ],
+        "periodes": [
+          "matin"
+        ],
+        "creneaux": []
+      },
+      "force": "moyenne",
+      "justification": "extrait : « Pas le vendredi matin, s'il vous plaît. »"
+    },
+    {
+      "id": "P013",
+      "enseignant": "E15",
+      "texte_source": "J'aimerais éviter le jeudi si possible.",
+      "traduisible": true,
+      "type": "eviter",
+      "dure": false,
+      "cible": {
+        "jours": [
+          "J4"
+        ],
+        "periodes": [],
+        "creneaux": []
+      },
+      "force": "moyenne",
+      "justification": "extrait : « J'aimerais éviter le jeudi si possible »"
+    },
+    {
+      "id": "P014",
+      "enseignant": "E16",
+      "texte_source": "Pas le jeudi matin, s'il vous plaît.",
+      "traduisible": true,
+      "type": "eviter",
+      "dure": false,
+      "cible": {
+        "jours": [
+          "J4"
+        ],
+        "periodes": [
+          "matin"
+        ],
+        "creneaux": []
+      },
+      "force": "moyenne",
+      "justification": "extrait : « Pas le jeudi matin, s'il vous plaît. »"
+    },
+    {
+      "id": "P015",
+      "enseignant": "E18",
+      "texte_source": "Je souhaite regrouper mes soutenances sur le moins de jours possible.",
+      "traduisible": true,
+      "type": "regrouper",
+      "dure": false,
+      "cible": {
+        "jours": [],
+        "periodes": [],
+        "creneaux": []
+      },
+      "force": "moyenne",
+      "justification": "extrait : « regrouper mes soutenances sur le moins de jours possible »"
+    },
+    {
+      "id": "P016",
+      "enseignant": "E19",
+      "texte_source": "Je souhaite regrouper mes soutenances sur le moins de jours possible.",
+      "traduisible": true,
+      "type": "regrouper",
+      "dure": false,
+      "cible": {
+        "jours": [],
+        "periodes": [],
+        "creneaux": []
+      },
+      "force": "moyenne",
+      "justification": "extrait : « regrouper mes soutenances sur le moins de jours possible »"
+    },
+    {
+      "id": "P017",
+      "enseignant": "E20",
+      "texte_source": "L'après-midi m'arrange davantage.",
+      "traduisible": true,
+      "type": "souhaiter",
+      "dure": false,
+      "cible": {
+        "jours": [],
+        "periodes": [
+          "apres-midi"
+        ],
+        "creneaux": []
+      },
+      "force": "moyenne",
+      "justification": "extrait : « L'après-midi m'arrange davantage. »"
+    }
+  ],
+  "rapport_traduction": {
+    "fournisseur": "ollama:qwen2.5:3b (LLM)",
+    "est_llm": true,
+    "parametres_fournisseur": {
+      "modele": "qwen2.5:3b",
+      "hote": "http://localhost:11434",
+      "temperature": 0,
+      "seed": 42
+    },
+    "seuil_confiance": 0.6,
+    "nb_phrases": 15,
+    "nb_acceptees": 15,
+    "nb_rejetees": 0,
+    "nb_preferences": 17,
+    "acceptees": [
+      {
+        "enseignant": "E01",
+        "phrase": "J'aimerais éviter le mardi si possible.",
+        "preferences": [
+          "P001"
+        ]
+      },
+      {
+        "enseignant": "E02",
+        "phrase": "L'après-midi m'arrange davantage.",
+        "preferences": [
+          "P002"
+        ]
+      },
+      {
+        "enseignant": "E04",
+        "phrase": "Pas le jeudi matin, s'il vous plaît.",
+        "preferences": [
+          "P003"
+        ]
+      },
+      {
+        "enseignant": "E05",
+        "phrase": "L'après-midi m'arrange davantage.",
+        "preferences": [
+          "P004"
+        ]
+      },
+      {
+        "enseignant": "E06",
+        "phrase": "Je préfère siéger le matin.",
+        "preferences": [
+          "P005"
+        ]
+      },
+      {
+        "enseignant": "E08",
+        "phrase": "Pas le jeudi matin, s'il vous plaît.",
+        "preferences": [
+          "P006"
+        ]
+      },
+      {
+        "enseignant": "E09",
+        "phrase": "Pas le mardi matin, et si possible regroupez mes soutenances.",
+        "preferences": [
+          "P007",
+          "P008"
+        ]
+      },
+      {
+        "enseignant": "E12",
+        "phrase": "Pas le mardi matin, et si possible regroupez mes soutenances.",
+        "preferences": [
+          "P009",
+          "P010"
+        ]
+      },
+      {
+        "enseignant": "E13",
+        "phrase": "Pas le vendredi matin, s'il vous plaît.",
+        "preferences": [
+          "P011"
+        ]
+      },
+      {
+        "enseignant": "E14",
+        "phrase": "Pas le vendredi matin, s'il vous plaît.",
+        "preferences": [
+          "P012"
+        ]
+      },
+      {
+        "enseignant": "E15",
+        "phrase": "J'aimerais éviter le jeudi si possible.",
+        "preferences": [
+          "P013"
+        ]
+      },
+      {
+        "enseignant": "E16",
+        "phrase": "Pas le jeudi matin, s'il vous plaît.",
+        "preferences": [
+          "P014"
+        ]
+      },
+      {
+        "enseignant": "E18",
+        "phrase": "Je souhaite regrouper mes soutenances sur le moins de jours possible.",
+        "preferences": [
+          "P015"
+        ]
+      },
+      {
+        "enseignant": "E19",
+        "phrase": "Je souhaite regrouper mes soutenances sur le moins de jours possible.",
+        "preferences": [
+          "P016"
+        ]
+      },
+      {
+        "enseignant": "E20",
+        "phrase": "L'après-midi m'arrange davantage.",
+        "preferences": [
+          "P017"
+        ]
+      }
+    ],
+    "rejetees": []
+  }
+}

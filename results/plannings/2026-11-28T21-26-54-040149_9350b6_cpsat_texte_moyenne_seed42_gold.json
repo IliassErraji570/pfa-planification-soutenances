@@ -1,0 +1,558 @@
+{
+  "instance": "moyenne_seed42_gold",
+  "approche": "cpsat",
+  "statut": "incomplet",
+  "affectations": [],
+  "non_planifiees": [
+    {
+      "soutenance": "S001",
+      "cause": "aucune solution CP-SAT (statut INFEASIBLE)"
+    },
+    {
+      "soutenance": "S002",
+      "cause": "aucune solution CP-SAT (statut INFEASIBLE)"
+    },
+    {
+      "soutenance": "S003",
+      "cause": "aucune solution CP-SAT (statut INFEASIBLE)"
+    },
+    {
+      "soutenance": "S004",
+      "cause": "aucune solution CP-SAT (statut INFEASIBLE)"
+    },
+    {
+      "soutenance": "S005",
+      "cause": "aucune solution CP-SAT (statut INFEASIBLE)"
+    },
+    {
+      "soutenance": "S006",
+      "cause": "aucune solution CP-SAT (statut INFEASIBLE)"
+    },
+    {
+      "soutenance": "S007",
+      "cause": "aucune solution CP-SAT (statut INFEASIBLE)"
+    },
+    {
+      "soutenance": "S008",
+      "cause": "aucune solution CP-SAT (statut INFEASIBLE)"
+    },
+    {
+      "soutenance": "S009",
+      "cause": "aucune solution CP-SAT (statut INFEASIBLE)"
+    },
+    {
+      "soutenance": "S010",
+      "cause": "aucune solution CP-SAT (statut INFEASIBLE)"
+    },
+    {
+      "soutenance": "S011",
+      "cause": "aucune solution CP-SAT (statut INFEASIBLE)"
+    },
+    {
+      "soutenance": "S012",
+      "cause": "aucune solution CP-SAT (statut INFEASIBLE)"
+    },
+    {
+      "soutenance": "S013",
+      "cause": "aucune solution CP-SAT (statut INFEASIBLE)"
+    },
+    {
+      "soutenance": "S014",
+      "cause": "aucune solution CP-SAT (statut INFEASIBLE)"
+    },
+    {
+      "soutenance": "S015",
+      "cause": "aucune solution CP-SAT (statut INFEASIBLE)"
+    },
+    {
+      "soutenance": "S016",
+      "cause": "aucune solution CP-SAT (statut INFEASIBLE)"
+    },
+    {
+      "soutenance": "S017",
+      "cause": "aucune solution CP-SAT (statut INFEASIBLE)"
+    },
+    {
+      "soutenance": "S018",
+      "cause": "aucune solution CP-SAT (statut INFEASIBLE)"
+    },
+    {
+      "soutenance": "S019",
+      "cause": "aucune solution CP-SAT (statut INFEASIBLE)"
+    },
+    {
+      "soutenance": "S020",
+      "cause": "aucune solution CP-SAT (statut INFEASIBLE)"
+    },
+    {
+      "soutenance": "S021",
+      "cause": "aucune solution CP-SAT (statut INFEASIBLE)"
+    },
+    {
+      "soutenance": "S022",
+      "cause": "aucune solution CP-SAT (statut INFEASIBLE)"
+    },
+    {
+      "soutenance": "S023",
+      "cause": "aucune solution CP-SAT (statut INFEASIBLE)"
+    },
+    {
+      "soutenance": "S024",
+      "cause": "aucune solution CP-SAT (statut INFEASIBLE)"
+    },
+    {
+      "soutenance": "S025",
+      "cause": "aucune solution CP-SAT (statut INFEASIBLE)"
+    },
+    {
+      "soutenance": "S026",
+      "cause": "aucune solution CP-SAT (statut INFEASIBLE)"
+    },
+    {
+      "soutenance": "S027",
+      "cause": "aucune solution CP-SAT (statut INFEASIBLE)"
+    },
+    {
+      "soutenance": "S028",
+      "cause": "aucune solution CP-SAT (statut INFEASIBLE)"
+    },
+    {
+      "soutenance": "S029",
+      "cause": "aucune solution CP-SAT (statut INFEASIBLE)"
+    },
+    {
+      "soutenance": "S030",
+      "cause": "aucune solution CP-SAT (statut INFEASIBLE)"
+    }
+  ],
+  "mesures": {
+    "temps_s": 0.0455,
+    "messages": null,
+    "tours": null,
+    "statut_solveur": "INFEASIBLE",
+    "optimalite_prouvee": false,
+    "arret": "preuve",
+    "reproductible": true,
+    "temps_deterministe": 0.0045,
+    "temps_reel_solveur_s": 0.027,
+    "parametres_solveur": {
+      "random_seed": 42,
+      "num_workers": 1,
+      "max_deterministic_time": 30.0,
+      "max_time_in_seconds": 120.0
+    },
+    "stabilite": null,
+    "objectif_interne": null,
+    "borne_objectif": null,
+    "agreger_salles": true,
+    "nb_variables": 576,
+    "nb_contraintes": 2208
+  },
+  "verification": {
+    "valide": false,
+    "complet": false,
+    "nb_soutenances": 30,
+    "nb_placees": 0,
+    "non_placees": [
+      "S001",
+      "S002",
+      "S003",
+      "S004",
+      "S005",
+      "S006",
+      "S007",
+      "S008",
+      "S009",
+      "S010",
+      "S011",
+      "S012",
+      "S013",
+      "S014",
+      "S015",
+      "S016",
+      "S017",
+      "S018",
+      "S019",
+      "S020",
+      "S021",
+      "S022",
+      "S023",
+      "S024",
+      "S025",
+      "S026",
+      "S027",
+      "S028",
+      "S029",
+      "S030"
+    ],
+    "nb_violations_dures": 0,
+    "violations_par_code": {},
+    "violations_dures": [],
+    "preferences_souples": {
+      "total": 7,
+      "satisfaites": 7,
+      "taux": 1.0,
+      "detail": [
+        {
+          "id": "P001",
+          "enseignant": "E01",
+          "type": "souhaiter",
+          "violations": 0,
+          "satisfaite": true
+        },
+        {
+          "id": "P002",
+          "enseignant": "E02",
+          "type": "eviter",
+          "violations": 0,
+          "satisfaite": true
+        },
+        {
+          "id": "P003",
+          "enseignant": "E03",
+          "type": "souhaiter",
+          "violations": 0,
+          "satisfaite": true
+        },
+        {
+          "id": "P006",
+          "enseignant": "E07",
+          "type": "souhaiter",
+          "violations": 0,
+          "satisfaite": true
+        },
+        {
+          "id": "P007",
+          "enseignant": "E07",
+          "type": "eviter",
+          "violations": 0,
+          "satisfaite": true
+        },
+        {
+          "id": "P008",
+          "enseignant": "E08",
+          "type": "eviter",
+          "violations": 0,
+          "satisfaite": true
+        },
+        {
+          "id": "P009",
+          "enseignant": "E09",
+          "type": "eviter",
+          "violations": 0,
+          "satisfaite": true
+        }
+      ]
+    },
+    "preferences_dures": {
+      "total": 3,
+      "respectees": 3
+    },
+    "regroupement": {
+      "enseignants_a_la_borne": 0,
+      "nb_enseignants": 12,
+      "ecart_total": -24,
+      "detail": [
+        {
+          "enseignant": "E01",
+          "charge": 7,
+          "jours_reels": 0,
+          "borne_inferieure": 2,
+          "ecart_a_la_borne": -2
+        },
+        {
+          "enseignant": "E02",
+          "charge": 7,
+          "jours_reels": 0,
+          "borne_inferieure": 2,
+          "ecart_a_la_borne": -2
+        },
+        {
+          "enseignant": "E03",
+          "charge": 7,
+          "jours_reels": 0,
+          "borne_inferieure": 2,
+          "ecart_a_la_borne": -2
+        },
+        {
+          "enseignant": "E04",
+          "charge": 8,
+          "jours_reels": 0,
+          "borne_inferieure": 2,
+          "ecart_a_la_borne": -2
+        },
+        {
+          "enseignant": "E05",
+          "charge": 8,
+          "jours_reels": 0,
+          "borne_inferieure": 2,
+          "ecart_a_la_borne": -2
+        },
+        {
+          "enseignant": "E06",
+          "charge": 7,
+          "jours_reels": 0,
+          "borne_inferieure": 2,
+          "ecart_a_la_borne": -2
+        },
+        {
+          "enseignant": "E07",
+          "charge": 8,
+          "jours_reels": 0,
+          "borne_inferieure": 2,
+          "ecart_a_la_borne": -2
+        },
+        {
+          "enseignant": "E08",
+          "charge": 7,
+          "jours_reels": 0,
+          "borne_inferieure": 2,
+          "ecart_a_la_borne": -2
+        },
+        {
+          "enseignant": "E09",
+          "charge": 8,
+          "jours_reels": 0,
+          "borne_inferieure": 2,
+          "ecart_a_la_borne": -2
+        },
+        {
+          "enseignant": "E10",
+          "charge": 8,
+          "jours_reels": 0,
+          "borne_inferieure": 2,
+          "ecart_a_la_borne": -2
+        },
+        {
+          "enseignant": "E11",
+          "charge": 8,
+          "jours_reels": 0,
+          "borne_inferieure": 2,
+          "ecart_a_la_borne": -2
+        },
+        {
+          "enseignant": "E12",
+          "charge": 7,
+          "jours_reels": 0,
+          "borne_inferieure": 2,
+          "ecart_a_la_borne": -2
+        }
+      ]
+    },
+    "score_Z": -82,
+    "phrases_non_traduisibles": 0
+  },
+  "verification_reference": {
+    "valide": false,
+    "complet": false,
+    "nb_soutenances": 30,
+    "nb_placees": 0,
+    "non_placees": [
+      "S001",
+      "S002",
+      "S003",
+      "S004",
+      "S005",
+      "S006",
+      "S007",
+      "S008",
+      "S009",
+      "S010",
+      "S011",
+      "S012",
+      "S013",
+      "S014",
+      "S015",
+      "S016",
+      "S017",
+      "S018",
+      "S019",
+      "S020",
+      "S021",
+      "S022",
+      "S023",
+      "S024",
+      "S025",
+      "S026",
+      "S027",
+      "S028",
+      "S029",
+      "S030"
+    ],
+    "nb_violations_dures": 0,
+    "violations_par_code": {},
+    "violations_dures": [],
+    "preferences_souples": {
+      "total": 7,
+      "satisfaites": 7,
+      "taux": 1.0,
+      "detail": [
+        {
+          "id": "P001",
+          "enseignant": "E01",
+          "type": "souhaiter",
+          "violations": 0,
+          "satisfaite": true
+        },
+        {
+          "id": "P002",
+          "enseignant": "E02",
+          "type": "eviter",
+          "violations": 0,
+          "satisfaite": true
+        },
+        {
+          "id": "P003",
+          "enseignant": "E03",
+          "type": "souhaiter",
+          "violations": 0,
+          "satisfaite": true
+        },
+        {
+          "id": "P006",
+          "enseignant": "E07",
+          "type": "souhaiter",
+          "violations": 0,
+          "satisfaite": true
+        },
+        {
+          "id": "P007",
+          "enseignant": "E07",
+          "type": "eviter",
+          "violations": 0,
+          "satisfaite": true
+        },
+        {
+          "id": "P008",
+          "enseignant": "E08",
+          "type": "eviter",
+          "violations": 0,
+          "satisfaite": true
+        },
+        {
+          "id": "P009",
+          "enseignant": "E09",
+          "type": "eviter",
+          "violations": 0,
+          "satisfaite": true
+        }
+      ]
+    },
+    "preferences_dures": {
+      "total": 3,
+      "respectees": 3
+    },
+    "regroupement": {
+      "enseignants_a_la_borne": 0,
+      "nb_enseignants": 12,
+      "ecart_total": -24,
+      "detail": [
+        {
+          "enseignant": "E01",
+          "charge": 7,
+          "jours_reels": 0,
+          "borne_inferieure": 2,
+          "ecart_a_la_borne": -2
+        },
+        {
+          "enseignant": "E02",
+          "charge": 7,
+          "jours_reels": 0,
+          "borne_inferieure": 2,
+          "ecart_a_la_borne": -2
+        },
+        {
+          "enseignant": "E03",
+          "charge": 7,
+          "jours_reels": 0,
+          "borne_inferieure": 2,
+          "ecart_a_la_borne": -2
+        },
+        {
+          "enseignant": "E04",
+          "charge": 8,
+          "jours_reels": 0,
+          "borne_inferieure": 2,
+          "ecart_a_la_borne": -2
+        },
+        {
+          "enseignant": "E05",
+          "charge": 8,
+          "jours_reels": 0,
+          "borne_inferieure": 2,
+          "ecart_a_la_borne": -2
+        },
+        {
+          "enseignant": "E06",
+          "charge": 7,
+          "jours_reels": 0,
+          "borne_inferieure": 2,
+          "ecart_a_la_borne": -2
+        },
+        {
+          "enseignant": "E07",
+          "charge": 8,
+          "jours_reels": 0,
+          "borne_inferieure": 2,
+          "ecart_a_la_borne": -2
+        },
+        {
+          "enseignant": "E08",
+          "charge": 7,
+          "jours_reels": 0,
+          "borne_inferieure": 2,
+          "ecart_a_la_borne": -2
+        },
+        {
+          "enseignant": "E09",
+          "charge": 8,
+          "jours_reels": 0,
+          "borne_inferieure": 2,
+          "ecart_a_la_borne": -2
+        },
+        {
+          "enseignant": "E10",
+          "charge": 8,
+          "jours_reels": 0,
+          "borne_inferieure": 2,
+          "ecart_a_la_borne": -2
+        },
+        {
+          "enseignant": "E11",
+          "charge": 8,
+          "jours_reels": 0,
+          "borne_inferieure": 2,
+          "ecart_a_la_borne": -2
+        },
+        {
+          "enseignant": "E12",
+          "charge": 7,
+          "jours_reels": 0,
+          "borne_inferieure": 2,
+          "ecart_a_la_borne": -2
+        }
+      ]
+    },
+    "score_Z": -82,
+    "phrases_non_traduisibles": 0
+  },
+  "empreintes": {
+    "instance_fichier": "data\\instances\\moyenne_seed42_gold.json",
+    "instance_sha256": "35661450dbc72bb2f3935c5325d90cfc243c5cde8a5952ab9761ebaa1de73526",
+    "preferences_fichier": "data\\preferences\\moyenne_seed42_gold__texte_regles.json",
+    "preferences_sha256": "b59c8ca376e5d17ab77a4e23e00dc753f587c4b954a8fcf8561929cae50b09a7",
+    "preferences_reference_fichier": "data\\preferences\\moyenne_seed42_gold.json",
+    "preferences_reference_sha256": "ffe277e285d9ef86eb25c88d49ec83145d0b68ab87a37080b43d407ad9728207"
+  },
+  "nlp": {
+    "source_preferences": "texte",
+    "jeu_phrases": "gold",
+    "fournisseur": "regles (baseline NON-LLM)",
+    "est_llm": false,
+    "nb_phrases": 12,
+    "nb_phrases_acceptees": 10,
+    "nb_phrases_rejetees": 2,
+    "nb_preferences_utilisees": 11,
+    "nb_preferences_reference": 11
+  }
+}

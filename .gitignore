@@ -1,3 +1,6 @@
+# Exécutions opérationnelles créées depuis l'interface (stockage local, non versionné)
+data/operations/
+
 # Secrets (N2) : jamais dans le dépôt
 .env
 .env.*

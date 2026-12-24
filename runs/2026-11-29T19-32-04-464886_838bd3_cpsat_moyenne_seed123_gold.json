@@ -1,0 +1,84 @@
+{
+  "version_trace": 2,
+  "run_id": "2026-11-29T19-32-04-464886_838bd3_cpsat_moyenne_seed123_gold",
+  "phase": null,
+  "trace_initiale": null,
+  "date": "2026-11-29T19:32:04.466886",
+  "commit": "d039f20",
+  "modifications_non_commitees": true,
+  "versions": {
+    "python": "3.12.3",
+    "ortools": "9.15.6755",
+    "planif": "0.1.0"
+  },
+  "approche": "cpsat",
+  "instance": "moyenne_seed123_gold",
+  "empreintes": {
+    "instance_fichier": "data\\instances\\moyenne_seed123_gold.json",
+    "instance_sha256": "ba9ea88bfb8ca2ad4a9fa952812d901552e1f0d81849a0be3e5826182bbd0966",
+    "preferences_fichier": "data\\preferences\\moyenne_seed123_gold.json",
+    "preferences_sha256": "fd71d7202525aa2282862f694c1f04393ea5d5872dcaa2a94ad3f800553ad9f5",
+    "preferences_reference_fichier": "data\\preferences\\moyenne_seed123_gold.json",
+    "preferences_reference_sha256": "fd71d7202525aa2282862f694c1f04393ea5d5872dcaa2a94ad3f800553ad9f5"
+  },
+  "parametres": {
+    "random_seed": 123,
+    "num_workers": 1,
+    "limite_deterministe": 30.0,
+    "limite_temps_reel_s": 120.0,
+    "agreger_salles": true,
+    "graine_instance": 123,
+    "source_preferences": "annotations_gold (référence manuelle)",
+    "llm_modele": null
+  },
+  "planning": "results\\plannings\\2026-11-29T19-32-04-464886_838bd3_cpsat_moyenne_seed123_gold.json",
+  "resultats": {
+    "statut_planning": "complet",
+    "valide": true,
+    "nb_placees": 30,
+    "nb_soutenances": 30,
+    "violations_dures": 0,
+    "violations_par_code": {},
+    "taux_preferences_souples": 0.3333,
+    "preferences_dures_respectees": "2/2",
+    "regroupement_ecart_total": 4,
+    "score_Z": 75,
+    "temps_s": 9.9025,
+    "messages": null,
+    "tours": null,
+    "statut_solveur": "OPTIMAL",
+    "optimalite_prouvee": true,
+    "arret": "preuve",
+    "reproductible": true,
+    "temps_deterministe": 7.3603,
+    "temps_reel_solveur_s": 9.8847,
+    "parametres_solveur": {
+      "random_seed": 123,
+      "num_workers": 1,
+      "max_deterministic_time": 30.0,
+      "max_time_in_seconds": 120.0
+    },
+    "stabilite": null,
+    "objectif_interne": 161.0,
+    "borne_objectif": 161.0,
+    "agreger_salles": true,
+    "nb_variables": 576,
+    "nb_contraintes": 2203
+  },
+  "nlp": {
+    "source_preferences": "reference",
+    "jeu_phrases": "gold",
+    "fournisseur": null,
+    "est_llm": null,
+    "nb_phrases": null,
+    "nb_phrases_acceptees": null,
+    "nb_phrases_rejetees": null,
+    "nb_preferences_utilisees": 10,
+    "nb_preferences_reference": 10
+  },
+  "verification_preferences_utilisees": {
+    "valide": true,
+    "taux_preferences_souples": 0.3333,
+    "score_Z": 75
+  }
+}

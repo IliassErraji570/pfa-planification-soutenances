@@ -1,0 +1,676 @@
+{
+  "instance": "moyenne_seed2026",
+  "approche": "cpsat",
+  "statut": "complet",
+  "affectations": [
+    {
+      "soutenance": "S001",
+      "creneau": "J2-C4",
+      "salle": "R1",
+      "jury": [
+        "E01",
+        "E06",
+        "E12"
+      ]
+    },
+    {
+      "soutenance": "S002",
+      "creneau": "J3-C1",
+      "salle": "R1",
+      "jury": [
+        "E07",
+        "E08",
+        "E11"
+      ]
+    },
+    {
+      "soutenance": "S003",
+      "creneau": "J3-C4",
+      "salle": "R1",
+      "jury": [
+        "E03",
+        "E05",
+        "E09"
+      ]
+    },
+    {
+      "soutenance": "S004",
+      "creneau": "J1-C5",
+      "salle": "R1",
+      "jury": [
+        "E04",
+        "E10",
+        "E02"
+      ]
+    },
+    {
+      "soutenance": "S005",
+      "creneau": "J3-C2",
+      "salle": "R1",
+      "jury": [
+        "E11",
+        "E03",
+        "E06"
+      ]
+    },
+    {
+      "soutenance": "S006",
+      "creneau": "J1-C6",
+      "salle": "R1",
+      "jury": [
+        "E05",
+        "E10",
+        "E02"
+      ]
+    },
+    {
+      "soutenance": "S007",
+      "creneau": "J2-C1",
+      "salle": "R1",
+      "jury": [
+        "E08",
+        "E04",
+        "E01"
+      ]
+    },
+    {
+      "soutenance": "S008",
+      "creneau": "J2-C1",
+      "salle": "R2",
+      "jury": [
+        "E12",
+        "E07",
+        "E09"
+      ]
+    },
+    {
+      "soutenance": "S009",
+      "creneau": "J2-C5",
+      "salle": "R1",
+      "jury": [
+        "E10",
+        "E11",
+        "E01"
+      ]
+    },
+    {
+      "soutenance": "S010",
+      "creneau": "J2-C3",
+      "salle": "R1",
+      "jury": [
+        "E09",
+        "E07",
+        "E06"
+      ]
+    },
+    {
+      "soutenance": "S011",
+      "creneau": "J3-C4",
+      "salle": "R2",
+      "jury": [
+        "E06",
+        "E08",
+        "E02"
+      ]
+    },
+    {
+      "soutenance": "S012",
+      "creneau": "J3-C6",
+      "salle": "R1",
+      "jury": [
+        "E02",
+        "E04",
+        "E05"
+      ]
+    },
+    {
+      "soutenance": "S013",
+      "creneau": "J1-C5",
+      "salle": "R2",
+      "jury": [
+        "E01",
+        "E12",
+        "E03"
+      ]
+    },
+    {
+      "soutenance": "S014",
+      "creneau": "J1-C2",
+      "salle": "R1",
+      "jury": [
+        "E07",
+        "E04",
+        "E10"
+      ]
+    },
+    {
+      "soutenance": "S015",
+      "creneau": "J1-C6",
+      "salle": "R2",
+      "jury": [
+        "E03",
+        "E09",
+        "E11"
+      ]
+    },
+    {
+      "soutenance": "S016",
+      "creneau": "J1-C3",
+      "salle": "R1",
+      "jury": [
+        "E04",
+        "E05",
+        "E08"
+      ]
+    },
+    {
+      "soutenance": "S017",
+      "creneau": "J2-C3",
+      "salle": "R2",
+      "jury": [
+        "E11",
+        "E12",
+        "E08"
+      ]
+    },
+    {
+      "soutenance": "S018",
+      "creneau": "J3-C5",
+      "salle": "R1",
+      "jury": [
+        "E05",
+        "E06",
+        "E03"
+      ]
+    },
+    {
+      "soutenance": "S019",
+      "creneau": "J2-C2",
+      "salle": "R1",
+      "jury": [
+        "E08",
+        "E12",
+        "E01"
+      ]
+    },
+    {
+      "soutenance": "S020",
+      "creneau": "J2-C6",
+      "salle": "R1",
+      "jury": [
+        "E12",
+        "E10",
+        "E09"
+      ]
+    },
+    {
+      "soutenance": "S021",
+      "creneau": "J1-C3",
+      "salle": "R2",
+      "jury": [
+        "E10",
+        "E02",
+        "E07"
+      ]
+    },
+    {
+      "soutenance": "S022",
+      "creneau": "J1-C5",
+      "salle": "R3",
+      "jury": [
+        "E09",
+        "E11",
+        "E05"
+      ]
+    },
+    {
+      "soutenance": "S023",
+      "creneau": "J2-C6",
+      "salle": "R2",
+      "jury": [
+        "E06",
+        "E01",
+        "E02"
+      ]
+    },
+    {
+      "soutenance": "S024",
+      "creneau": "J3-C1",
+      "salle": "R2",
+      "jury": [
+        "E02",
+        "E03",
+        "E04"
+      ]
+    },
+    {
+      "soutenance": "S025",
+      "creneau": "J1-C1",
+      "salle": "R1",
+      "jury": [
+        "E01",
+        "E07",
+        "E05"
+      ]
+    },
+    {
+      "soutenance": "S026",
+      "creneau": "J3-C3",
+      "salle": "R1",
+      "jury": [
+        "E07",
+        "E06",
+        "E09"
+      ]
+    },
+    {
+      "soutenance": "S027",
+      "creneau": "J3-C6",
+      "salle": "R2",
+      "jury": [
+        "E03",
+        "E10",
+        "E08"
+      ]
+    },
+    {
+      "soutenance": "S028",
+      "creneau": "J1-C4",
+      "salle": "R1",
+      "jury": [
+        "E04",
+        "E11",
+        "E12"
+      ]
+    },
+    {
+      "soutenance": "S029",
+      "creneau": "J2-C2",
+      "salle": "R2",
+      "jury": [
+        "E11",
+        "E07",
+        "E10"
+      ]
+    },
+    {
+      "soutenance": "S030",
+      "creneau": "J1-C4",
+      "salle": "R2",
+      "jury": [
+        "E05",
+        "E01",
+        "E03"
+      ]
+    }
+  ],
+  "non_planifiees": [],
+  "mesures": {
+    "temps_s": 4.3799,
+    "messages": null,
+    "tours": null,
+    "statut_solveur": "OPTIMAL",
+    "optimalite_prouvee": true,
+    "arret": "preuve",
+    "reproductible": true,
+    "temps_deterministe": 2.4502,
+    "temps_reel_solveur_s": 4.3619,
+    "parametres_solveur": {
+      "random_seed": 2026,
+      "num_workers": 1,
+      "max_deterministic_time": 30.0,
+      "max_time_in_seconds": 120.0
+    },
+    "stabilite": null,
+    "objectif_interne": 123.0,
+    "borne_objectif": 123.0,
+    "agreger_salles": true,
+    "nb_variables": 576,
+    "nb_contraintes": 2214
+  },
+  "verification": {
+    "valide": true,
+    "complet": true,
+    "nb_soutenances": 30,
+    "nb_placees": 30,
+    "non_placees": [],
+    "nb_violations_dures": 0,
+    "violations_par_code": {},
+    "violations_dures": [],
+    "preferences_souples": {
+      "total": 7,
+      "satisfaites": 4,
+      "taux": 0.5714,
+      "detail": [
+        {
+          "id": "P001",
+          "enseignant": "E01",
+          "type": "eviter",
+          "violations": 0,
+          "satisfaite": true
+        },
+        {
+          "id": "P002",
+          "enseignant": "E03",
+          "type": "eviter",
+          "violations": 0,
+          "satisfaite": true
+        },
+        {
+          "id": "P004",
+          "enseignant": "E05",
+          "type": "souhaiter",
+          "violations": 2,
+          "satisfaite": false
+        },
+        {
+          "id": "P006",
+          "enseignant": "E07",
+          "type": "souhaiter",
+          "violations": 0,
+          "satisfaite": true
+        },
+        {
+          "id": "P007",
+          "enseignant": "E08",
+          "type": "eviter",
+          "violations": 1,
+          "satisfaite": false
+        },
+        {
+          "id": "P008",
+          "enseignant": "E10",
+          "type": "eviter",
+          "violations": 3,
+          "satisfaite": false
+        },
+        {
+          "id": "P009",
+          "enseignant": "E12",
+          "type": "eviter",
+          "violations": 0,
+          "satisfaite": true
+        }
+      ]
+    },
+    "preferences_dures": {
+      "total": 0,
+      "respectees": 0
+    },
+    "regroupement": {
+      "enseignants_a_la_borne": 5,
+      "nb_enseignants": 12,
+      "ecart_total": 7,
+      "detail": [
+        {
+          "enseignant": "E01",
+          "charge": 8,
+          "jours_reels": 2,
+          "borne_inferieure": 2,
+          "ecart_a_la_borne": 0
+        },
+        {
+          "enseignant": "E02",
+          "charge": 7,
+          "jours_reels": 3,
+          "borne_inferieure": 2,
+          "ecart_a_la_borne": 1
+        },
+        {
+          "enseignant": "E03",
+          "charge": 8,
+          "jours_reels": 2,
+          "borne_inferieure": 2,
+          "ecart_a_la_borne": 0
+        },
+        {
+          "enseignant": "E04",
+          "charge": 7,
+          "jours_reels": 3,
+          "borne_inferieure": 2,
+          "ecart_a_la_borne": 1
+        },
+        {
+          "enseignant": "E05",
+          "charge": 8,
+          "jours_reels": 2,
+          "borne_inferieure": 2,
+          "ecart_a_la_borne": 0
+        },
+        {
+          "enseignant": "E06",
+          "charge": 7,
+          "jours_reels": 2,
+          "borne_inferieure": 2,
+          "ecart_a_la_borne": 0
+        },
+        {
+          "enseignant": "E07",
+          "charge": 8,
+          "jours_reels": 3,
+          "borne_inferieure": 2,
+          "ecart_a_la_borne": 1
+        },
+        {
+          "enseignant": "E08",
+          "charge": 7,
+          "jours_reels": 3,
+          "borne_inferieure": 2,
+          "ecart_a_la_borne": 1
+        },
+        {
+          "enseignant": "E09",
+          "charge": 7,
+          "jours_reels": 3,
+          "borne_inferieure": 2,
+          "ecart_a_la_borne": 1
+        },
+        {
+          "enseignant": "E10",
+          "charge": 8,
+          "jours_reels": 3,
+          "borne_inferieure": 2,
+          "ecart_a_la_borne": 1
+        },
+        {
+          "enseignant": "E11",
+          "charge": 8,
+          "jours_reels": 3,
+          "borne_inferieure": 2,
+          "ecart_a_la_borne": 1
+        },
+        {
+          "enseignant": "E12",
+          "charge": 7,
+          "jours_reels": 2,
+          "borne_inferieure": 2,
+          "ecart_a_la_borne": 0
+        }
+      ]
+    },
+    "score_Z": 39,
+    "phrases_non_traduisibles": 0
+  },
+  "verification_reference": {
+    "valide": true,
+    "complet": true,
+    "nb_soutenances": 30,
+    "nb_placees": 30,
+    "non_placees": [],
+    "nb_violations_dures": 0,
+    "violations_par_code": {},
+    "violations_dures": [],
+    "preferences_souples": {
+      "total": 7,
+      "satisfaites": 4,
+      "taux": 0.5714,
+      "detail": [
+        {
+          "id": "P001",
+          "enseignant": "E01",
+          "type": "eviter",
+          "violations": 0,
+          "satisfaite": true
+        },
+        {
+          "id": "P002",
+          "enseignant": "E03",
+          "type": "eviter",
+          "violations": 0,
+          "satisfaite": true
+        },
+        {
+          "id": "P004",
+          "enseignant": "E05",
+          "type": "souhaiter",
+          "violations": 2,
+          "satisfaite": false
+        },
+        {
+          "id": "P006",
+          "enseignant": "E07",
+          "type": "souhaiter",
+          "violations": 0,
+          "satisfaite": true
+        },
+        {
+          "id": "P007",
+          "enseignant": "E08",
+          "type": "eviter",
+          "violations": 1,
+          "satisfaite": false
+        },
+        {
+          "id": "P008",
+          "enseignant": "E10",
+          "type": "eviter",
+          "violations": 3,
+          "satisfaite": false
+        },
+        {
+          "id": "P009",
+          "enseignant": "E12",
+          "type": "eviter",
+          "violations": 0,
+          "satisfaite": true
+        }
+      ]
+    },
+    "preferences_dures": {
+      "total": 0,
+      "respectees": 0
+    },
+    "regroupement": {
+      "enseignants_a_la_borne": 5,
+      "nb_enseignants": 12,
+      "ecart_total": 7,
+      "detail": [
+        {
+          "enseignant": "E01",
+          "charge": 8,
+          "jours_reels": 2,
+          "borne_inferieure": 2,
+          "ecart_a_la_borne": 0
+        },
+        {
+          "enseignant": "E02",
+          "charge": 7,
+          "jours_reels": 3,
+          "borne_inferieure": 2,
+          "ecart_a_la_borne": 1
+        },
+        {
+          "enseignant": "E03",
+          "charge": 8,
+          "jours_reels": 2,
+          "borne_inferieure": 2,
+          "ecart_a_la_borne": 0
+        },
+        {
+          "enseignant": "E04",
+          "charge": 7,
+          "jours_reels": 3,
+          "borne_inferieure": 2,
+          "ecart_a_la_borne": 1
+        },
+        {
+          "enseignant": "E05",
+          "charge": 8,
+          "jours_reels": 2,
+          "borne_inferieure": 2,
+          "ecart_a_la_borne": 0
+        },
+        {
+          "enseignant": "E06",
+          "charge": 7,
+          "jours_reels": 2,
+          "borne_inferieure": 2,
+          "ecart_a_la_borne": 0
+        },
+        {
+          "enseignant": "E07",
+          "charge": 8,
+          "jours_reels": 3,
+          "borne_inferieure": 2,
+          "ecart_a_la_borne": 1
+        },
+        {
+          "enseignant": "E08",
+          "charge": 7,
+          "jours_reels": 3,
+          "borne_inferieure": 2,
+          "ecart_a_la_borne": 1
+        },
+        {
+          "enseignant": "E09",
+          "charge": 7,
+          "jours_reels": 3,
+          "borne_inferieure": 2,
+          "ecart_a_la_borne": 1
+        },
+        {
+          "enseignant": "E10",
+          "charge": 8,
+          "jours_reels": 3,
+          "borne_inferieure": 2,
+          "ecart_a_la_borne": 1
+        },
+        {
+          "enseignant": "E11",
+          "charge": 8,
+          "jours_reels": 3,
+          "borne_inferieure": 2,
+          "ecart_a_la_borne": 1
+        },
+        {
+          "enseignant": "E12",
+          "charge": 7,
+          "jours_reels": 2,
+          "borne_inferieure": 2,
+          "ecart_a_la_borne": 0
+        }
+      ]
+    },
+    "score_Z": 39,
+    "phrases_non_traduisibles": 0
+  },
+  "empreintes": {
+    "instance_fichier": "data\\instances\\moyenne_seed2026.json",
+    "instance_sha256": "cbde71daa78bb1ab5355eaba05c00915b1af893156315cbc3ff91d5fb254f998",
+    "preferences_fichier": "data\\preferences\\moyenne_seed2026.json",
+    "preferences_sha256": "44edfe45032ba559228c89eba8dff395c8799d6ee1a51abb47bd9fbcd474e408",
+    "preferences_reference_fichier": "data\\preferences\\moyenne_seed2026.json",
+    "preferences_reference_sha256": "44edfe45032ba559228c89eba8dff395c8799d6ee1a51abb47bd9fbcd474e408"
+  },
+  "nlp": {
+    "source_preferences": "reference",
+    "jeu_phrases": "generateur",
+    "fournisseur": null,
+    "est_llm": null,
+    "nb_phrases": null,
+    "nb_phrases_acceptees": null,
+    "nb_phrases_rejetees": null,
+    "nb_preferences_utilisees": 10,
+    "nb_preferences_reference": 10
+  }
+}

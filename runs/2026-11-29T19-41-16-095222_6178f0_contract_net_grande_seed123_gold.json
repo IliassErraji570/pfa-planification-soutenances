@@ -1,0 +1,72 @@
+{
+  "version_trace": 2,
+  "run_id": "2026-11-29T19-41-16-095222_6178f0_contract_net_grande_seed123_gold",
+  "phase": null,
+  "trace_initiale": null,
+  "date": "2026-11-29T19:41:16.097223",
+  "commit": "d039f20",
+  "modifications_non_commitees": true,
+  "versions": {
+    "python": "3.12.3",
+    "ortools": "9.15.6755",
+    "planif": "0.1.0"
+  },
+  "approche": "contract_net",
+  "instance": "grande_seed123_gold",
+  "empreintes": {
+    "instance_fichier": "data\\instances\\grande_seed123_gold.json",
+    "instance_sha256": "b3e1b948a2a66ccc187d976474100349b6141653a2767f55d5b03405f809f29d",
+    "preferences_fichier": "data\\preferences\\grande_seed123_gold.json",
+    "preferences_sha256": "d35a67a5b04e98b0ef8a376752fc355c620b13eceb953bae180350a0a2f87d6a",
+    "preferences_reference_fichier": "data\\preferences\\grande_seed123_gold.json",
+    "preferences_reference_sha256": "d35a67a5b04e98b0ef8a376752fc355c620b13eceb953bae180350a0a2f87d6a"
+  },
+  "parametres": {
+    "max_tours": 5,
+    "graine_instance": 123,
+    "source_preferences": "annotations_gold (référence manuelle)",
+    "llm_modele": null
+  },
+  "planning": "results\\plannings\\2026-11-29T19-41-16-095222_6178f0_contract_net_grande_seed123_gold.json",
+  "resultats": {
+    "statut_planning": "complet",
+    "valide": true,
+    "nb_placees": 60,
+    "nb_soutenances": 60,
+    "violations_dures": 0,
+    "violations_par_code": {},
+    "taux_preferences_souples": 0.5,
+    "preferences_dures_respectees": "2/2",
+    "regroupement_ecart_total": 17,
+    "score_Z": 168,
+    "temps_s": 0.0082,
+    "messages": 1920,
+    "messages_par_performatif": {
+      "ACCEPT-PROPOSAL": 240,
+      "CFP": 480,
+      "INFORM": 480,
+      "PROPOSE": 480,
+      "REJECT-PROPOSAL": 240
+    },
+    "tours": 1,
+    "max_tours": 5,
+    "statut_solveur": null,
+    "remarque": "squelette séquentiel simplifié (voir planif/sma/__init__.py)"
+  },
+  "nlp": {
+    "source_preferences": "reference",
+    "jeu_phrases": "gold",
+    "fournisseur": null,
+    "est_llm": null,
+    "nb_phrases": null,
+    "nb_phrases_acceptees": null,
+    "nb_phrases_rejetees": null,
+    "nb_preferences_utilisees": 17,
+    "nb_preferences_reference": 17
+  },
+  "verification_preferences_utilisees": {
+    "valide": true,
+    "taux_preferences_souples": 0.5,
+    "score_Z": 168
+  }
+}

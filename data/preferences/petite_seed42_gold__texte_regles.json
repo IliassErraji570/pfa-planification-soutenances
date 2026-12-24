@@ -1,0 +1,221 @@
+{
+  "instance": "petite_seed42_gold",
+  "source": "traduction:regles (baseline NON-LLM)",
+  "preferences": [
+    {
+      "id": "P001",
+      "enseignant": "E01",
+      "texte_source": "Pas en fin de journée le lundi.",
+      "traduisible": true,
+      "type": "eviter",
+      "dure": false,
+      "cible": {
+        "jours": [],
+        "periodes": [],
+        "creneaux": [
+          "J1-C6"
+        ]
+      },
+      "force": "moyenne",
+      "justification": "extrait : « pas en fin de journee le lundi »"
+    },
+    {
+      "id": "P002",
+      "enseignant": "E02",
+      "texte_source": "Les après-midis m'arrangent mieux.",
+      "traduisible": true,
+      "type": "souhaiter",
+      "dure": false,
+      "cible": {
+        "jours": [],
+        "periodes": [
+          "apres-midi"
+        ],
+        "creneaux": []
+      },
+      "force": "moyenne",
+      "justification": "extrait : « les apres-midis m'arrangent mieux »"
+    },
+    {
+      "id": "P003",
+      "enseignant": "E03",
+      "texte_source": "Pas avant 10h, je viens de loin.",
+      "traduisible": true,
+      "type": "eviter",
+      "dure": false,
+      "cible": {
+        "jours": [],
+        "periodes": [],
+        "creneaux": [
+          "J1-C1",
+          "J1-C2",
+          "J2-C1",
+          "J2-C2"
+        ]
+      },
+      "force": "moyenne",
+      "justification": "extrait : « pas avant 10h, je viens de loin »"
+    },
+    {
+      "id": "P004",
+      "enseignant": "E04",
+      "texte_source": "Pas avant 9h30, et pas après 16h.",
+      "traduisible": true,
+      "type": "eviter",
+      "dure": false,
+      "cible": {
+        "jours": [],
+        "periodes": [],
+        "creneaux": [
+          "J1-C1",
+          "J2-C1"
+        ]
+      },
+      "force": "moyenne",
+      "justification": "extrait : « pas avant 9h30 »"
+    },
+    {
+      "id": "P005",
+      "enseignant": "E04",
+      "texte_source": "Pas avant 9h30, et pas après 16h.",
+      "traduisible": true,
+      "type": "eviter",
+      "dure": false,
+      "cible": {
+        "jours": [],
+        "periodes": [],
+        "creneaux": [
+          "J1-C6",
+          "J2-C6"
+        ]
+      },
+      "force": "moyenne",
+      "justification": "extrait : « pas apres 16h »"
+    },
+    {
+      "id": "P006",
+      "enseignant": "E06",
+      "texte_source": "Idéalement tout le même jour pour moi.",
+      "traduisible": true,
+      "type": "regrouper",
+      "dure": false,
+      "cible": {
+        "jours": [],
+        "periodes": [],
+        "creneaux": []
+      },
+      "force": "faible",
+      "justification": "extrait : « idealement tout le meme jour pour moi »"
+    },
+    {
+      "id": "P007",
+      "enseignant": "E08",
+      "texte_source": "Pas le lundi matin, et si possible regroupez mes soutenances.",
+      "traduisible": true,
+      "type": "eviter",
+      "dure": false,
+      "cible": {
+        "jours": [
+          "J1"
+        ],
+        "periodes": [
+          "matin"
+        ],
+        "creneaux": []
+      },
+      "force": "moyenne",
+      "justification": "extrait : « pas le lundi matin »"
+    },
+    {
+      "id": "P008",
+      "enseignant": "E08",
+      "texte_source": "Pas le lundi matin, et si possible regroupez mes soutenances.",
+      "traduisible": true,
+      "type": "regrouper",
+      "dure": false,
+      "cible": {
+        "jours": [],
+        "periodes": [],
+        "creneaux": []
+      },
+      "force": "faible",
+      "justification": "extrait : « si possible regroupez mes soutenances »"
+    }
+  ],
+  "rapport_traduction": {
+    "fournisseur": "regles (baseline NON-LLM)",
+    "est_llm": false,
+    "parametres_fournisseur": {
+      "modele": "baseline-regles-v1"
+    },
+    "seuil_confiance": 0.6,
+    "nb_phrases": 8,
+    "nb_acceptees": 6,
+    "nb_rejetees": 2,
+    "nb_preferences": 8,
+    "acceptees": [
+      {
+        "enseignant": "E01",
+        "phrase": "Pas en fin de journée le lundi.",
+        "preferences": [
+          "P001"
+        ]
+      },
+      {
+        "enseignant": "E02",
+        "phrase": "Les après-midis m'arrangent mieux.",
+        "preferences": [
+          "P002"
+        ]
+      },
+      {
+        "enseignant": "E03",
+        "phrase": "Pas avant 10h, je viens de loin.",
+        "preferences": [
+          "P003"
+        ]
+      },
+      {
+        "enseignant": "E04",
+        "phrase": "Pas avant 9h30, et pas après 16h.",
+        "preferences": [
+          "P004",
+          "P005"
+        ]
+      },
+      {
+        "enseignant": "E06",
+        "phrase": "Idéalement tout le même jour pour moi.",
+        "preferences": [
+          "P006"
+        ]
+      },
+      {
+        "enseignant": "E08",
+        "phrase": "Pas le lundi matin, et si possible regroupez mes soutenances.",
+        "preferences": [
+          "P007",
+          "P008"
+        ]
+      }
+    ],
+    "rejetees": [
+      {
+        "enseignant": "E05",
+        "phrase": "Je voudrais la salle 3.",
+        "motif": "non_traduisible",
+        "details": [
+          "formulation vague ou hors périmètre (salle)"
+        ]
+      },
+      {
+        "enseignant": "E07",
+        "phrase": "Je ne sais pas encore si je serai là mardi.",
+        "motif": "non_traduisible",
+        "details": [
+          "formulation vague ou hors périmètre (je ne sais pas)"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "version_trace": 2,
+  "run_id": "2026-11-29T19-40-50-722473_54dc29_contract_net_texte_grande_seed123",
+  "phase": null,
+  "trace_initiale": null,
+  "date": "2026-11-29T19:40:50.723475",
+  "commit": "d039f20",
+  "modifications_non_commitees": true,
+  "versions": {
+    "python": "3.12.3",
+    "ortools": "9.15.6755",
+    "planif": "0.1.0"
+  },
+  "approche": "contract_net",
+  "instance": "grande_seed123",
+  "empreintes": {
+    "instance_fichier": "data\\instances\\grande_seed123.json",
+    "instance_sha256": "8a7cffb71bf2f534dafb759cca43231c72b9c0cc0c6051b8eceb1c0b02eed647",
+    "preferences_fichier": "data\\preferences\\grande_seed123__texte_ollama_qwen2.5-3b.json",
+    "preferences_sha256": "3ed5107eda41490aebabb15d6f5f3bee884df51d3c133d4796a04f500bf9cc22",
+    "preferences_reference_fichier": "data\\preferences\\grande_seed123.json",
+    "preferences_reference_sha256": "8fdcb6c16687ec9f4bc8b519ec65111572f592e76962885546118874ea5c54c6"
+  },
+  "parametres": {
+    "max_tours": 5,
+    "graine_instance": 123,
+    "source_preferences": "traduction:ollama:qwen2.5:3b (LLM)",
+    "llm_modele": "qwen2.5:3b"
+  },
+  "planning": "results\\plannings\\2026-11-29T19-40-50-722473_54dc29_contract_net_texte_grande_seed123.json",
+  "resultats": {
+    "statut_planning": "complet",
+    "valide": true,
+    "nb_placees": 60,
+    "nb_soutenances": 60,
+    "violations_dures": 0,
+    "violations_par_code": {},
+    "taux_preferences_souples": 0.5385,
+    "preferences_dures_respectees": "0/0",
+    "regroupement_ecart_total": 19,
+    "score_Z": 105,
+    "temps_s": 0.0086,
+    "messages": 1920,
+    "messages_par_performatif": {
+      "ACCEPT-PROPOSAL": 240,
+      "CFP": 480,
+      "INFORM": 480,
+      "PROPOSE": 480,
+      "REJECT-PROPOSAL": 240
+    },
+    "tours": 1,
+    "max_tours": 5,
+    "statut_solveur": null,
+    "remarque": "squelette séquentiel simplifié (voir planif/sma/__init__.py)"
+  },
+  "nlp": {
+    "source_preferences": "texte",
+    "jeu_phrases": "generateur",
+    "fournisseur": "ollama:qwen2.5:3b (LLM)",
+    "est_llm": true,
+    "nb_phrases": 15,
+    "nb_phrases_acceptees": 15,
+    "nb_phrases_rejetees": 0,
+    "nb_preferences_utilisees": 17,
+    "nb_preferences_reference": 17
+  },
+  "verification_preferences_utilisees": {
+    "valide": true,
+    "taux_preferences_souples": 0.5385,
+    "score_Z": 132
+  }
+}

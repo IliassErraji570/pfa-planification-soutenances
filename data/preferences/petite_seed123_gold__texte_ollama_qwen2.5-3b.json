@@ -1,0 +1,203 @@
+{
+  "instance": "petite_seed123_gold",
+  "source": "traduction:ollama:qwen2.5:3b (LLM)",
+  "preferences": [
+    {
+      "id": "P001",
+      "enseignant": "E01",
+      "texte_source": "Idéalement, mes soutenances après 14h.",
+      "traduisible": true,
+      "type": "souhaiter",
+      "dure": false,
+      "cible": {
+        "jours": [],
+        "periodes": [],
+        "creneaux": [
+          "J1-C4",
+          "J1-C5",
+          "J1-C6",
+          "J2-C4",
+          "J2-C5",
+          "J2-C6"
+        ]
+      },
+      "force": "moyenne",
+      "justification": "extrait : « Idéalement, mes soutenances après 14h. »"
+    },
+    {
+      "id": "P002",
+      "enseignant": "E02",
+      "texte_source": "Merci de concentrer mes jurys sur une seule journée.",
+      "traduisible": true,
+      "type": "regrouper",
+      "dure": false,
+      "cible": {
+        "jours": [],
+        "periodes": [],
+        "creneaux": []
+      },
+      "force": "moyenne",
+      "justification": "extrait : « concentrer mes jurys sur une seule journée »"
+    },
+    {
+      "id": "P003",
+      "enseignant": "E03",
+      "texte_source": "Pouvez-vous mettre mes passages à la suite ?",
+      "traduisible": true,
+      "type": "regrouper",
+      "dure": false,
+      "cible": {
+        "jours": [],
+        "periodes": [],
+        "creneaux": []
+      },
+      "force": "moyenne",
+      "justification": "extrait : « Pouvez-vous mettre mes passages à la suite. »"
+    },
+    {
+      "id": "P004",
+      "enseignant": "E04",
+      "texte_source": "Je souhaite regrouper toutes mes soutenances.",
+      "traduisible": true,
+      "type": "regrouper",
+      "dure": false,
+      "cible": {
+        "jours": [],
+        "periodes": [],
+        "creneaux": []
+      },
+      "force": "moyenne",
+      "justification": "extrait : « Je souhaite regrouper toutes mes soutenances. »"
+    },
+    {
+      "id": "P005",
+      "enseignant": "E05",
+      "texte_source": "Je ne sais pas encore si je serai là mardi.",
+      "traduisible": true,
+      "type": "eviter",
+      "dure": false,
+      "cible": {
+        "jours": [
+          "J2"
+        ],
+        "periodes": [],
+        "creneaux": []
+      },
+      "force": "moyenne",
+      "justification": "extrait : « Je ne sais pas encore si je serai là mardi. »"
+    },
+    {
+      "id": "P006",
+      "enseignant": "E07",
+      "texte_source": "Mettez-moi plutôt en début de semaine.",
+      "traduisible": true,
+      "type": "souhaiter",
+      "dure": false,
+      "cible": {
+        "jours": [
+          "J1",
+          "J2"
+        ],
+        "periodes": [],
+        "creneaux": []
+      },
+      "force": "moyenne",
+      "justification": "extrait : « Mettez-moi plutôt en début de semaine. »"
+    },
+    {
+      "id": "P007",
+      "enseignant": "E08",
+      "texte_source": "Le mardi matin serait parfait.",
+      "traduisible": true,
+      "type": "souhaiter",
+      "dure": false,
+      "cible": {
+        "jours": [
+          "J2"
+        ],
+        "periodes": [
+          "matin"
+        ],
+        "creneaux": []
+      },
+      "force": "moyenne",
+      "justification": "extrait : « Le mardi matin serait parfait. »"
+    }
+  ],
+  "rapport_traduction": {
+    "fournisseur": "ollama:qwen2.5:3b (LLM)",
+    "est_llm": true,
+    "parametres_fournisseur": {
+      "modele": "qwen2.5:3b",
+      "hote": "http://localhost:11434",
+      "temperature": 0,
+      "seed": 42
+    },
+    "seuil_confiance": 0.6,
+    "nb_phrases": 8,
+    "nb_acceptees": 7,
+    "nb_rejetees": 1,
+    "nb_preferences": 7,
+    "acceptees": [
+      {
+        "enseignant": "E01",
+        "phrase": "Idéalement, mes soutenances après 14h.",
+        "preferences": [
+          "P001"
+        ]
+      },
+      {
+        "enseignant": "E02",
+        "phrase": "Merci de concentrer mes jurys sur une seule journée.",
+        "preferences": [
+          "P002"
+        ]
+      },
+      {
+        "enseignant": "E03",
+        "phrase": "Pouvez-vous mettre mes passages à la suite ?",
+        "preferences": [
+          "P003"
+        ]
+      },
+      {
+        "enseignant": "E04",
+        "phrase": "Je souhaite regrouper toutes mes soutenances.",
+        "preferences": [
+          "P004"
+        ]
+      },
+      {
+        "enseignant": "E05",
+        "phrase": "Je ne sais pas encore si je serai là mardi.",
+        "preferences": [
+          "P005"
+        ]
+      },
+      {
+        "enseignant": "E07",
+        "phrase": "Mettez-moi plutôt en début de semaine.",
+        "preferences": [
+          "P006"
+        ]
+      },
+      {
+        "enseignant": "E08",
+        "phrase": "Le mardi matin serait parfait.",
+        "preferences": [
+          "P007"
+        ]
+      }
+    ],
+    "rejetees": [
+      {
+        "enseignant": "E06",
+        "phrase": "Idéalement tout le même jour pour moi.",
+        "motif": "schema_invalide",
+        "details": [
+          "preferences[0] : cible vide pour une préférence souhaiter"
+        ]
+      }
+    ]
+  }
+}

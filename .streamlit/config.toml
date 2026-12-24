@@ -1,0 +1,53 @@
+[theme]
+# Identité visuelle : fond gris très clair, surfaces blanches, bleu principal, sarcelle pour les validations,
+# orange pour les avertissements, rouge pour les erreurs uniquement. Police système (aucun téléchargement).
+base = "light"
+primaryColor = "#2563EB"
+backgroundColor = "#F6F7F9"
+secondaryBackgroundColor = "#EEF2F7"
+textColor = "#0F172A"
+linkColor = "#1D4ED8"
+font = "'Segoe UI', 'Inter', system-ui, -apple-system, Roboto, Helvetica, Arial, sans-serif"
+headingFont = "'Segoe UI', 'Inter', system-ui, -apple-system, Roboto, Helvetica, Arial, sans-serif"
+headingFontWeights = [700, 600, 600, 600, 600, 600]
+headingFontSizes = ["1.75rem", "1.25rem", "1.05rem", "1rem", "0.95rem", "0.9rem"]
+baseFontSize = 15
+baseRadius = "0.55rem"
+buttonRadius = "0.5rem"
+borderColor = "#E2E8F0"
+dataframeBorderColor = "#E2E8F0"
+dataframeHeaderBackgroundColor = "#F8FAFC"
+showWidgetBorder = true
+showSidebarBorder = true
+blueColor = "#2563EB"
+greenColor = "#0D9488"
+orangeColor = "#D97706"
+redColor = "#DC2626"
+violetColor = "#6D28D9"
+grayColor = "#64748B"
+chartCategoricalColors = ["#2563EB", "#6D28D9", "#0D9488", "#D97706"]
+
+[theme.sidebar]
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F1F5F9"
+textColor = "#1E293B"
+primaryColor = "#2563EB"
+borderColor = "#E2E8F0"
+
+[client]
+# Pas de traces techniques affichées au public de la démonstration.
+showErrorDetails = "none"
+toolbarMode = "minimal"
+
+[server]
+# Accessible seulement depuis ce poste (pas depuis le réseau local).
+address = "localhost"
+port = 8501
+
+[browser]
+gatherUsageStats = false
+
+[logger]
+# Masque l'encart promotionnel « Help agents write better apps » (navigateur et terminal).
+# Effet de bord : le terminal n'affiche plus l'adresse ; l'application reste sur http://localhost:8501.
+hideWelcomeMessage = true

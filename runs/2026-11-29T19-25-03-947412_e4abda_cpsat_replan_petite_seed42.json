@@ -1,0 +1,116 @@
+{
+  "version_trace": 2,
+  "run_id": "2026-11-29T19-25-03-947412_e4abda_cpsat_replan_petite_seed42",
+  "phase": "apres_perturbation",
+  "trace_initiale": "2026-11-29T19-25-03-715529_29a490_cpsat_petite_seed42",
+  "date": "2026-11-29T19:25:03.948420",
+  "commit": "d039f20",
+  "modifications_non_commitees": true,
+  "versions": {
+    "python": "3.12.3",
+    "ortools": "9.15.6755",
+    "planif": "0.1.0"
+  },
+  "approche": "cpsat",
+  "instance": "petite_seed42_pert_E07_J2",
+  "empreintes": {
+    "instance_fichier": "data\\instances\\petite_seed42_pert_E07_J2.json",
+    "instance_sha256": "b67ec548d77b64fa1d705b4dfdc8740606f371700e478439d6a38caad80222f8",
+    "preferences_fichier": "data\\preferences\\petite_seed42.json",
+    "preferences_sha256": "8e558ab97e4798392e95609311e491d8a59f663193bd31c8a4d047bd3e884a8a",
+    "preferences_reference_fichier": "data\\preferences\\petite_seed42.json",
+    "preferences_reference_sha256": "8e558ab97e4798392e95609311e491d8a59f663193bd31c8a4d047bd3e884a8a",
+    "instance_source_sha256": "14aad274c71ffdc54a5e2d11011eb1ad336bab922565f265f23811548d99401b"
+  },
+  "parametres": {
+    "random_seed": 42,
+    "num_workers": 1,
+    "limite_deterministe": 30.0,
+    "limite_temps_reel_s": 120.0,
+    "poids_stabilite": 20,
+    "graine_instance": 42,
+    "graine_perturbation": 42,
+    "perturbation": {
+      "enseignant": "E07",
+      "jour": "J2",
+      "creneaux": [
+        "J2-C1",
+        "J2-C2",
+        "J2-C3",
+        "J2-C4",
+        "J2-C5",
+        "J2-C6"
+      ],
+      "graine": 42,
+      "portee": "toutes_les_approches",
+      "nb_candidats": 12
+    }
+  },
+  "planning": "results\\plannings\\2026-11-29T19-25-03-947412_e4abda_cpsat_replan_petite_seed42.json",
+  "resultats": {
+    "statut_planning": "incomplet",
+    "valide": false,
+    "nb_placees": 0,
+    "nb_soutenances": 15,
+    "violations_dures": 0,
+    "violations_par_code": {},
+    "taux_preferences_souples": 1.0,
+    "preferences_dures_respectees": "0/0",
+    "regroupement_ecart_total": -9,
+    "score_Z": -41,
+    "temps_s": 0.0193,
+    "messages": null,
+    "tours": null,
+    "statut_solveur": "INFEASIBLE",
+    "optimalite_prouvee": false,
+    "arret": "preuve",
+    "reproductible": true,
+    "temps_deterministe": 0.0027,
+    "temps_reel_solveur_s": 0.0117,
+    "parametres_solveur": {
+      "random_seed": 42,
+      "num_workers": 1,
+      "max_deterministic_time": 30.0,
+      "max_time_in_seconds": 120.0
+    },
+    "stabilite": {
+      "poids_stabilite": 20,
+      "nb_references": 15,
+      "mode": "replanification_complete_avec_penalite_de_stabilite"
+    },
+    "objectif_interne": null,
+    "borne_objectif": null,
+    "agreger_salles": true,
+    "nb_variables": 196,
+    "nb_contraintes": 773,
+    "replanification": {
+      "mode": "replanification_complete_avec_penalite_de_stabilite",
+      "perturbation": {
+        "enseignant": "E07",
+        "jour": "J2",
+        "creneaux": [
+          "J2-C1",
+          "J2-C2",
+          "J2-C3",
+          "J2-C4",
+          "J2-C5",
+          "J2-C6"
+        ],
+        "graine": 42,
+        "portee": "toutes_les_approches",
+        "nb_candidats": 12
+      },
+      "affectations_sur_indisponibilite": 0,
+      "nb_impactees": 2,
+      "impactees": [
+        "S003",
+        "S014"
+      ],
+      "nb_deplacees": 0,
+      "deplacees": [],
+      "nb_deplacees_hors_impactees": 0,
+      "nb_changements_salle_seule": 0,
+      "nb_perdues": 15
+    }
+  }
+}

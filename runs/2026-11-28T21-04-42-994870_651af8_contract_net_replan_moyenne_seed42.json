@@ -1,0 +1,110 @@
+{
+  "version_trace": 2,
+  "run_id": "2026-11-28T21-04-42-994870_651af8_contract_net_replan_moyenne_seed42",
+  "phase": "apres_perturbation",
+  "trace_initiale": "2026-11-28T21-04-42-715461_cbedd7_contract_net_moyenne_seed42",
+  "date": "2026-11-28T21:04:42.996926",
+  "commit": "f35c33a",
+  "modifications_non_commitees": true,
+  "versions": {
+    "python": "3.12.3",
+    "ortools": "9.15.6755",
+    "planif": "0.1.0"
+  },
+  "approche": "contract_net",
+  "instance": "moyenne_seed42_pert_E09_J2",
+  "empreintes": {
+    "instance_fichier": "data\\instances\\moyenne_seed42_pert_E09_J2.json",
+    "instance_sha256": "9faaf8713ca1b4acd0ba378b5d97b23ad65f45cababfabbac86ef793d3249295",
+    "preferences_fichier": "data\\preferences\\moyenne_seed42.json",
+    "preferences_sha256": "65cfbfdb2cc93568f0985fcfc7e90c918b22834c8fffa010c5f5de7950b2562c",
+    "instance_source_sha256": "dfb07a1fa8b842f5077e9f7418df2eb1c758b07e8d07d7dd8e55ba9c7ed122a9"
+  },
+  "parametres": {
+    "max_tours": 5,
+    "poids_stabilite": 20,
+    "graine_instance": 42,
+    "graine_perturbation": 42,
+    "perturbation": {
+      "enseignant": "E09",
+      "jour": "J2",
+      "creneaux": [
+        "J2-C1",
+        "J2-C2",
+        "J2-C3",
+        "J2-C4",
+        "J2-C5",
+        "J2-C6"
+      ],
+      "graine": 42,
+      "portee": "toutes_les_approches",
+      "nb_candidats": 29
+    }
+  },
+  "planning": "results\\plannings\\2026-11-28T21-04-42-994870_651af8_contract_net_replan_moyenne_seed42.json",
+  "resultats": {
+    "statut_planning": "complet",
+    "valide": true,
+    "nb_placees": 30,
+    "nb_soutenances": 30,
+    "violations_dures": 0,
+    "violations_par_code": {},
+    "taux_preferences_souples": 0.2,
+    "preferences_dures_respectees": "2/2",
+    "regroupement_ecart_total": 5,
+    "score_Z": 80,
+    "temps_s": 0.0085,
+    "messages": 2372,
+    "messages_par_performatif": {
+      "ACCEPT-PROPOSAL": 348,
+      "CFP": 546,
+      "INFORM": 742,
+      "PROPOSE": 546,
+      "REJECT-PROPOSAL": 190
+    },
+    "tours": 4,
+    "max_tours": 5,
+    "statut_solveur": null,
+    "mode_replanification": "replanification_complete_stabilisee (repli apres echec de la reparation locale)",
+    "echecs_reparation_locale": [
+      "S025"
+    ],
+    "remarque": "squelette séquentiel simplifié (voir planif/sma/__init__.py)",
+    "replanification": {
+      "mode": "replanification_complete_stabilisee (repli apres echec de la reparation locale)",
+      "perturbation": {
+        "enseignant": "E09",
+        "jour": "J2",
+        "creneaux": [
+          "J2-C1",
+          "J2-C2",
+          "J2-C3",
+          "J2-C4",
+          "J2-C5",
+          "J2-C6"
+        ],
+        "graine": 42,
+        "portee": "toutes_les_approches",
+        "nb_candidats": 29
+      },
+      "affectations_sur_indisponibilite": 0,
+      "nb_impactees": 1,
+      "impactees": [
+        "S025"
+      ],
+      "nb_deplacees": 7,
+      "deplacees": [
+        "S003",
+        "S004",
+        "S017",
+        "S021",
+        "S025",
+        "S027",
+        "S029"
+      ],
+      "nb_deplacees_hors_impactees": 6,
+      "nb_changements_salle_seule": 4,
+      "nb_perdues": 0
+    }
+  }
+}

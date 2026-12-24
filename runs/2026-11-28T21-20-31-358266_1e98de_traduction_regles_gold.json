@@ -1,0 +1,1890 @@
+{
+  "type": "evaluation_traduction",
+  "run_id": "2026-11-28T21-20-31-358266_1e98de_traduction_regles_gold",
+  "date": "2026-11-28T21:20:31.358266",
+  "commit": "d039f20",
+  "modifications_non_commitees": true,
+  "versions": {
+    "python": "3.12.3",
+    "ortools": "9.15.6755",
+    "planif": "0.1.0"
+  },
+  "fournisseur": "regles",
+  "est_llm": false,
+  "parametres": {
+    "modele": "baseline-regles-v1",
+    "seuil_confiance": 0.6,
+    "version_prompt": null
+  },
+  "jeu": {
+    "fichier": "preferences_gold.json",
+    "sha256": "b7a1d6a84e206e977b5dcd188d31b8d382e1a0446ef161c273a7f984ebf32460",
+    "version": "1.0"
+  },
+  "nb_phrases": 53,
+  "nb_traduisibles": 45,
+  "nb_ambigues": 8,
+  "metriques": {
+    "taux_json_valide": 1.0,
+    "exactitude_type": 0.9111,
+    "exactitude_cible": 0.8889,
+    "exactitude_durete": 0.8889,
+    "precision_contraintes_dures": 0.9091,
+    "rappel_contraintes_dures": 0.8333,
+    "traductions_exactes": 0.8667,
+    "faux_rejets": 0.0222,
+    "taux_rejet_ambigues": 1.0,
+    "taux_A3_global": 0.8868
+  },
+  "comptes": {
+    "dures_predites": 11,
+    "dures_justes": 10,
+    "dures_attendues": 12,
+    "dures_trouvees": 10,
+    "json_valide": 53,
+    "traduisibles": 45,
+    "faux_rejets": 1,
+    "type_ok": 41,
+    "cible_ok": 40,
+    "durete_ok": 40,
+    "exacte": 39,
+    "ambigues": 8,
+    "ambigues_rejetees": 8
+  },
+  "par_categorie": {
+    "ambigue_hors_perimetre": {
+      "corrects": 8,
+      "total": 8,
+      "taux": 1.0
+    },
+    "composee": {
+      "corrects": 6,
+      "total": 7,
+      "taux": 0.8571
+    },
+    "demi_journee_a_eviter": {
+      "corrects": 4,
+      "total": 6,
+      "taux": 0.6667
+    },
+    "heure_precise": {
+      "corrects": 5,
+      "total": 7,
+      "taux": 0.7143
+    },
+    "indisponibilite_explicite": {
+      "corrects": 7,
+      "total": 7,
+      "taux": 1.0
+    },
+    "jour_a_eviter": {
+      "corrects": 6,
+      "total": 6,
+      "taux": 1.0
+    },
+    "periode_souhaitee": {
+      "corrects": 6,
+      "total": 6,
+      "taux": 1.0
+    },
+    "regroupement": {
+      "corrects": 5,
+      "total": 6,
+      "taux": 0.8333
+    }
+  },
+  "details": [
+    {
+      "id": "G01",
+      "categorie": "jour_a_eviter",
+      "phrase": "Je préfère ne pas siéger le lundi.",
+      "attendu_traduisible": true,
+      "statut": "acceptee",
+      "motif": "",
+      "details": [],
+      "duree_s": 0.001,
+      "sortie": {
+        "traduisible": true,
+        "confiance": 0.8,
+        "raison_rejet": "",
+        "preferences": [
+          {
+            "type": "eviter",
+            "dure": false,
+            "jours": [
+              "lundi"
+            ],
+            "periodes": [],
+            "creneaux": [],
+            "force": "moyenne",
+            "extrait": "je prefere ne pas sieger le lundi"
+          }
+        ]
+      },
+      "brut": null,
+      "type_ok": true,
+      "cible_ok": true,
+      "durete_ok": true,
+      "exacte": true,
+      "correct_A3": true
+    },
+    {
+      "id": "G02",
+      "categorie": "jour_a_eviter",
+      "phrase": "Le mercredi ne m'arrange pas trop.",
+      "attendu_traduisible": true,
+      "statut": "acceptee",
+      "motif": "",
+      "details": [],
+      "duree_s": 0.0001,
+      "sortie": {
+        "traduisible": true,
+        "confiance": 0.8,
+        "raison_rejet": "",
+        "preferences": [
+          {
+            "type": "eviter",
+            "dure": false,
+            "jours": [
+              "mercredi"
+            ],
+            "periodes": [],
+            "creneaux": [],
+            "force": "moyenne",
+            "extrait": "le mercredi ne m'arrange pas trop"
+          }
+        ]
+      },
+      "brut": null,
+      "type_ok": true,
+      "cible_ok": true,
+      "durete_ok": true,
+      "exacte": true,
+      "correct_A3": true
+    },
+    {
+      "id": "G03",
+      "categorie": "jour_a_eviter",
+      "phrase": "Si possible, évitez de me programmer le vendredi.",
+      "attendu_traduisible": true,
+      "statut": "acceptee",
+      "motif": "",
+      "details": [],
+      "duree_s": 0.0001,
+      "sortie": {
+        "traduisible": true,
+        "confiance": 0.8,
+        "raison_rejet": "",
+        "preferences": [
+          {
+            "type": "eviter",
+            "dure": false,
+            "jours": [
+              "vendredi"
+            ],
+            "periodes": [],
+            "creneaux": [],
+            "force": "faible",
+            "extrait": "si possible, evitez de me programmer le vendredi"
+          }
+        ]
+      },
+      "brut": null,
+      "type_ok": true,
+      "cible_ok": true,
+      "durete_ok": true,
+      "exacte": true,
+      "correct_A3": true
+    },
+    {
+      "id": "G04",
+      "categorie": "jour_a_eviter",
+      "phrase": "Plutôt pas le jeudi, s'il vous plaît.",
+      "attendu_traduisible": true,
+      "statut": "acceptee",
+      "motif": "",
+      "details": [],
+      "duree_s": 0.0001,
+      "sortie": {
+        "traduisible": true,
+        "confiance": 0.8,
+        "raison_rejet": "",
+        "preferences": [
+          {
+            "type": "eviter",
+            "dure": false,
+            "jours": [
+              "jeudi"
+            ],
+            "periodes": [],
+            "creneaux": [],
+            "force": "moyenne",
+            "extrait": "plutot pas le jeudi, s'il vous plait"
+          }
+        ]
+      },
+      "brut": null,
+      "type_ok": true,
+      "cible_ok": true,
+      "durete_ok": true,
+      "exacte": true,
+      "correct_A3": true
+    },
+    {
+      "id": "G05",
+      "categorie": "jour_a_eviter",
+      "phrase": "J'aimerais autant éviter les mardis.",
+      "attendu_traduisible": true,
+      "statut": "acceptee",
+      "motif": "",
+      "details": [],
+      "duree_s": 0.0001,
+      "sortie": {
+        "traduisible": true,
+        "confiance": 0.8,
+        "raison_rejet": "",
+        "preferences": [
+          {
+            "type": "eviter",
+            "dure": false,
+            "jours": [
+              "mardi"
+            ],
+            "periodes": [],
+            "creneaux": [],
+            "force": "moyenne",
+            "extrait": "j'aimerais autant eviter les mardis"
+          }
+        ]
+      },
+      "brut": null,
+      "type_ok": true,
+      "cible_ok": true,
+      "durete_ok": true,
+      "exacte": true,
+      "correct_A3": true
+    },
+    {
+      "id": "G06",
+      "categorie": "jour_a_eviter",
+      "phrase": "Pas de soutenance pour moi le lundi ni le mardi, idéalement.",
+      "attendu_traduisible": true,
+      "statut": "acceptee",
+      "motif": "",
+      "details": [],
+      "duree_s": 0.0001,
+      "sortie": {
+        "traduisible": true,
+        "confiance": 0.8,
+        "raison_rejet": "",
+        "preferences": [
+          {
+            "type": "eviter",
+            "dure": false,
+            "jours": [
+              "lundi",
+              "mardi"
+            ],
+            "periodes": [],
+            "creneaux": [],
+            "force": "faible",
+            "extrait": "pas de soutenance pour moi le lundi ni le mardi, idealement"
+          }
+        ]
+      },
+      "brut": null,
+      "type_ok": true,
+      "cible_ok": true,
+      "durete_ok": true,
+      "exacte": true,
+      "correct_A3": true
+    },
+    {
+      "id": "G07",
+      "categorie": "demi_journee_a_eviter",
+      "phrase": "Pas le vendredi après-midi, merci.",
+      "attendu_traduisible": true,
+      "statut": "acceptee",
+      "motif": "",
+      "details": [],
+      "duree_s": 0.0001,
+      "sortie": {
+        "traduisible": true,
+        "confiance": 0.8,
+        "raison_rejet": "",
+        "preferences": [
+          {
+            "type": "eviter",
+            "dure": false,
+            "jours": [
+              "vendredi"
+            ],
+            "periodes": [
+              "apres-midi"
+            ],
+            "creneaux": [],
+            "force": "moyenne",
+            "extrait": "pas le vendredi apres-midi, merci"
+          }
+        ]
+      },
+      "brut": null,
+      "type_ok": true,
+      "cible_ok": true,
+      "durete_ok": true,
+      "exacte": true,
+      "correct_A3": true
+    },
+    {
+      "id": "G08",
+      "categorie": "demi_journee_a_eviter",
+      "phrase": "Je voudrais éviter le lundi matin.",
+      "attendu_traduisible": true,
+      "statut": "acceptee",
+      "motif": "",
+      "details": [],
+      "duree_s": 0.0001,
+      "sortie": {
+        "traduisible": true,
+        "confiance": 0.8,
+        "raison_rejet": "",
+        "preferences": [
+          {
+            "type": "eviter",
+            "dure": false,
+            "jours": [
+              "lundi"
+            ],
+            "periodes": [
+              "matin"
+            ],
+            "creneaux": [],
+            "force": "moyenne",
+            "extrait": "je voudrais eviter le lundi matin"
+          }
+        ]
+      },
+      "brut": null,
+      "type_ok": true,
+      "cible_ok": true,
+      "durete_ok": true,
+      "exacte": true,
+      "correct_A3": true
+    },
+    {
+      "id": "G09",
+      "categorie": "demi_journee_a_eviter",
+      "phrase": "Le mardi après-midi est compliqué pour moi.",
+      "attendu_traduisible": true,
+      "statut": "acceptee",
+      "motif": "",
+      "details": [],
+      "duree_s": 0.0004,
+      "sortie": {
+        "traduisible": true,
+        "confiance": 0.8,
+        "raison_rejet": "",
+        "preferences": [
+          {
+            "type": "souhaiter",
+            "dure": false,
+            "jours": [
+              "mardi"
+            ],
+            "periodes": [
+              "apres-midi"
+            ],
+            "creneaux": [],
+            "force": "moyenne",
+            "extrait": "le mardi apres-midi est complique pour moi"
+          }
+        ]
+      },
+      "brut": null,
+      "type_ok": false,
+      "cible_ok": false,
+      "durete_ok": false,
+      "exacte": false,
+      "correct_A3": false
+    },
+    {
+      "id": "G10",
+      "categorie": "demi_journee_a_eviter",
+      "phrase": "Évitez absolument le jeudi matin.",
+      "attendu_traduisible": true,
+      "statut": "acceptee",
+      "motif": "",
+      "details": [],
+      "duree_s": 0.0001,
+      "sortie": {
+        "traduisible": true,
+        "confiance": 0.8,
+        "raison_rejet": "",
+        "preferences": [
+          {
+            "type": "eviter",
+            "dure": false,
+            "jours": [
+              "jeudi"
+            ],
+            "periodes": [
+              "matin"
+            ],
+            "creneaux": [],
+            "force": "forte",
+            "extrait": "evitez absolument le jeudi matin"
+          }
+        ]
+      },
+      "brut": null,
+      "type_ok": true,
+      "cible_ok": true,
+      "durete_ok": true,
+      "exacte": true,
+      "correct_A3": true
+    },
+    {
+      "id": "G11",
+      "categorie": "demi_journee_a_eviter",
+      "phrase": "Je n'aime pas siéger le mercredi après-midi.",
+      "attendu_traduisible": true,
+      "statut": "acceptee",
+      "motif": "",
+      "details": [],
+      "duree_s": 0.0001,
+      "sortie": {
+        "traduisible": true,
+        "confiance": 0.8,
+        "raison_rejet": "",
+        "preferences": [
+          {
+            "type": "eviter",
+            "dure": false,
+            "jours": [
+              "mercredi"
+            ],
+            "periodes": [
+              "apres-midi"
+            ],
+            "creneaux": [],
+            "force": "moyenne",
+            "extrait": "je n'aime pas sieger le mercredi apres-midi"
+          }
+        ]
+      },
+      "brut": null,
+      "type_ok": true,
+      "cible_ok": true,
+      "durete_ok": true,
+      "exacte": true,
+      "correct_A3": true
+    },
+    {
+      "id": "G12",
+      "categorie": "demi_journee_a_eviter",
+      "phrase": "Les matinées du vendredi me conviennent mal.",
+      "attendu_traduisible": true,
+      "statut": "acceptee",
+      "motif": "",
+      "details": [],
+      "duree_s": 0.0001,
+      "sortie": {
+        "traduisible": true,
+        "confiance": 0.8,
+        "raison_rejet": "",
+        "preferences": [
+          {
+            "type": "souhaiter",
+            "dure": false,
+            "jours": [
+              "vendredi"
+            ],
+            "periodes": [
+              "matin"
+            ],
+            "creneaux": [],
+            "force": "moyenne",
+            "extrait": "les matinees du vendredi me conviennent mal"
+          }
+        ]
+      },
+      "brut": null,
+      "type_ok": false,
+      "cible_ok": false,
+      "durete_ok": false,
+      "exacte": false,
+      "correct_A3": false
+    },
+    {
+      "id": "G13",
+      "categorie": "heure_precise",
+      "phrase": "Pas avant 10h, je viens de loin.",
+      "attendu_traduisible": true,
+      "statut": "acceptee",
+      "motif": "",
+      "details": [],
+      "duree_s": 0.0001,
+      "sortie": {
+        "traduisible": true,
+        "confiance": 0.8,
+        "raison_rejet": "",
+        "preferences": [
+          {
+            "type": "eviter",
+            "dure": false,
+            "jours": [],
+            "periodes": [],
+            "creneaux": [
+              1,
+              2
+            ],
+            "force": "moyenne",
+            "extrait": "pas avant 10h, je viens de loin"
+          }
+        ]
+      },
+      "brut": null,
+      "type_ok": true,
+      "cible_ok": true,
+      "durete_ok": true,
+      "exacte": true,
+      "correct_A3": true
+    },
+    {
+      "id": "G14",
+      "categorie": "heure_precise",
+      "phrase": "Je dois partir à 15h le mardi.",
+      "attendu_traduisible": true,
+      "statut": "acceptee",
+      "motif": "",
+      "details": [],
+      "duree_s": 0.0001,
+      "sortie": {
+        "traduisible": true,
+        "confiance": 0.8,
+        "raison_rejet": "",
+        "preferences": [
+          {
+            "type": "eviter",
+            "dure": false,
+            "jours": [
+              "mardi"
+            ],
+            "periodes": [],
+            "creneaux": [
+              5,
+              6
+            ],
+            "force": "moyenne",
+            "extrait": "je dois partir a 15h le mardi"
+          }
+        ]
+      },
+      "brut": null,
+      "type_ok": true,
+      "cible_ok": true,
+      "durete_ok": false,
+      "exacte": false,
+      "correct_A3": false
+    },
+    {
+      "id": "G15",
+      "categorie": "heure_precise",
+      "phrase": "Je préfère commencer à 8h30.",
+      "attendu_traduisible": true,
+      "statut": "acceptee",
+      "motif": "",
+      "details": [],
+      "duree_s": 0.0001,
+      "sortie": {
+        "traduisible": true,
+        "confiance": 0.8,
+        "raison_rejet": "",
+        "preferences": [
+          {
+            "type": "souhaiter",
+            "dure": false,
+            "jours": [],
+            "periodes": [],
+            "creneaux": [
+              1
+            ],
+            "force": "moyenne",
+            "extrait": "je prefere commencer a 8h30"
+          }
+        ]
+      },
+      "brut": null,
+      "type_ok": true,
+      "cible_ok": true,
+      "durete_ok": true,
+      "exacte": true,
+      "correct_A3": true
+    },
+    {
+      "id": "G16",
+      "categorie": "heure_precise",
+      "phrase": "Idéalement, mes soutenances après 14h.",
+      "attendu_traduisible": true,
+      "statut": "acceptee",
+      "motif": "",
+      "details": [],
+      "duree_s": 0.0001,
+      "sortie": {
+        "traduisible": true,
+        "confiance": 0.8,
+        "raison_rejet": "",
+        "preferences": [
+          {
+            "type": "souhaiter",
+            "dure": false,
+            "jours": [],
+            "periodes": [],
+            "creneaux": [
+              4,
+              5,
+              6
+            ],
+            "force": "faible",
+            "extrait": "idealement, mes soutenances apres 14h"
+          }
+        ]
+      },
+      "brut": null,
+      "type_ok": true,
+      "cible_ok": true,
+      "durete_ok": true,
+      "exacte": true,
+      "correct_A3": true
+    },
+    {
+      "id": "G17",
+      "categorie": "heure_precise",
+      "phrase": "Pas en fin de journée le lundi.",
+      "attendu_traduisible": true,
+      "statut": "acceptee",
+      "motif": "",
+      "details": [],
+      "duree_s": 0.0001,
+      "sortie": {
+        "traduisible": true,
+        "confiance": 0.8,
+        "raison_rejet": "",
+        "preferences": [
+          {
+            "type": "eviter",
+            "dure": false,
+            "jours": [
+              "lundi"
+            ],
+            "periodes": [],
+            "creneaux": [
+              6
+            ],
+            "force": "moyenne",
+            "extrait": "pas en fin de journee le lundi"
+          }
+        ]
+      },
+      "brut": null,
+      "type_ok": true,
+      "cible_ok": true,
+      "durete_ok": true,
+      "exacte": true,
+      "correct_A3": true
+    },
+    {
+      "id": "G18",
+      "categorie": "heure_precise",
+      "phrase": "Le jeudi, je ne suis disponible qu'à partir de 15h.",
+      "attendu_traduisible": true,
+      "statut": "acceptee",
+      "motif": "",
+      "details": [],
+      "duree_s": 0.0001,
+      "sortie": {
+        "traduisible": true,
+        "confiance": 0.8,
+        "raison_rejet": "",
+        "preferences": [
+          {
+            "type": "souhaiter",
+            "dure": true,
+            "jours": [
+              "jeudi"
+            ],
+            "periodes": [],
+            "creneaux": [
+              5,
+              6
+            ],
+            "force": "forte",
+            "extrait": "le jeudi, je ne suis disponible qu'a partir de 15h"
+          }
+        ]
+      },
+      "brut": null,
+      "type_ok": false,
+      "cible_ok": false,
+      "durete_ok": false,
+      "exacte": false,
+      "correct_A3": false
+    },
+    {
+      "id": "G19",
+      "categorie": "heure_precise",
+      "phrase": "En début de matinée, c'est l'idéal pour moi.",
+      "attendu_traduisible": true,
+      "statut": "acceptee",
+      "motif": "",
+      "details": [],
+      "duree_s": 0.0001,
+      "sortie": {
+        "traduisible": true,
+        "confiance": 0.8,
+        "raison_rejet": "",
+        "preferences": [
+          {
+            "type": "souhaiter",
+            "dure": false,
+            "jours": [],
+            "periodes": [],
+            "creneaux": [
+              1
+            ],
+            "force": "moyenne",
+            "extrait": "en debut de matinee, c'est l'ideal pour moi"
+          }
+        ]
+      },
+      "brut": null,
+      "type_ok": true,
+      "cible_ok": true,
+      "durete_ok": true,
+      "exacte": true,
+      "correct_A3": true
+    },
+    {
+      "id": "G20",
+      "categorie": "periode_souhaitee",
+      "phrase": "Je préfère siéger le matin.",
+      "attendu_traduisible": true,
+      "statut": "acceptee",
+      "motif": "",
+      "details": [],
+      "duree_s": 0.0001,
+      "sortie": {
+        "traduisible": true,
+        "confiance": 0.8,
+        "raison_rejet": "",
+        "preferences": [
+          {
+            "type": "souhaiter",
+            "dure": false,
+            "jours": [],
+            "periodes": [
+              "matin"
+            ],
+            "creneaux": [],
+            "force": "moyenne",
+            "extrait": "je prefere sieger le matin"
+          }
+        ]
+      },
+      "brut": null,
+      "type_ok": true,
+      "cible_ok": true,
+      "durete_ok": true,
+      "exacte": true,
+      "correct_A3": true
+    },
+    {
+      "id": "G21",
+      "categorie": "periode_souhaitee",
+      "phrase": "Les après-midis m'arrangent mieux.",
+      "attendu_traduisible": true,
+      "statut": "acceptee",
+      "motif": "",
+      "details": [],
+      "duree_s": 0.0001,
+      "sortie": {
+        "traduisible": true,
+        "confiance": 0.8,
+        "raison_rejet": "",
+        "preferences": [
+          {
+            "type": "souhaiter",
+            "dure": false,
+            "jours": [],
+            "periodes": [
+              "apres-midi"
+            ],
+            "creneaux": [],
+            "force": "moyenne",
+            "extrait": "les apres-midis m'arrangent mieux"
+          }
+        ]
+      },
+      "brut": null,
+      "type_ok": true,
+      "cible_ok": true,
+      "durete_ok": true,
+      "exacte": true,
+      "correct_A3": true
+    },
+    {
+      "id": "G22",
+      "categorie": "periode_souhaitee",
+      "phrase": "De préférence le mercredi.",
+      "attendu_traduisible": true,
+      "statut": "acceptee",
+      "motif": "",
+      "details": [],
+      "duree_s": 0.0001,
+      "sortie": {
+        "traduisible": true,
+        "confiance": 0.8,
+        "raison_rejet": "",
+        "preferences": [
+          {
+            "type": "souhaiter",
+            "dure": false,
+            "jours": [
+              "mercredi"
+            ],
+            "periodes": [],
+            "creneaux": [],
+            "force": "faible",
+            "extrait": "de preference le mercredi"
+          }
+        ]
+      },
+      "brut": null,
+      "type_ok": true,
+      "cible_ok": true,
+      "durete_ok": true,
+      "exacte": true,
+      "correct_A3": true
+    },
+    {
+      "id": "G23",
+      "categorie": "periode_souhaitee",
+      "phrase": "J'aimerais être programmé en fin de semaine.",
+      "attendu_traduisible": true,
+      "statut": "acceptee",
+      "motif": "",
+      "details": [],
+      "duree_s": 0.0001,
+      "sortie": {
+        "traduisible": true,
+        "confiance": 0.8,
+        "raison_rejet": "",
+        "preferences": [
+          {
+            "type": "souhaiter",
+            "dure": false,
+            "jours": [
+              "jeudi",
+              "vendredi"
+            ],
+            "periodes": [],
+            "creneaux": [],
+            "force": "moyenne",
+            "extrait": "j'aimerais etre programme en fin de semaine"
+          }
+        ]
+      },
+      "brut": null,
+      "type_ok": true,
+      "cible_ok": true,
+      "durete_ok": true,
+      "exacte": true,
+      "correct_A3": true
+    },
+    {
+      "id": "G24",
+      "categorie": "periode_souhaitee",
+      "phrase": "Le mardi matin serait parfait.",
+      "attendu_traduisible": true,
+      "statut": "acceptee",
+      "motif": "",
+      "details": [],
+      "duree_s": 0.0001,
+      "sortie": {
+        "traduisible": true,
+        "confiance": 0.8,
+        "raison_rejet": "",
+        "preferences": [
+          {
+            "type": "souhaiter",
+            "dure": false,
+            "jours": [
+              "mardi"
+            ],
+            "periodes": [
+              "matin"
+            ],
+            "creneaux": [],
+            "force": "moyenne",
+            "extrait": "le mardi matin serait parfait"
+          }
+        ]
+      },
+      "brut": null,
+      "type_ok": true,
+      "cible_ok": true,
+      "durete_ok": true,
+      "exacte": true,
+      "correct_A3": true
+    },
+    {
+      "id": "G25",
+      "categorie": "periode_souhaitee",
+      "phrase": "Mettez-moi plutôt en début de semaine.",
+      "attendu_traduisible": true,
+      "statut": "acceptee",
+      "motif": "",
+      "details": [],
+      "duree_s": 0.0001,
+      "sortie": {
+        "traduisible": true,
+        "confiance": 0.8,
+        "raison_rejet": "",
+        "preferences": [
+          {
+            "type": "souhaiter",
+            "dure": false,
+            "jours": [
+              "lundi",
+              "mardi"
+            ],
+            "periodes": [],
+            "creneaux": [],
+            "force": "moyenne",
+            "extrait": "mettez-moi plutot en debut de semaine"
+          }
+        ]
+      },
+      "brut": null,
+      "type_ok": true,
+      "cible_ok": true,
+      "durete_ok": true,
+      "exacte": true,
+      "correct_A3": true
+    },
+    {
+      "id": "G26",
+      "categorie": "regroupement",
+      "phrase": "Je souhaite regrouper toutes mes soutenances.",
+      "attendu_traduisible": true,
+      "statut": "acceptee",
+      "motif": "",
+      "details": [],
+      "duree_s": 0.0,
+      "sortie": {
+        "traduisible": true,
+        "confiance": 0.8,
+        "raison_rejet": "",
+        "preferences": [
+          {
+            "type": "regrouper",
+            "dure": false,
+            "jours": [],
+            "periodes": [],
+            "creneaux": [],
+            "force": "moyenne",
+            "extrait": "je souhaite regrouper toutes mes soutenances"
+          }
+        ]
+      },
+      "brut": null,
+      "type_ok": true,
+      "cible_ok": true,
+      "durete_ok": true,
+      "exacte": true,
+      "correct_A3": true
+    },
+    {
+      "id": "G27",
+      "categorie": "regroupement",
+      "phrase": "Merci de concentrer mes jurys sur une seule journée.",
+      "attendu_traduisible": true,
+      "statut": "rejetee",
+      "motif": "non_traduisible",
+      "details": [
+        "formulation vague ou hors périmètre (jury)"
+      ],
+      "duree_s": 0.0,
+      "sortie": {
+        "traduisible": false,
+        "confiance": 0.7,
+        "preferences": [],
+        "raison_rejet": "formulation vague ou hors périmètre (jury)"
+      },
+      "brut": null,
+      "type_ok": false,
+      "cible_ok": false,
+      "durete_ok": false,
+      "exacte": false,
+      "correct_A3": false
+    },
+    {
+      "id": "G28",
+      "categorie": "regroupement",
+      "phrase": "Je préfère enchaîner les soutenances sur le moins de jours possible.",
+      "attendu_traduisible": true,
+      "statut": "acceptee",
+      "motif": "",
+      "details": [],
+      "duree_s": 0.0,
+      "sortie": {
+        "traduisible": true,
+        "confiance": 0.8,
+        "raison_rejet": "",
+        "preferences": [
+          {
+            "type": "regrouper",
+            "dure": false,
+            "jours": [],
+            "periodes": [],
+            "creneaux": [],
+            "force": "moyenne",
+            "extrait": "je prefere enchainer les soutenances sur le moins de jours possible"
+          }
+        ]
+      },
+      "brut": null,
+      "type_ok": true,
+      "cible_ok": true,
+      "durete_ok": true,
+      "exacte": true,
+      "correct_A3": true
+    },
+    {
+      "id": "G29",
+      "categorie": "regroupement",
+      "phrase": "Pouvez-vous mettre mes passages à la suite ?",
+      "attendu_traduisible": true,
+      "statut": "acceptee",
+      "motif": "",
+      "details": [],
+      "duree_s": 0.0,
+      "sortie": {
+        "traduisible": true,
+        "confiance": 0.8,
+        "raison_rejet": "",
+        "preferences": [
+          {
+            "type": "regrouper",
+            "dure": false,
+            "jours": [],
+            "periodes": [],
+            "creneaux": [],
+            "force": "moyenne",
+            "extrait": "pouvez-vous mettre mes passages a la suite ?"
+          }
+        ]
+      },
+      "brut": null,
+      "type_ok": true,
+      "cible_ok": true,
+      "durete_ok": true,
+      "exacte": true,
+      "correct_A3": true
+    },
+    {
+      "id": "G30",
+      "categorie": "regroupement",
+      "phrase": "Idéalement tout le même jour pour moi.",
+      "attendu_traduisible": true,
+      "statut": "acceptee",
+      "motif": "",
+      "details": [],
+      "duree_s": 0.0,
+      "sortie": {
+        "traduisible": true,
+        "confiance": 0.8,
+        "raison_rejet": "",
+        "preferences": [
+          {
+            "type": "regrouper",
+            "dure": false,
+            "jours": [],
+            "periodes": [],
+            "creneaux": [],
+            "force": "faible",
+            "extrait": "idealement tout le meme jour pour moi"
+          }
+        ]
+      },
+      "brut": null,
+      "type_ok": true,
+      "cible_ok": true,
+      "durete_ok": true,
+      "exacte": true,
+      "correct_A3": true
+    },
+    {
+      "id": "G31",
+      "categorie": "regroupement",
+      "phrase": "Je ne veux pas venir plusieurs jours, regroupez si possible.",
+      "attendu_traduisible": true,
+      "statut": "acceptee",
+      "motif": "",
+      "details": [],
+      "duree_s": 0.0001,
+      "sortie": {
+        "traduisible": true,
+        "confiance": 0.8,
+        "raison_rejet": "",
+        "preferences": [
+          {
+            "type": "regrouper",
+            "dure": false,
+            "jours": [],
+            "periodes": [],
+            "creneaux": [],
+            "force": "faible",
+            "extrait": "je ne veux pas venir plusieurs jours, regroupez si possible"
+          }
+        ]
+      },
+      "brut": null,
+      "type_ok": true,
+      "cible_ok": true,
+      "durete_ok": true,
+      "exacte": true,
+      "correct_A3": true
+    },
+    {
+      "id": "G32",
+      "categorie": "indisponibilite_explicite",
+      "phrase": "Je suis absent le jeudi.",
+      "attendu_traduisible": true,
+      "statut": "acceptee",
+      "motif": "",
+      "details": [],
+      "duree_s": 0.0001,
+      "sortie": {
+        "traduisible": true,
+        "confiance": 0.8,
+        "raison_rejet": "",
+        "preferences": [
+          {
+            "type": "eviter",
+            "dure": true,
+            "jours": [
+              "jeudi"
+            ],
+            "periodes": [],
+            "creneaux": [],
+            "force": "forte",
+            "extrait": "je suis absent le jeudi"
+          }
+        ]
+      },
+      "brut": null,
+      "type_ok": true,
+      "cible_ok": true,
+      "durete_ok": true,
+      "exacte": true,
+      "correct_A3": true
+    },
+    {
+      "id": "G33",
+      "categorie": "indisponibilite_explicite",
+      "phrase": "Je ne peux pas être là le lundi matin.",
+      "attendu_traduisible": true,
+      "statut": "acceptee",
+      "motif": "",
+      "details": [],
+      "duree_s": 0.0001,
+      "sortie": {
+        "traduisible": true,
+        "confiance": 0.8,
+        "raison_rejet": "",
+        "preferences": [
+          {
+            "type": "eviter",
+            "dure": true,
+            "jours": [
+              "lundi"
+            ],
+            "periodes": [
+              "matin"
+            ],
+            "creneaux": [],
+            "force": "forte",
+            "extrait": "je ne peux pas etre la le lundi matin"
+          }
+        ]
+      },
+      "brut": null,
+      "type_ok": true,
+      "cible_ok": true,
+      "durete_ok": true,
+      "exacte": true,
+      "correct_A3": true
+    },
+    {
+      "id": "G34",
+      "categorie": "indisponibilite_explicite",
+      "phrase": "Indisponible le vendredi toute la journée.",
+      "attendu_traduisible": true,
+      "statut": "acceptee",
+      "motif": "",
+      "details": [],
+      "duree_s": 0.0001,
+      "sortie": {
+        "traduisible": true,
+        "confiance": 0.8,
+        "raison_rejet": "",
+        "preferences": [
+          {
+            "type": "eviter",
+            "dure": true,
+            "jours": [
+              "vendredi"
+            ],
+            "periodes": [],
+            "creneaux": [],
+            "force": "forte",
+            "extrait": "indisponible le vendredi toute la journee"
+          }
+        ]
+      },
+      "brut": null,
+      "type_ok": true,
+      "cible_ok": true,
+      "durete_ok": true,
+      "exacte": true,
+      "correct_A3": true
+    },
+    {
+      "id": "G35",
+      "categorie": "indisponibilite_explicite",
+      "phrase": "Je serai en déplacement mardi après-midi.",
+      "attendu_traduisible": true,
+      "statut": "acceptee",
+      "motif": "",
+      "details": [],
+      "duree_s": 0.0001,
+      "sortie": {
+        "traduisible": true,
+        "confiance": 0.8,
+        "raison_rejet": "",
+        "preferences": [
+          {
+            "type": "eviter",
+            "dure": true,
+            "jours": [
+              "mardi"
+            ],
+            "periodes": [
+              "apres-midi"
+            ],
+            "creneaux": [],
+            "force": "forte",
+            "extrait": "je serai en deplacement mardi apres-midi"
+          }
+        ]
+      },
+      "brut": null,
+      "type_ok": true,
+      "cible_ok": true,
+      "durete_ok": true,
+      "exacte": true,
+      "correct_A3": true
+    },
+    {
+      "id": "G36",
+      "categorie": "indisponibilite_explicite",
+      "phrase": "J'ai un cours obligatoire le mercredi à 14h.",
+      "attendu_traduisible": true,
+      "statut": "acceptee",
+      "motif": "",
+      "details": [],
+      "duree_s": 0.0001,
+      "sortie": {
+        "traduisible": true,
+        "confiance": 0.8,
+        "raison_rejet": "",
+        "preferences": [
+          {
+            "type": "eviter",
+            "dure": true,
+            "jours": [
+              "mercredi"
+            ],
+            "periodes": [],
+            "creneaux": [
+              4
+            ],
+            "force": "forte",
+            "extrait": "j'ai un cours obligatoire le mercredi a 14h"
+          }
+        ]
+      },
+      "brut": null,
+      "type_ok": true,
+      "cible_ok": true,
+      "durete_ok": true,
+      "exacte": true,
+      "correct_A3": true
+    },
+    {
+      "id": "G37",
+      "categorie": "indisponibilite_explicite",
+      "phrase": "Je ne peux venir que le matin.",
+      "attendu_traduisible": true,
+      "statut": "acceptee",
+      "motif": "",
+      "details": [],
+      "duree_s": 0.0001,
+      "sortie": {
+        "traduisible": true,
+        "confiance": 0.8,
+        "raison_rejet": "",
+        "preferences": [
+          {
+            "type": "souhaiter",
+            "dure": true,
+            "jours": [],
+            "periodes": [
+              "matin"
+            ],
+            "creneaux": [],
+            "force": "forte",
+            "extrait": "je ne peux venir que le matin"
+          }
+        ]
+      },
+      "brut": null,
+      "type_ok": true,
+      "cible_ok": true,
+      "durete_ok": true,
+      "exacte": true,
+      "correct_A3": true
+    },
+    {
+      "id": "G38",
+      "categorie": "indisponibilite_explicite",
+      "phrase": "Je ne serai présent que le lundi et le mardi.",
+      "attendu_traduisible": true,
+      "statut": "acceptee",
+      "motif": "",
+      "details": [],
+      "duree_s": 0.0001,
+      "sortie": {
+        "traduisible": true,
+        "confiance": 0.8,
+        "raison_rejet": "",
+        "preferences": [
+          {
+            "type": "souhaiter",
+            "dure": true,
+            "jours": [
+              "lundi",
+              "mardi"
+            ],
+            "periodes": [],
+            "creneaux": [],
+            "force": "forte",
+            "extrait": "je ne serai present que le lundi et le mardi"
+          }
+        ]
+      },
+      "brut": null,
+      "type_ok": true,
+      "cible_ok": true,
+      "durete_ok": true,
+      "exacte": true,
+      "correct_A3": true
+    },
+    {
+      "id": "G39",
+      "categorie": "composee",
+      "phrase": "Pas le lundi matin, et si possible regroupez mes soutenances.",
+      "attendu_traduisible": true,
+      "statut": "acceptee",
+      "motif": "",
+      "details": [],
+      "duree_s": 0.0001,
+      "sortie": {
+        "traduisible": true,
+        "confiance": 0.8,
+        "raison_rejet": "",
+        "preferences": [
+          {
+            "type": "eviter",
+            "dure": false,
+            "jours": [
+              "lundi"
+            ],
+            "periodes": [
+              "matin"
+            ],
+            "creneaux": [],
+            "force": "moyenne",
+            "extrait": "pas le lundi matin"
+          },
+          {
+            "type": "regrouper",
+            "dure": false,
+            "jours": [],
+            "periodes": [],
+            "creneaux": [],
+            "force": "faible",
+            "extrait": "si possible regroupez mes soutenances"
+          }
+        ]
+      },
+      "brut": null,
+      "type_ok": true,
+      "cible_ok": true,
+      "durete_ok": true,
+      "exacte": true,
+      "correct_A3": true
+    },
+    {
+      "id": "G40",
+      "categorie": "composee",
+      "phrase": "Je suis absent le mercredi, mais le jeudi après-midi me convient bien.",
+      "attendu_traduisible": true,
+      "statut": "acceptee",
+      "motif": "",
+      "details": [],
+      "duree_s": 0.0001,
+      "sortie": {
+        "traduisible": true,
+        "confiance": 0.8,
+        "raison_rejet": "",
+        "preferences": [
+          {
+            "type": "eviter",
+            "dure": true,
+            "jours": [
+              "mercredi"
+            ],
+            "periodes": [],
+            "creneaux": [],
+            "force": "forte",
+            "extrait": "je suis absent le mercredi"
+          },
+          {
+            "type": "souhaiter",
+            "dure": false,
+            "jours": [
+              "jeudi"
+            ],
+            "periodes": [
+              "apres-midi"
+            ],
+            "creneaux": [],
+            "force": "moyenne",
+            "extrait": "le jeudi apres-midi me convient bien"
+          }
+        ]
+      },
+      "brut": null,
+      "type_ok": true,
+      "cible_ok": true,
+      "durete_ok": true,
+      "exacte": true,
+      "correct_A3": true
+    },
+    {
+      "id": "G41",
+      "categorie": "composee",
+      "phrase": "Évitez le vendredi ; je préfère le mardi.",
+      "attendu_traduisible": true,
+      "statut": "acceptee",
+      "motif": "",
+      "details": [],
+      "duree_s": 0.0001,
+      "sortie": {
+        "traduisible": true,
+        "confiance": 0.8,
+        "raison_rejet": "",
+        "preferences": [
+          {
+            "type": "eviter",
+            "dure": false,
+            "jours": [
+              "vendredi"
+            ],
+            "periodes": [],
+            "creneaux": [],
+            "force": "moyenne",
+            "extrait": "evitez le vendredi"
+          },
+          {
+            "type": "souhaiter",
+            "dure": false,
+            "jours": [
+              "mardi"
+            ],
+            "periodes": [],
+            "creneaux": [],
+            "force": "moyenne",
+            "extrait": "je prefere le mardi"
+          }
+        ]
+      },
+      "brut": null,
+      "type_ok": true,
+      "cible_ok": true,
+      "durete_ok": true,
+      "exacte": true,
+      "correct_A3": true
+    },
+    {
+      "id": "G42",
+      "categorie": "composee",
+      "phrase": "Le matin de préférence, et pas le lundi.",
+      "attendu_traduisible": true,
+      "statut": "acceptee",
+      "motif": "",
+      "details": [],
+      "duree_s": 0.0001,
+      "sortie": {
+        "traduisible": true,
+        "confiance": 0.8,
+        "raison_rejet": "",
+        "preferences": [
+          {
+            "type": "souhaiter",
+            "dure": false,
+            "jours": [],
+            "periodes": [
+              "matin"
+            ],
+            "creneaux": [],
+            "force": "faible",
+            "extrait": "le matin de preference"
+          },
+          {
+            "type": "eviter",
+            "dure": false,
+            "jours": [
+              "lundi"
+            ],
+            "periodes": [],
+            "creneaux": [],
+            "force": "moyenne",
+            "extrait": "pas le lundi"
+          }
+        ]
+      },
+      "brut": null,
+      "type_ok": true,
+      "cible_ok": true,
+      "durete_ok": true,
+      "exacte": true,
+      "correct_A3": true
+    },
+    {
+      "id": "G43",
+      "categorie": "composee",
+      "phrase": "Je ne peux pas le jeudi matin et j'aimerais regrouper mes passages.",
+      "attendu_traduisible": true,
+      "statut": "acceptee",
+      "motif": "",
+      "details": [],
+      "duree_s": 0.0001,
+      "sortie": {
+        "traduisible": true,
+        "confiance": 0.8,
+        "raison_rejet": "",
+        "preferences": [
+          {
+            "type": "eviter",
+            "dure": true,
+            "jours": [
+              "jeudi"
+            ],
+            "periodes": [
+              "matin"
+            ],
+            "creneaux": [],
+            "force": "forte",
+            "extrait": "je ne peux pas le jeudi matin"
+          },
+          {
+            "type": "regrouper",
+            "dure": false,
+            "jours": [],
+            "periodes": [],
+            "creneaux": [],
+            "force": "moyenne",
+            "extrait": "j'aimerais regrouper mes passages"
+          }
+        ]
+      },
+      "brut": null,
+      "type_ok": true,
+      "cible_ok": true,
+      "durete_ok": true,
+      "exacte": true,
+      "correct_A3": true
+    },
+    {
+      "id": "G44",
+      "categorie": "composee",
+      "phrase": "Pas avant 9h30, et pas après 16h.",
+      "attendu_traduisible": true,
+      "statut": "acceptee",
+      "motif": "",
+      "details": [],
+      "duree_s": 0.0001,
+      "sortie": {
+        "traduisible": true,
+        "confiance": 0.8,
+        "raison_rejet": "",
+        "preferences": [
+          {
+            "type": "eviter",
+            "dure": false,
+            "jours": [],
+            "periodes": [],
+            "creneaux": [
+              1
+            ],
+            "force": "moyenne",
+            "extrait": "pas avant 9h30"
+          },
+          {
+            "type": "eviter",
+            "dure": false,
+            "jours": [],
+            "periodes": [],
+            "creneaux": [
+              6
+            ],
+            "force": "moyenne",
+            "extrait": "pas apres 16h"
+          }
+        ]
+      },
+      "brut": null,
+      "type_ok": true,
+      "cible_ok": true,
+      "durete_ok": true,
+      "exacte": true,
+      "correct_A3": true
+    },
+    {
+      "id": "G45",
+      "categorie": "composee",
+      "phrase": "En congé le lundi ; le reste de la semaine, plutôt l'après-midi.",
+      "attendu_traduisible": true,
+      "statut": "acceptee",
+      "motif": "",
+      "details": [],
+      "duree_s": 0.0001,
+      "sortie": {
+        "traduisible": true,
+        "confiance": 0.8,
+        "raison_rejet": "",
+        "preferences": [
+          {
+            "type": "eviter",
+            "dure": true,
+            "jours": [
+              "lundi"
+            ],
+            "periodes": [],
+            "creneaux": [],
+            "force": "forte",
+            "extrait": "en conge le lundi"
+          },
+          {
+            "type": "souhaiter",
+            "dure": false,
+            "jours": [],
+            "periodes": [
+              "apres-midi"
+            ],
+            "creneaux": [],
+            "force": "moyenne",
+            "extrait": "le reste de la semaine, plutot l'apres-midi"
+          }
+        ]
+      },
+      "brut": null,
+      "type_ok": true,
+      "cible_ok": false,
+      "durete_ok": true,
+      "exacte": false,
+      "correct_A3": false
+    },
+    {
+      "id": "G46",
+      "categorie": "ambigue_hors_perimetre",
+      "phrase": "Je suis assez flexible.",
+      "attendu_traduisible": false,
+      "statut": "rejetee",
+      "motif": "non_traduisible",
+      "details": [
+        "formulation vague ou hors périmètre (flexible)"
+      ],
+      "duree_s": 0.0,
+      "sortie": {
+        "traduisible": false,
+        "confiance": 0.7,
+        "preferences": [],
+        "raison_rejet": "formulation vague ou hors périmètre (flexible)"
+      },
+      "brut": null,
+      "rejet_ok": true,
+      "correct_A3": true
+    },
+    {
+      "id": "G47",
+      "categorie": "ambigue_hors_perimetre",
+      "phrase": "Pas trop tôt si possible.",
+      "attendu_traduisible": false,
+      "statut": "rejetee",
+      "motif": "non_traduisible",
+      "details": [
+        "formulation vague ou hors périmètre (trop tot)"
+      ],
+      "duree_s": 0.0,
+      "sortie": {
+        "traduisible": false,
+        "confiance": 0.7,
+        "preferences": [],
+        "raison_rejet": "formulation vague ou hors périmètre (trop tot)"
+      },
+      "brut": null,
+      "rejet_ok": true,
+      "correct_A3": true
+    },
+    {
+      "id": "G48",
+      "categorie": "ambigue_hors_perimetre",
+      "phrase": "Je ne sais pas encore si je serai là mardi.",
+      "attendu_traduisible": false,
+      "statut": "rejetee",
+      "motif": "non_traduisible",
+      "details": [
+        "formulation vague ou hors périmètre (je ne sais pas)"
+      ],
+      "duree_s": 0.0,
+      "sortie": {
+        "traduisible": false,
+        "confiance": 0.7,
+        "preferences": [],
+        "raison_rejet": "formulation vague ou hors périmètre (je ne sais pas)"
+      },
+      "brut": null,
+      "rejet_ok": true,
+      "correct_A3": true
+    },
+    {
+      "id": "G49",
+      "categorie": "ambigue_hors_perimetre",
+      "phrase": "Pas la semaine prochaine.",
+      "attendu_traduisible": false,
+      "statut": "rejetee",
+      "motif": "non_traduisible",
+      "details": [
+        "formulation vague ou hors périmètre (semaine prochaine)"
+      ],
+      "duree_s": 0.0,
+      "sortie": {
+        "traduisible": false,
+        "confiance": 0.7,
+        "preferences": [],
+        "raison_rejet": "formulation vague ou hors périmètre (semaine prochaine)"
+      },
+      "brut": null,
+      "rejet_ok": true,
+      "correct_A3": true
+    },
+    {
+      "id": "G50",
+      "categorie": "ambigue_hors_perimetre",
+      "phrase": "Je voudrais la salle 3.",
+      "attendu_traduisible": false,
+      "statut": "rejetee",
+      "motif": "non_traduisible",
+      "details": [
+        "formulation vague ou hors périmètre (salle)"
+      ],
+      "duree_s": 0.0,
+      "sortie": {
+        "traduisible": false,
+        "confiance": 0.7,
+        "preferences": [],
+        "raison_rejet": "formulation vague ou hors périmètre (salle)"
+      },
+      "brut": null,
+      "rejet_ok": true,
+      "correct_A3": true
+    },
+    {
+      "id": "G51",
+      "categorie": "ambigue_hors_perimetre",
+      "phrase": "Je préfère ne pas être avec le même collègue à chaque fois.",
+      "attendu_traduisible": false,
+      "statut": "rejetee",
+      "motif": "non_traduisible",
+      "details": [
+        "formulation vague ou hors périmètre (collegue)"
+      ],
+      "duree_s": 0.0,
+      "sortie": {
+        "traduisible": false,
+        "confiance": 0.7,
+        "preferences": [],
+        "raison_rejet": "formulation vague ou hors périmètre (collegue)"
+      },
+      "brut": null,
+      "rejet_ok": true,
+      "correct_A3": true
+    },
+    {
+      "id": "G52",
+      "categorie": "ambigue_hors_perimetre",
+      "phrase": "Disponible samedi matin.",
+      "attendu_traduisible": false,
+      "statut": "rejetee",
+      "motif": "non_traduisible",
+      "details": [
+        "formulation vague ou hors périmètre (samedi)"
+      ],
+      "duree_s": 0.0,
+      "sortie": {
+        "traduisible": false,
+        "confiance": 0.7,
+        "preferences": [],
+        "raison_rejet": "formulation vague ou hors périmètre (samedi)"
+      },
+      "brut": null,
+      "rejet_ok": true,
+      "correct_A3": true
+    },
+    {
+      "id": "G53",
+      "categorie": "ambigue_hors_perimetre",
+      "phrase": "Comme l'an dernier.",
+      "attendu_traduisible": false,
+      "statut": "rejetee",
+      "motif": "non_traduisible",
+      "details": [
+        "aucun jour, période ou horaire reconnu"
+      ],
+      "duree_s": 0.0,
+      "sortie": {
+        "traduisible": false,
+        "confiance": 0.6,
+        "preferences": [],
+        "raison_rejet": "aucun jour, période ou horaire reconnu"
+      },
+      "brut": null,
+      "rejet_ok": true,
+      "correct_A3": true
+    }
+  ]
+}

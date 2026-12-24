@@ -144,3 +144,22 @@ def test_plusieurs_workers_non_garanti_reproductible(mini_deux_creneaux):
 ])
 def test_raison_arret(statut, det, reel, attendu):
     assert raison_arret(statut, det, reel, 30.0, 120.0) == attendu
+
+
+def test_empreinte_code_deterministe_et_perimetre_limite(tmp_path):
+    from planif.evaluation import empreinte_code, versions
+    a, b = empreinte_code(), empreinte_code()
+    assert a == b and len(a["sha256"]) == 64 and a["nb_fichiers"] > 40
+    assert versions()["code_sha256"] == a["sha256"]
+    # copie minimale : seuls le code et les dépendances comptent
+    (tmp_path / "planif").mkdir()
+    (tmp_path / "planif" / "x.py").write_text("print(1)\n", encoding="utf-8")
+    (tmp_path / "requirements.txt").write_text("a==1\n", encoding="utf-8")
+    ref = empreinte_code(tmp_path)
+    for chemin in ("data/operations/e.json", "results/r.json", "runs/t.json", ".venv/lib.py",
+                   "planif/__pycache__/x.cpython-312.pyc", "docs/n.md"):
+        (tmp_path / chemin).parent.mkdir(parents=True, exist_ok=True)
+        (tmp_path / chemin).write_text("bruit", encoding="utf-8")
+    assert empreinte_code(tmp_path) == ref                                   # exclusions respectées
+    (tmp_path / "planif" / "x.py").write_text("print(2)\n", encoding="utf-8")
+    assert empreinte_code(tmp_path)["sha256"] != ref["sha256"]               # toute modification du code

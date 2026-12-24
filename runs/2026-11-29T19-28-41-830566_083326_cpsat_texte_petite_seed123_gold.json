@@ -1,0 +1,84 @@
+{
+  "version_trace": 2,
+  "run_id": "2026-11-29T19-28-41-830566_083326_cpsat_texte_petite_seed123_gold",
+  "phase": null,
+  "trace_initiale": null,
+  "date": "2026-11-29T19:28:41.832572",
+  "commit": "d039f20",
+  "modifications_non_commitees": true,
+  "versions": {
+    "python": "3.12.3",
+    "ortools": "9.15.6755",
+    "planif": "0.1.0"
+  },
+  "approche": "cpsat",
+  "instance": "petite_seed123_gold",
+  "empreintes": {
+    "instance_fichier": "data\\instances\\petite_seed123_gold.json",
+    "instance_sha256": "828192d86f86dc5ddd1ce71ff58bb4ebbc11078d440562f0978b3afdafa54435",
+    "preferences_fichier": "data\\preferences\\petite_seed123_gold__texte_ollama_qwen2.5-3b.json",
+    "preferences_sha256": "e6774c77d9d98e1dbc46e10c06308743a2e7a9598ea19b1a6d714395e0842ada",
+    "preferences_reference_fichier": "data\\preferences\\petite_seed123_gold.json",
+    "preferences_reference_sha256": "8ff3e91688f836563f73c17422321c6bdffff8253b966543ee25650d9e0b1995"
+  },
+  "parametres": {
+    "random_seed": 123,
+    "num_workers": 1,
+    "limite_deterministe": 30.0,
+    "limite_temps_reel_s": 120.0,
+    "agreger_salles": true,
+    "graine_instance": 123,
+    "source_preferences": "traduction:ollama:qwen2.5:3b (LLM)",
+    "llm_modele": "qwen2.5:3b"
+  },
+  "planning": "results\\plannings\\2026-11-29T19-28-41-830566_083326_cpsat_texte_petite_seed123_gold.json",
+  "resultats": {
+    "statut_planning": "complet",
+    "valide": true,
+    "nb_placees": 15,
+    "nb_soutenances": 15,
+    "violations_dures": 0,
+    "violations_par_code": {},
+    "taux_preferences_souples": 0.3333,
+    "preferences_dures_respectees": "0/0",
+    "regroupement_ecart_total": 7,
+    "score_Z": 55,
+    "temps_s": 0.0215,
+    "messages": null,
+    "tours": null,
+    "statut_solveur": "OPTIMAL",
+    "optimalite_prouvee": true,
+    "arret": "preuve",
+    "reproductible": true,
+    "temps_deterministe": 0.0034,
+    "temps_reel_solveur_s": 0.0151,
+    "parametres_solveur": {
+      "random_seed": 123,
+      "num_workers": 1,
+      "max_deterministic_time": 30.0,
+      "max_time_in_seconds": 120.0
+    },
+    "stabilite": null,
+    "objectif_interne": 115.0,
+    "borne_objectif": 115.0,
+    "agreger_salles": true,
+    "nb_variables": 196,
+    "nb_contraintes": 773
+  },
+  "nlp": {
+    "source_preferences": "texte",
+    "jeu_phrases": "gold",
+    "fournisseur": "ollama:qwen2.5:3b (LLM)",
+    "est_llm": true,
+    "nb_phrases": 8,
+    "nb_phrases_acceptees": 7,
+    "nb_phrases_rejetees": 1,
+    "nb_preferences_utilisees": 7,
+    "nb_preferences_reference": 7
+  },
+  "verification_preferences_utilisees": {
+    "valide": true,
+    "taux_preferences_souples": 0.25,
+    "score_Z": 76
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "version_trace": 2,
+  "run_id": "2026-11-29T19-43-36-626674_b784ca_cpsat_grande_seed2026",
+  "phase": null,
+  "trace_initiale": null,
+  "date": "2026-11-29T19:43:36.628674",
+  "commit": "d039f20",
+  "modifications_non_commitees": true,
+  "versions": {
+    "python": "3.12.3",
+    "ortools": "9.15.6755",
+    "planif": "0.1.0"
+  },
+  "approche": "cpsat",
+  "instance": "grande_seed2026",
+  "empreintes": {
+    "instance_fichier": "data\\instances\\grande_seed2026.json",
+    "instance_sha256": "de2a8f8a2eb545513c63ff681819a1d614fe8690b2a55f21373e24b511911496",
+    "preferences_fichier": "data\\preferences\\grande_seed2026.json",
+    "preferences_sha256": "af3538fe257dec826eb05fee1d89aa16010412aac5e38d94439357b863250198",
+    "preferences_reference_fichier": "data\\preferences\\grande_seed2026.json",
+    "preferences_reference_sha256": "af3538fe257dec826eb05fee1d89aa16010412aac5e38d94439357b863250198"
+  },
+  "parametres": {
+    "random_seed": 2026,
+    "num_workers": 1,
+    "limite_deterministe": 30.0,
+    "limite_temps_reel_s": 120.0,
+    "agreger_salles": true,
+    "graine_instance": 2026,
+    "source_preferences": "simulation_generateur (LLM non intégré)",
+    "llm_modele": null
+  },
+  "planning": "results\\plannings\\2026-11-29T19-43-36-626674_b784ca_cpsat_grande_seed2026.json",
+  "resultats": {
+    "statut_planning": "complet",
+    "valide": true,
+    "nb_placees": 60,
+    "nb_soutenances": 60,
+    "violations_dures": 0,
+    "violations_par_code": {},
+    "taux_preferences_souples": 0.875,
+    "preferences_dures_respectees": "3/3",
+    "regroupement_ecart_total": 8,
+    "score_Z": 30,
+    "temps_s": 29.9612,
+    "messages": null,
+    "tours": null,
+    "statut_solveur": "FEASIBLE",
+    "optimalite_prouvee": false,
+    "arret": "limite_deterministe",
+    "reproductible": true,
+    "temps_deterministe": 30.0002,
+    "temps_reel_solveur_s": 29.9087,
+    "parametres_solveur": {
+      "random_seed": 2026,
+      "num_workers": 1,
+      "max_deterministic_time": 30.0,
+      "max_time_in_seconds": 120.0
+    },
+    "stabilite": null,
+    "objectif_interne": 172.0,
+    "borne_objectif": 142.0,
+    "agreger_salles": true,
+    "nb_variables": 1900,
+    "nb_contraintes": 6632
+  },
+  "nlp": {
+    "source_preferences": "reference",
+    "jeu_phrases": "generateur",
+    "fournisseur": null,
+    "est_llm": null,
+    "nb_phrases": null,
+    "nb_phrases_acceptees": null,
+    "nb_phrases_rejetees": null,
+    "nb_preferences_utilisees": 15,
+    "nb_preferences_reference": 15
+  },
+  "verification_preferences_utilisees": {
+    "valide": true,
+    "taux_preferences_souples": 0.875,
+    "score_Z": 30
+  }
+}

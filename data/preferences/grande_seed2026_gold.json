@@ -1,0 +1,301 @@
+{
+  "instance": "grande_seed2026_gold",
+  "source": "annotations_gold (référence manuelle)",
+  "preferences": [
+    {
+      "id": "P001",
+      "enseignant": "E01",
+      "texte_source": "Le mardi matin serait parfait.",
+      "traduisible": true,
+      "type": "souhaiter",
+      "dure": false,
+      "cible": {
+        "jours": [
+          "J2"
+        ],
+        "periodes": [
+          "matin"
+        ],
+        "creneaux": []
+      },
+      "force": "moyenne",
+      "justification": "extrait : « Le mardi matin serait parfait. »"
+    },
+    {
+      "id": "P002",
+      "enseignant": "E02",
+      "texte_source": "Plutôt pas le jeudi, s'il vous plaît.",
+      "traduisible": true,
+      "type": "eviter",
+      "dure": false,
+      "cible": {
+        "jours": [
+          "J4"
+        ],
+        "periodes": [],
+        "creneaux": []
+      },
+      "force": "moyenne",
+      "justification": "extrait : « Plutôt pas le jeudi, s'il vous plaît. »"
+    },
+    {
+      "id": "P003",
+      "enseignant": "E03",
+      "texte_source": "Je ne veux pas venir plusieurs jours, regroupez si possible.",
+      "traduisible": true,
+      "type": "regrouper",
+      "dure": false,
+      "cible": {
+        "jours": [],
+        "periodes": [],
+        "creneaux": []
+      },
+      "force": "faible",
+      "justification": "extrait : « Je ne veux pas venir plusieurs jours, regroupez si possible. »"
+    },
+    {
+      "id": "P004",
+      "enseignant": "E04",
+      "texte_source": "Évitez absolument le jeudi matin.",
+      "traduisible": true,
+      "type": "eviter",
+      "dure": false,
+      "cible": {
+        "jours": [
+          "J4"
+        ],
+        "periodes": [
+          "matin"
+        ],
+        "creneaux": []
+      },
+      "force": "forte",
+      "justification": "extrait : « Évitez absolument le jeudi matin. »"
+    },
+    {
+      "id": "P005",
+      "enseignant": "E06",
+      "texte_source": "Je serai en déplacement mardi après-midi.",
+      "traduisible": true,
+      "type": "eviter",
+      "dure": true,
+      "cible": {
+        "jours": [
+          "J2"
+        ],
+        "periodes": [
+          "apres-midi"
+        ],
+        "creneaux": []
+      },
+      "force": "forte",
+      "justification": "extrait : « Je serai en déplacement mardi après-midi. »"
+    },
+    {
+      "id": "P006",
+      "enseignant": "E07",
+      "texte_source": "Idéalement tout le même jour pour moi.",
+      "traduisible": true,
+      "type": "regrouper",
+      "dure": false,
+      "cible": {
+        "jours": [],
+        "periodes": [],
+        "creneaux": []
+      },
+      "force": "faible",
+      "justification": "extrait : « Idéalement tout le même jour pour moi. »"
+    },
+    {
+      "id": "P007",
+      "enseignant": "E09",
+      "texte_source": "Le jeudi, je ne suis disponible qu'à partir de 15h.",
+      "traduisible": true,
+      "type": "eviter",
+      "dure": true,
+      "cible": {
+        "jours": [],
+        "periodes": [],
+        "creneaux": [
+          "J4-C1",
+          "J4-C2",
+          "J4-C3",
+          "J4-C4"
+        ]
+      },
+      "force": "forte",
+      "justification": "extrait : « Le jeudi, je ne suis disponible qu'à partir de 15h. »"
+    },
+    {
+      "id": "P008",
+      "enseignant": "E10",
+      "texte_source": "Indisponible le vendredi toute la journée.",
+      "traduisible": true,
+      "type": "eviter",
+      "dure": true,
+      "cible": {
+        "jours": [
+          "J5"
+        ],
+        "periodes": [],
+        "creneaux": []
+      },
+      "force": "forte",
+      "justification": "extrait : « Indisponible le vendredi toute la journée. »"
+    },
+    {
+      "id": "P009",
+      "enseignant": "E11",
+      "texte_source": "Je préfère siéger le matin.",
+      "traduisible": true,
+      "type": "souhaiter",
+      "dure": false,
+      "cible": {
+        "jours": [],
+        "periodes": [
+          "matin"
+        ],
+        "creneaux": []
+      },
+      "force": "moyenne",
+      "justification": "extrait : « Je préfère siéger le matin. »"
+    },
+    {
+      "id": "P010",
+      "enseignant": "E12",
+      "texte_source": "J'aimerais autant éviter les mardis.",
+      "traduisible": true,
+      "type": "eviter",
+      "dure": false,
+      "cible": {
+        "jours": [
+          "J2"
+        ],
+        "periodes": [],
+        "creneaux": []
+      },
+      "force": "moyenne",
+      "justification": "extrait : « J'aimerais autant éviter les mardis. »"
+    },
+    {
+      "id": "P011",
+      "enseignant": "E13",
+      "texte_source": "Je dois partir à 15h le mardi.",
+      "traduisible": true,
+      "type": "eviter",
+      "dure": true,
+      "cible": {
+        "jours": [],
+        "periodes": [],
+        "creneaux": [
+          "J2-C5",
+          "J2-C6"
+        ]
+      },
+      "force": "forte",
+      "justification": "extrait : « Je dois partir à 15h le mardi. »"
+    },
+    {
+      "id": "P012",
+      "enseignant": "E14",
+      "texte_source": "Je souhaite regrouper toutes mes soutenances.",
+      "traduisible": true,
+      "type": "regrouper",
+      "dure": false,
+      "cible": {
+        "jours": [],
+        "periodes": [],
+        "creneaux": []
+      },
+      "force": "moyenne",
+      "justification": "extrait : « Je souhaite regrouper toutes mes soutenances. »"
+    },
+    {
+      "id": "P013",
+      "enseignant": "E15",
+      "texte_source": "Le mercredi ne m'arrange pas trop.",
+      "traduisible": true,
+      "type": "eviter",
+      "dure": false,
+      "cible": {
+        "jours": [
+          "J3"
+        ],
+        "periodes": [],
+        "creneaux": []
+      },
+      "force": "moyenne",
+      "justification": "extrait : « Le mercredi ne m'arrange pas trop. »"
+    },
+    {
+      "id": "P014",
+      "enseignant": "E16",
+      "texte_source": "Mettez-moi plutôt en début de semaine.",
+      "traduisible": true,
+      "type": "souhaiter",
+      "dure": false,
+      "cible": {
+        "jours": [
+          "J1",
+          "J2"
+        ],
+        "periodes": [],
+        "creneaux": []
+      },
+      "force": "moyenne",
+      "justification": "extrait : « Mettez-moi plutôt en début de semaine. »"
+    },
+    {
+      "id": "P015",
+      "enseignant": "E17",
+      "texte_source": "Si possible, évitez de me programmer le vendredi.",
+      "traduisible": true,
+      "type": "eviter",
+      "dure": false,
+      "cible": {
+        "jours": [
+          "J5"
+        ],
+        "periodes": [],
+        "creneaux": []
+      },
+      "force": "faible",
+      "justification": "extrait : « Si possible, évitez de me programmer le vendredi. »"
+    },
+    {
+      "id": "P016",
+      "enseignant": "E18",
+      "texte_source": "Pas en fin de journée le lundi.",
+      "traduisible": true,
+      "type": "eviter",
+      "dure": false,
+      "cible": {
+        "jours": [],
+        "periodes": [],
+        "creneaux": [
+          "J1-C6"
+        ]
+      },
+      "force": "moyenne",
+      "justification": "extrait : « Pas en fin de journée le lundi. »"
+    },
+    {
+      "id": "P017",
+      "enseignant": "E19",
+      "texte_source": "J'aimerais être programmé en fin de semaine.",
+      "traduisible": true,
+      "type": "souhaiter",
+      "dure": false,
+      "cible": {
+        "jours": [
+          "J4",
+          "J5"
+        ],
+        "periodes": [],
+        "creneaux": []
+      },
+      "force": "moyenne",
+      "justification": "extrait : « J'aimerais être programmé en fin de semaine. »"
+    }
+  ]
+}

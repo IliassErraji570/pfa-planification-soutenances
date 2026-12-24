@@ -1,0 +1,72 @@
+{
+  "version_trace": 2,
+  "run_id": "2026-11-28T21-33-05-962096_5046bb_contract_net_moyenne_seed42",
+  "phase": null,
+  "trace_initiale": null,
+  "date": "2026-11-28T21:33:05.963101",
+  "commit": "d039f20",
+  "modifications_non_commitees": true,
+  "versions": {
+    "python": "3.12.3",
+    "ortools": "9.15.6755",
+    "planif": "0.1.0"
+  },
+  "approche": "contract_net",
+  "instance": "moyenne_seed42",
+  "empreintes": {
+    "instance_fichier": "data\\instances\\moyenne_seed42.json",
+    "instance_sha256": "dfb07a1fa8b842f5077e9f7418df2eb1c758b07e8d07d7dd8e55ba9c7ed122a9",
+    "preferences_fichier": "data\\preferences\\moyenne_seed42.json",
+    "preferences_sha256": "65cfbfdb2cc93568f0985fcfc7e90c918b22834c8fffa010c5f5de7950b2562c",
+    "preferences_reference_fichier": "data\\preferences\\moyenne_seed42.json",
+    "preferences_reference_sha256": "65cfbfdb2cc93568f0985fcfc7e90c918b22834c8fffa010c5f5de7950b2562c"
+  },
+  "parametres": {
+    "max_tours": 5,
+    "graine_instance": 42,
+    "source_preferences": "simulation_generateur (LLM non intégré)",
+    "llm_modele": null
+  },
+  "planning": "results\\plannings\\2026-11-28T21-33-05-962096_5046bb_contract_net_moyenne_seed42.json",
+  "resultats": {
+    "statut_planning": "complet",
+    "valide": true,
+    "nb_placees": 30,
+    "nb_soutenances": 30,
+    "violations_dures": 0,
+    "violations_par_code": {},
+    "taux_preferences_souples": 0.2,
+    "preferences_dures_respectees": "2/2",
+    "regroupement_ecart_total": 7,
+    "score_Z": 81,
+    "temps_s": 0.0047,
+    "messages": 1553,
+    "messages_par_performatif": {
+      "ACCEPT-PROPOSAL": 232,
+      "CFP": 360,
+      "INFORM": 479,
+      "PROPOSE": 360,
+      "REJECT-PROPOSAL": 122
+    },
+    "tours": 2,
+    "max_tours": 5,
+    "statut_solveur": null,
+    "remarque": "squelette séquentiel simplifié (voir planif/sma/__init__.py)"
+  },
+  "nlp": {
+    "source_preferences": "reference",
+    "jeu_phrases": "generateur",
+    "fournisseur": null,
+    "est_llm": null,
+    "nb_phrases": null,
+    "nb_phrases_acceptees": null,
+    "nb_phrases_rejetees": null,
+    "nb_preferences_utilisees": 9,
+    "nb_preferences_reference": 9
+  },
+  "verification_preferences_utilisees": {
+    "valide": true,
+    "taux_preferences_souples": 0.2,
+    "score_Z": 81
+  }
+}

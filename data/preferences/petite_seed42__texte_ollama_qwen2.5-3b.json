@@ -1,0 +1,136 @@
+{
+  "instance": "petite_seed42",
+  "source": "traduction:ollama:qwen2.5:3b (LLM)",
+  "preferences": [
+    {
+      "id": "P001",
+      "enseignant": "E04",
+      "texte_source": "Je souhaite regrouper mes soutenances sur le moins de jours possible.",
+      "traduisible": true,
+      "type": "regrouper",
+      "dure": false,
+      "cible": {
+        "jours": [],
+        "periodes": [],
+        "creneaux": []
+      },
+      "force": "moyenne",
+      "justification": "extrait : « regrouper mes soutenances sur le moins de jours possible »"
+    },
+    {
+      "id": "P002",
+      "enseignant": "E05",
+      "texte_source": "Pas le mardi matin, et si possible regroupez mes soutenances.",
+      "traduisible": true,
+      "type": "eviter",
+      "dure": false,
+      "cible": {
+        "jours": [
+          "J2"
+        ],
+        "periodes": [
+          "matin"
+        ],
+        "creneaux": []
+      },
+      "force": "forte",
+      "justification": "extrait : « Pas le mardi matin »"
+    },
+    {
+      "id": "P003",
+      "enseignant": "E05",
+      "texte_source": "Pas le mardi matin, et si possible regroupez mes soutenances.",
+      "traduisible": true,
+      "type": "regrouper",
+      "dure": false,
+      "cible": {
+        "jours": [],
+        "periodes": [],
+        "creneaux": []
+      },
+      "force": "moyenne",
+      "justification": "extrait : « si possible regroupez mes soutenances »"
+    },
+    {
+      "id": "P004",
+      "enseignant": "E06",
+      "texte_source": "Pas le lundi matin, s'il vous plaît.",
+      "traduisible": true,
+      "type": "eviter",
+      "dure": false,
+      "cible": {
+        "jours": [
+          "J1"
+        ],
+        "periodes": [
+          "matin"
+        ],
+        "creneaux": []
+      },
+      "force": "moyenne",
+      "justification": "extrait : « Pas le lundi matin, s'il vous plaît. »"
+    },
+    {
+      "id": "P005",
+      "enseignant": "E08",
+      "texte_source": "Je souhaite regrouper mes soutenances sur le moins de jours possible.",
+      "traduisible": true,
+      "type": "regrouper",
+      "dure": false,
+      "cible": {
+        "jours": [],
+        "periodes": [],
+        "creneaux": []
+      },
+      "force": "moyenne",
+      "justification": "extrait : « regrouper mes soutenances sur le moins de jours possible »"
+    }
+  ],
+  "rapport_traduction": {
+    "fournisseur": "ollama:qwen2.5:3b (LLM)",
+    "est_llm": true,
+    "parametres_fournisseur": {
+      "modele": "qwen2.5:3b",
+      "hote": "http://localhost:11434",
+      "temperature": 0,
+      "seed": 42
+    },
+    "seuil_confiance": 0.6,
+    "nb_phrases": 4,
+    "nb_acceptees": 4,
+    "nb_rejetees": 0,
+    "nb_preferences": 5,
+    "acceptees": [
+      {
+        "enseignant": "E04",
+        "phrase": "Je souhaite regrouper mes soutenances sur le moins de jours possible.",
+        "preferences": [
+          "P001"
+        ]
+      },
+      {
+        "enseignant": "E05",
+        "phrase": "Pas le mardi matin, et si possible regroupez mes soutenances.",
+        "preferences": [
+          "P002",
+          "P003"
+        ]
+      },
+      {
+        "enseignant": "E06",
+        "phrase": "Pas le lundi matin, s'il vous plaît.",
+        "preferences": [
+          "P004"
+        ]
+      },
+      {
+        "enseignant": "E08",
+        "phrase": "Je souhaite regrouper mes soutenances sur le moins de jours possible.",
+        "preferences": [
+          "P005"
+        ]
+      }
+    ],
+    "rejetees": []
+  }
+}

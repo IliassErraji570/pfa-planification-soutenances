@@ -1,0 +1,72 @@
+{
+  "version_trace": 2,
+  "run_id": "2026-11-29T19-32-04-572923_c9fcf6_contract_net_moyenne_seed123_gold",
+  "phase": null,
+  "trace_initiale": null,
+  "date": "2026-11-29T19:32:04.573921",
+  "commit": "d039f20",
+  "modifications_non_commitees": true,
+  "versions": {
+    "python": "3.12.3",
+    "ortools": "9.15.6755",
+    "planif": "0.1.0"
+  },
+  "approche": "contract_net",
+  "instance": "moyenne_seed123_gold",
+  "empreintes": {
+    "instance_fichier": "data\\instances\\moyenne_seed123_gold.json",
+    "instance_sha256": "ba9ea88bfb8ca2ad4a9fa952812d901552e1f0d81849a0be3e5826182bbd0966",
+    "preferences_fichier": "data\\preferences\\moyenne_seed123_gold.json",
+    "preferences_sha256": "fd71d7202525aa2282862f694c1f04393ea5d5872dcaa2a94ad3f800553ad9f5",
+    "preferences_reference_fichier": "data\\preferences\\moyenne_seed123_gold.json",
+    "preferences_reference_sha256": "fd71d7202525aa2282862f694c1f04393ea5d5872dcaa2a94ad3f800553ad9f5"
+  },
+  "parametres": {
+    "max_tours": 5,
+    "graine_instance": 123,
+    "source_preferences": "annotations_gold (référence manuelle)",
+    "llm_modele": null
+  },
+  "planning": "results\\plannings\\2026-11-29T19-32-04-572923_c9fcf6_contract_net_moyenne_seed123_gold.json",
+  "resultats": {
+    "statut_planning": "complet",
+    "valide": true,
+    "nb_placees": 30,
+    "nb_soutenances": 30,
+    "violations_dures": 0,
+    "violations_par_code": {},
+    "taux_preferences_souples": 0.0,
+    "preferences_dures_respectees": "2/2",
+    "regroupement_ecart_total": 9,
+    "score_Z": 129,
+    "temps_s": 0.0048,
+    "messages": 1564,
+    "messages_par_performatif": {
+      "ACCEPT-PROPOSAL": 236,
+      "CFP": 360,
+      "INFORM": 487,
+      "PROPOSE": 360,
+      "REJECT-PROPOSAL": 121
+    },
+    "tours": 2,
+    "max_tours": 5,
+    "statut_solveur": null,
+    "remarque": "squelette séquentiel simplifié (voir planif/sma/__init__.py)"
+  },
+  "nlp": {
+    "source_preferences": "reference",
+    "jeu_phrases": "gold",
+    "fournisseur": null,
+    "est_llm": null,
+    "nb_phrases": null,
+    "nb_phrases_acceptees": null,
+    "nb_phrases_rejetees": null,
+    "nb_preferences_utilisees": 10,
+    "nb_preferences_reference": 10
+  },
+  "verification_preferences_utilisees": {
+    "valide": true,
+    "taux_preferences_souples": 0.0,
+    "score_Z": 129
+  }
+}
